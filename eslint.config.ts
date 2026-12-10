@@ -118,7 +118,7 @@ const STAGE_IMPORTS: RestrictedPath[] = [
     },
     {
         name: "stats-gl",
-        message: `No stats-gl panel in the code; measure performance with tools/shoot.mjs. ${STAGE}, Requirements.`,
+        message: `No stats-gl panel in the code; measure performance with .claude/skills/stagecraft/tools/shoot.mjs. ${STAGE}, Requirements.`,
     },
 ];
 
