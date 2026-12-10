@@ -1,20 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { API_BASE_URL, SESSION_COOKIE } from "@/lib/constants";
+import { API_BASE_URL } from "@/lib/constants";
 import { backendFetch } from "./api-server";
-
-const cookieJar = vi.hoisted(() => ({
-    token: undefined as string | undefined,
-}));
-
-vi.mock("next/headers", () => ({
-    cookies: () =>
-        Promise.resolve({
-            get: (name: string) =>
-                name === SESSION_COOKIE && cookieJar.token
-                    ? { value: cookieJar.token }
-                    : undefined,
-        }),
-}));
 
 const headersOfLastCall = () => {
     const [, init] = vi.mocked(fetch).mock.calls[0];
@@ -22,7 +8,6 @@ const headersOfLastCall = () => {
 };
 
 beforeEach(() => {
-    cookieJar.token = undefined;
     vi.stubGlobal("fetch", vi.fn().mockResolvedValue(new Response("{}")));
 });
 
@@ -31,20 +16,13 @@ afterEach(() => {
 });
 
 describe("calling the backend from the server", () => {
-    it("attaches the session token the browser cannot send itself", async () => {
-        cookieJar.token = "signed.jwt.value";
+    it("sends JSON and keeps the caller's headers", async () => {
+        await backendFetch("/api/health", { headers: { "X-Trace": "1" } });
 
-        await backendFetch("/api/users/me");
-
-        expect(headersOfLastCall().get("authorization")).toBe(
-            "Bearer signed.jwt.value",
+        expect(headersOfLastCall().get("content-type")).toBe(
+            "application/json",
         );
-    });
-
-    it("sends no authorization at all when there is no session", async () => {
-        await backendFetch("/api/auth/login", { method: "POST" });
-
-        expect(headersOfLastCall().get("authorization")).toBeNull();
+        expect(headersOfLastCall().get("x-trace")).toBe("1");
     });
 
     it("resolves the path against the backend, not the app origin", async () => {
@@ -55,7 +33,7 @@ describe("calling the backend from the server", () => {
         );
     });
 
-    it("never serves a stale authenticated response", async () => {
+    it("never serves a stale response", async () => {
         await backendFetch("/api/users/me");
 
         const [, init] = vi.mocked(fetch).mock.calls[0];

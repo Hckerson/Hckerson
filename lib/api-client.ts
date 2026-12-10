@@ -1,9 +1,4 @@
-import {
-    API_BASE_URL,
-    AUTH_ROUTE_PREFIX,
-    LOGIN_ROUTE,
-    REQUEST_FAILED,
-} from "@/lib/constants";
+import { API_BASE_URL, REQUEST_FAILED } from "@/lib/constants";
 import type { ApiResponse, Endpoint } from "@/lib/types/api";
 
 type Method = "GET" | "POST" | "PATCH" | "PUT" | "DELETE";
@@ -21,19 +16,11 @@ export class HttpError extends Error {
 
 const JSON_HEADERS = { "Content-Type": "application/json" };
 
-const leaveOnUnauthorized = (status: number) => {
-    if (status !== 401 || typeof window === "undefined") return;
-    if (!window.location.pathname.startsWith(AUTH_ROUTE_PREFIX)) {
-        window.location.href = LOGIN_ROUTE;
-    }
-};
-
 const send = async <T>(
     url: string,
     method: Method,
     body?: unknown,
     options: RequestOptions = {},
-    guarded = false,
 ): Promise<T> => {
     const response = await fetch(url, {
         ...options,
@@ -43,10 +30,7 @@ const send = async <T>(
     });
     const data: unknown = await response.json().catch(() => null);
 
-    if (!response.ok) {
-        if (guarded) leaveOnUnauthorized(response.status);
-        throw new HttpError(response.status, data);
-    }
+    if (!response.ok) throw new HttpError(response.status, data);
 
     return data as T;
 };
@@ -58,13 +42,7 @@ export const apiClient = {
         body?: unknown,
         options?: RequestOptions,
     ) =>
-        send<ApiResponse<T>>(
-            `${API_BASE_URL}${url}`,
-            method,
-            body,
-            options,
-            true,
-        ),
+        send<ApiResponse<T>>(`${API_BASE_URL}${url}`, method, body, options),
 };
 
 export const local = {
