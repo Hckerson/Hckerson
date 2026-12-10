@@ -1,0 +1,26 @@
+export const SESSION_COOKIE = "session";
+
+export const AUTH_ROUTE_PREFIX = "/auth";
+
+export const LOGIN_ROUTE = `${AUTH_ROUTE_PREFIX}/login`;
+
+export const HOME_ROUTE = "/";
+
+export const DASHBOARD_ROUTE = "/dashboard";
+
+export const PROTECTED_ROUTE_PREFIXES = [DASHBOARD_ROUTE];
+
+export const API_BASE_URL =
+    process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:5000";
+
+export const SESSION_MAX_AGE = 60 * 60 * 24 * 7;
+
+export const INVALID_CREDENTIALS = "Email or password is incorrect";
+
+export const INVALID_REQUEST = "The request body is invalid";
+
+export const REQUEST_FAILED = "The request could not be completed";
+
+export const SESSION_UNAVAILABLE = "The account was created but sign-in failed";
+
+export const PASSWORD_MIN_LENGTH = 8;
