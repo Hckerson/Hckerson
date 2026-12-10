@@ -18,7 +18,7 @@ Two sheets that track where rejected work came from. A "source" is the place a t
 | dashboardblocks (`@dashboardblocks`) | Component registry | 2 | Traffic card: the area chart with big figure tabs and the daily bars with a peak label were both its `chart-panel` designs (2026-12-06); the `app-shell` sidebar, look and mechanics (2026-12-06, replaced by PanelUI NavRail) |
 | shadcn blocks (`@shadcn` blocks only, not its primitives) | Component registry | 1 | `sidebar-09` (icon rail plus mail-style panel) passed over for the starter sidebar (2026-12-06) |
 | hirael (`@hirael`) | Component registry | 1 | `app-shell-06` (drill-in sliding layers) passed over for the starter sidebar (2026-12-06) |
-| coss (`@coss`) | Component registry | 1 | Button: passed over in the button rebuild, "they look the same" (2026-12-07). Its Field and Form are in use and stay. |
+| coss (`@coss`) | Component registry | 1 | Button: passed over in the button rebuild, "they look the same" (2026-12-07). Its Field and Form were kept in the project this ledger came from; neither is installed here yet. |
 | hextaui (`@hextaui`) | Component registry | 1 | Button (feedback flow): passed over in the button rebuild (2026-12-07) |
 | Bevel (`@bevel`, [bevel-ui.vercel.app](https://bevel-ui.vercel.app)) | Component registry | 1 | Button: the Key (keycap) button, struck by the owner in the button rebuild; Taut picked instead (2026-12-07) |
 
