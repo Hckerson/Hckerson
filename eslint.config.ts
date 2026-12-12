@@ -71,7 +71,6 @@ const UI_SYNTAX = [
     },
 ];
 
-const STAGE = ".claude/skills/stagecraft/SKILL.md";
 const TOKENS = "styles/tokens.css";
 
 const VIEW_SYNTAX = [
@@ -109,18 +108,6 @@ const DATA_SYNTAX = [
     selector,
     message: `No em dashes in visible copy; seed data is copy.`,
 }));
-
-const STAGE_IMPORTS: RestrictedPath[] = [
-    {
-        name: "motion/react",
-        importNames: ["useScroll"],
-        message: `GSAP is the one scroll owner; Motion's useScroll never drives a stage. ${STAGE}, Requirements.`,
-    },
-    {
-        name: "stats-gl",
-        message: `No stats-gl panel in the code; measure performance with .claude/skills/stagecraft/tools/shoot.mjs. ${STAGE}, Requirements.`,
-    },
-];
 
 const DEEP_RELATIVE = {
     group: ["../*", "../**"],
@@ -169,6 +156,18 @@ const LOST_ON_MERIT = {
         "This package lost on merit to the one docs/stack.md records for the same job. Use that, or rank it again through stackcraft.",
 };
 
+const BANNED_ICON_SETS = {
+    group: [
+        "@iconify-json/tabler",
+        "@iconify-json/ri",
+        "@iconify-json/mingcute",
+        "@iconify-json/material-symbols",
+        "@iconify-json/radix-icons",
+    ],
+    message:
+        "This icon set is banned (docs/source-ledger.md, or Radix Icons by the primitive base); Iconify does not bring it back.",
+};
+
 const restrictedImports = (
     paths: RestrictedPath[] = [],
     patterns = [DEEP_RELATIVE],
@@ -178,10 +177,9 @@ const restrictedImports = (
         paths: [
             { name: "uuid", message: ID_SOURCE },
             { name: "nanoid", message: ID_SOURCE },
-            ...STAGE_IMPORTS,
             ...paths,
         ],
-        patterns: [PRIMITIVE_BASE, CLASS_JOIN, LOST_ON_MERIT, ...patterns],
+        patterns: [PRIMITIVE_BASE, CLASS_JOIN, LOST_ON_MERIT, BANNED_ICON_SETS, ...patterns],
     },
 ];
 
@@ -267,10 +265,6 @@ const starterConfig: ConfigArray = [
     {
         files: ROUTES,
         rules: { "starter/page-composes-only": "error" },
-    },
-    {
-        files: SOURCE,
-        rules: { "starter/stage-tells": "error" },
     },
     {
         files: TESTS,
