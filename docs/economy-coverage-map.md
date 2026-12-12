@@ -127,7 +127,7 @@ Public, health and human services. Duty of care is the constraint — accessibil
 
 ---
 
-`#n` marks a sector's place in the next ten. `world` is the domain world the sector's look is drawn from; the stagecraft sets each world's artefacts become are in `.claude/skills/stagecraft/worlds.md`. A sector whose own artefacts need different sets adds a sets field to its line (`` · sets `a, b, c` ``), which replaces the world's list. Tick a box as you build, and update the counts in the tier headings and the summary table.
+`#n` marks a sector's place in the next ten. `world` is the domain world the sector's look is drawn from. A sector whose own artefacts need different sets adds a sets field to its line (`` · sets `a, b, c` ``), which replaces the world's list. Tick a box as you build, and update the counts in the tier headings and the summary table.
 
 ## Second worlds
 
