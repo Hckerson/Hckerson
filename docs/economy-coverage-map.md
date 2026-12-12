@@ -25,15 +25,15 @@ Ordered so each one forces an interface pattern the two built projects never req
 | #   | Sector                     | Interface archetype                          |
 | --- | -------------------------- | -------------------------------------------- |
 | 01  | Banking & Fintech          | Ledgers, statements, transfers, KYC          |
-| 02  | Logistics & Freight        | Live tracking maps, ETAs, load plans         |
-| 03  | Manufacturing              | Line telemetry, OEE gauges, alarm states     |
-| 04  | Energy & Utilities         | Load curves, tariffs, interval meter data    |
-| 05  | Government & Civic         | Long forms, permits, public records          |
-| 06  | Insurance                  | Quote logic, policy docs, claim workflow     |
-| 07  | HR, Recruitment & Staffing | Hiring pipelines, org charts, shift rotas    |
-| 08  | Agriculture & AgTech       | Season calendars, field maps, yield curves   |
-| 09  | Hospitality & Restaurants  | Floor plans, covers, kitchen display         |
-| 10  | Legal & LegalTech          | Document annotation, clause diffs, billables |
+| 02  | Manufacturing              | Line telemetry, OEE gauges, alarm states     |
+| 03  | Energy & Utilities         | Load curves, tariffs, interval meter data    |
+| 04  | Government & Civic         | Long forms, permits, public records          |
+| 05  | Insurance                  | Quote logic, policy docs, claim workflow     |
+| 06  | HR, Recruitment & Staffing | Hiring pipelines, org charts, shift rotas    |
+| 07  | Agriculture & AgTech       | Season calendars, field maps, yield curves   |
+| 08  | Hospitality & Restaurants  | Floor plans, covers, kitchen display         |
+| 09  | Legal & LegalTech          | Document annotation, clause diffs, billables |
+| 10  | Healthcare                 | Records, appointments, triage                |
 
 ---
 
@@ -41,7 +41,7 @@ Ordered so each one forces an interface pattern the two built projects never req
 
 Extraction and cultivation. Value pulled from land, water and rock — the layer almost no web developer builds for.
 
-- [ ] **Agriculture & AgTech** — Season calendars, field maps, yield curves · `#8` · world `survey-map`
+- [ ] **Agriculture & AgTech** — Season calendars, field maps, yield curves · `#7` · world `survey-map`
 - [ ] **Fishing & Aquaculture** — Catch logs, quota ledgers, vessel tracks · world `survey-map`
 - [ ] **Forestry & Timber** — Parcel maps, growth cycles, harvest plans · world `survey-map`
 - [ ] **Mining & Metals** — Assay tables, site telemetry, ore grades · world `instrument-panel`
@@ -52,8 +52,8 @@ Extraction and cultivation. Value pulled from land, water and rock — the layer
 
 Production and construction. Things get made, assembled or generated — state is physical, continuous and alarming.
 
-- [ ] **Manufacturing** — Line telemetry, OEE gauges, alarm states · `#3` · world `shop-drawing`
-- [ ] **Energy & Utilities** — Load curves, tariffs, interval meter data · `#4` · world `instrument-panel`
+- [ ] **Manufacturing** — Line telemetry, OEE gauges, alarm states · `#2` · world `shop-drawing`
+- [ ] **Energy & Utilities** — Load curves, tariffs, interval meter data · `#3` · world `instrument-panel`
 - [ ] **Construction & AEC** — Gantt schedules, punch lists, site photos · world `site-schedule`
 - [ ] **Automotive** — Configurators, service bays, fleet tables · world `catalogue`
 - [ ] **Aerospace & Defense** — Mission timelines, telemetry streams · world `instrument-panel`
@@ -66,8 +66,8 @@ Production and construction. Things get made, assembled or generated — state i
 
 Trade, movement and consumer services. Goods and people change hands — booking, inventory and location dominate.
 
-- [x] **Logistics & Freight** — Live tracking maps, ETAs, load plans · `#2` · world `survey-map`
-- [ ] **Hospitality & Restaurants** — Floor plans, covers, kitchen display · `#9` · world `service-floor`
+- [x] **Logistics & Freight** — Live tracking maps, ETAs, load plans · world `survey-map`
+- [ ] **Hospitality & Restaurants** — Floor plans, covers, kitchen display · `#8` · world `service-floor`
 - [ ] **E-commerce** — Catalogue, cart, checkout, order status · world `catalogue`
 - [ ] **Retail (physical)** — POS grid, shelf counts, planograms · world `service-floor`
 - [ ] **Transport & Mobility** — Route maps, live vehicles, fare rules · world `live-board`
@@ -89,8 +89,8 @@ Trade, movement and consumer services. Goods and people change hands — booking
 Knowledge, information and capital. Nothing physical moves — the interface is the product, and precision of numbers and documents is the whole job.
 
 - [ ] **Banking & Fintech** — Ledgers, statements, transfers, KYC · `#1` · world `ledger`
-- [ ] **Insurance** — Quote logic, policy docs, claim workflow · `#6` · world `case-file`
-- [ ] **Legal & LegalTech** — Document annotation, clause diffs, billables · `#10` · world `case-file`
+- [ ] **Insurance** — Quote logic, policy docs, claim workflow · `#5` · world `case-file`
+- [ ] **Legal & LegalTech** — Document annotation, clause diffs, billables · `#9` · world `case-file`
 - [ ] **Software** — Docs, dashboards, settings, billing · world `printed-page`
 - [ ] **Consulting** — Engagements, deliverables, case studies · world `printed-page`
 - [ ] **Media & News** — Feeds, articles, editorial workflow · world `printed-page`
@@ -113,9 +113,9 @@ Knowledge, information and capital. Nothing physical moves — the interface is 
 
 Public, health and human services. Duty of care is the constraint — accessibility, audit trails and long regulated forms.
 
-- [ ] **Government & Civic** — Long forms, permits, public records · `#5` · world `case-file`
-- [ ] **HR, Recruitment & Staffing** — Hiring pipelines, org charts, shift rotas · `#7` · world `case-file`
-- [ ] **Healthcare** — Records, appointments, triage · world `care-record`
+- [ ] **Government & Civic** — Long forms, permits, public records · `#4` · world `case-file`
+- [ ] **HR, Recruitment & Staffing** — Hiring pipelines, org charts, shift rotas · `#6` · world `case-file`
+- [ ] **Healthcare** — Records, appointments, triage · `#10` · world `care-record`
 - [ ] **Non-profit** — Donations, campaigns, impact reports · world `ledger`
 - [ ] **Public Safety & Emergency** — Incident dispatch, live units, call logs · world `instrument-panel`
 - [ ] **Childcare & Family Services** — Rosters, ratios, daily parent reports · world `care-record`
@@ -139,4 +139,3 @@ A sector whose work spans two worlds names the second here; a build takes it whe
 | HR, Recruitment & Staffing | `case-file` | `site-schedule` | Shift rotas and staffing, where the week's sequence is the product |
 | Aid & International Development | `survey-map` | `ledger` | Grant tracking, where the money's trail is the product |
 | Marketing & Advertising | `ledger` | `printed-page` | Creative and media work, where the proof and the brief are the product |
-go with the r

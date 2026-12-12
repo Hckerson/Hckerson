@@ -62,7 +62,7 @@ Projects without these read as tutorials.
 
 ## How the four ladders fit together
 
-There are matching ladders for Go (`go/setup/docs`), Python (`python/setup/docs`) and C# (`c#/c#-setup/docs`). Don't run them all at once.
+There are matching ladders for Go (`go/go-setup/docs`), Python (`python/setup/docs`) and C# (`c#/c#-setup/docs`). Don't run them all at once.
 
 | Order | Ladder                  | Why                                                                                           |
 | ----- | ----------------------- | --------------------------------------------------------------------------------------------- |
