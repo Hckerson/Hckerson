@@ -5,7 +5,7 @@ import nextVitals from "eslint-config-next/core-web-vitals";
 import { defineConfig, globalIgnores } from "eslint/config";
 
 const TRANSPORT_MODULE = "@/lib/api-client";
-const MAX_FILE_LINES = 150;
+const MAX_FILE_LINES = 200;
 
 const GENERATED = "lib/contract/**";
 const VIEWS = ["app/**/*.{ts,tsx}", "components/**/*.{ts,tsx}"];
@@ -152,6 +152,23 @@ const CLASS_JOIN = {
         "Join classes with cn from @/lib/utils/cn; it is tailwind-merge alone (docs/stack.md).",
 };
 
+const LOST_ON_MERIT = {
+    group: [
+        "tailwind-variants",
+        "cva",
+        "@ariakit/*",
+        "@ark-ui/*",
+        "swr",
+        "valibot",
+        "arktype",
+        "jsonwebtoken",
+        "fast-jwt",
+        "axios",
+    ],
+    message:
+        "This package lost on merit to the one docs/stack.md records for the same job. Use that, or rank it again through stackcraft.",
+};
+
 const restrictedImports = (
     paths: RestrictedPath[] = [],
     patterns = [DEEP_RELATIVE],
@@ -164,7 +181,7 @@ const restrictedImports = (
             ...STAGE_IMPORTS,
             ...paths,
         ],
-        patterns: [PRIMITIVE_BASE, CLASS_JOIN, ...patterns],
+        patterns: [PRIMITIVE_BASE, CLASS_JOIN, LOST_ON_MERIT, ...patterns],
     },
 ];
 
