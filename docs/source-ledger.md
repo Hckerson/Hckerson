@@ -17,7 +17,6 @@ Two sheets that track where rejected work came from. A "source" is the place a t
 | Material Symbols | Icon set | 1 | Passed over as the Tabler replacement (2026-12-04) |
 | dashboardblocks (`@dashboardblocks`) | Component registry | 2 | Traffic card: the area chart with big figure tabs and the daily bars with a peak label were both its `chart-panel` designs (2026-12-06); the `app-shell` sidebar, look and mechanics (2026-12-06, replaced by PanelUI NavRail) |
 | shadcn blocks (`@shadcn` blocks only, not its primitives) | Component registry | 1 | `sidebar-09` (icon rail plus mail-style panel) passed over for the starter sidebar (2026-12-06) |
-| hirael (`@hirael`) | Component registry | 1 | `app-shell-06` (drill-in sliding layers) passed over for the starter sidebar (2026-12-06) |
 | coss (`@coss`) | Component registry | 1 | Button: passed over in the button rebuild, "they look the same" (2026-12-07). Its Field and Form were kept in the project this ledger came from; neither is installed here yet. |
 | hextaui (`@hextaui`) | Component registry | 1 | Button (feedback flow): passed over in the button rebuild (2026-12-07) |
 | Bevel (`@bevel`, [bevel-ui.vercel.app](https://bevel-ui.vercel.app)) | Component registry | 1 | Button: the Key (keycap) button, struck by the owner in the button rebuild; Taut picked instead (2026-12-07) |
@@ -26,6 +25,8 @@ Two sheets that track where rejected work came from. A "source" is the place a t
 
 | Source | Kind | Why | Date | Still to replace |
 | --- | --- | --- | --- | --- |
+| kibo-ui (`@kibo-ui`, [kibo-ui.com](https://www.kibo-ui.com)) | Component registry | Owner approved permanent ban after confirming Radix-free alternatives for Calendar and Contribution Graph (`@kibo-ui/code-block` pulls Radix; `calendar` and `contribution-graph` pull rejected `date-fns`) | 2026-12-11 | Nothing; never landed |
+| hirael (`@hirael`, [hirael.com](https://hirael.com)) | Component registry | Owner asked for it explicitly ("haiel is banned") during S2 private-work disclosure selection; previously waiting 1 (`app-shell-06`) | 2026-12-11 | Nothing; never landed |
 | neobrutal-ui (`@neobrutal-ui`, [neobrutal-ui.andongmin.com](https://neobrutal-ui.andongmin.com)) | Component registry | Owner asked for it explicitly ("ban neobrutal") after seeing its button and tabs in the button and range-control rebuilds | 2026-12-07 | Nothing; never landed |
 | sunui (`@sunui`, [sunui.synvize.com](https://sunui.synvize.com)) | Component registry | Owner asked for it explicitly ("on sun also", after the keyline ban) after seeing its app shell | 2026-12-06 | Nothing; never landed |
 | keyline-ui (`@keyline-ui`, [keyline-ui.dev](https://keyline-ui.dev)) | Component registry | Owner asked for it explicitly ("hard ban on keyline") after seeing its sidebar | 2026-12-06 | Nothing; never landed |

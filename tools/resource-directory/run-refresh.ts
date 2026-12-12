@@ -1,10 +1,11 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { parseSites } from "./parse.ts";
-import { type Override, renderDirectory, SOURCE } from "./render.ts";
+import { type Addition, type Override, renderDirectory, SOURCE } from "./render.ts";
 import { SUBGROUPS, TOPICS } from "./topics.ts";
 
 const OUTPUT = "docs/resource-directory.md";
 const OVERRIDES = "tools/resource-directory/overrides.json";
+const ADDITIONS = "tools/resource-directory/additions.json";
 const CHECK = process.argv.includes("--check");
 
 const fetchPage = async (subgroup: string) => {
@@ -17,10 +18,12 @@ const fetchPage = async (subgroup: string) => {
 
 const overrides = JSON.parse(readFileSync(OVERRIDES, "utf8")) as Record<string, Override>;
 const sites = (await Promise.all(SUBGROUPS.map(fetchPage))).flat();
-const output = renderDirectory(sites, SUBGROUPS, overrides);
+const additions = JSON.parse(readFileSync(ADDITIONS, "utf8")) as Addition[];
+const output = renderDirectory(sites, SUBGROUPS, overrides, additions);
 const unsorted = [...new Set(sites.map((site) => site.topic))].filter((topic) => !TOPICS[topic]);
 const unknown = Object.keys(overrides).filter((name) => !sites.some((site) => site.name === name));
-const summary = `${sites.length} sites; unsorted topics: ${unsorted.join(", ") || "none"}; overrides with no site: ${unknown.join(", ") || "none"}`;
+const listedTwice = additions.filter((addition) => sites.some((site) => site.name === addition.name)).map((addition) => addition.name);
+const summary = `${sites.length} sites; unsorted topics: ${unsorted.join(", ") || "none"}; overrides with no site: ${unknown.join(", ") || "none"}; additions stealth.pm now lists: ${listedTwice.join(", ") || "none"}`;
 
 if (CHECK) {
     const current = readFileSync(OUTPUT, "utf8");

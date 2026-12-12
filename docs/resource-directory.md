@@ -2,7 +2,8 @@
 
 A tagged snapshot of the Resources section of [stealth.pm](https://www.stealth.pm): outside sites in nine subgroups, each split into topics. Every skill that sources anything reads its part of this file; it widens a sweep and never sets the order. Stealth UI's own components are not part of it and stay out of every source map.
 
-- **Refresh:** `pnpm resources` re-reads the site and rewrites this file; `pnpm resources --check` fails when the site has changed. Never edit the tables by hand: tags live in `tools/resource-directory/overrides.json` (per site) and `topics.ts` (per topic).
+- **Refresh:** `pnpm resources` re-reads the site and rewrites this file; `pnpm resources --check` fails when the site has changed. Never edit the tables by hand: tags live in `tools/resource-directory/overrides.json` (per site), `additions.json` (sources stealth.pm does not list) and `topics.ts` (per topic).
+- **Layers:** the pagecraft layers a source covers, by number, plus `micro` (a micro-interaction on a control) and `effect` (a decorative effect). The `ui-sources` agent sweeps a layer through every row tagged with it, in shuffled order; no row outranks another.
 - **Kind:** registry (a shadcn registry ui-sources can read), library (components without a registry), package (installed through stackcraft), design system (brings its own primitives), reference (to study, never to copy), authoring app, web tool, asset source, reading, service, agent tooling, desktop app.
 - **Status:** `new` means nobody has vetted it yet. Every site is vetted like any other source before it is used; a banned or lint-banned site is never proposed.
 
@@ -26,55 +27,55 @@ A tagged snapshot of the Resources section of [stealth.pm](https://www.stealth.p
 
 | Site | Kind | Status | Used by | What it is |
 | --- | --- | --- | --- | --- |
-| [shadcn/ui](https://ui.shadcn.com) | registry | in source map | pagecraft (ui-sources) | Components you copy into your repo and own. |
-| [21st.dev](https://21st.dev) | registry | in source map | pagecraft (ui-sources) | Community registry of shadcn-style components, installable by command. |
-| [Origin UI](https://originui.com) | registry | lint-banned: built on Radix | pagecraft (ui-sources) | Hundreds of shadcn-compatible variants for inputs and tables. |
+| [shadcn/ui](https://ui.shadcn.com) | registry | vetted 2026-12-11: base-vega items are Base UI; MIT; the fallback; sidebar blocks: ledger waiting 1 | pagecraft (ui-sources); layers 3, 12 | Components you copy into your repo and own. |
+| [21st.dev](https://21st.dev) | registry | vetted 2026-12-11: base depends on the author, read each item's code with the API key; free 2 copies a day, Builder $6/mo | pagecraft (ui-sources); layers micro, effect | Community registry of shadcn-style components, installable by command. |
+| [Origin UI](https://originui.com) | registry | new: built on Radix (port to Base UI on land) | pagecraft (ui-sources) | Hundreds of shadcn-compatible variants for inputs and tables. |
 | [HeroUI](https://www.heroui.com) | design system | lint-banned: built on React Aria | pagecraft (ui-sources) | Themeable React library with polished defaults. |
 | [Mantine](https://mantine.dev) | design system | out: own primitives, Base UI is the base | pagecraft (ui-sources) | Full-featured library with hooks, forms and dates. |
 | [Park UI](https://park-ui.com) | design system | out: built on Ark UI, Base UI is the base | pagecraft (ui-sources) | Styled layer on top of Ark UI. |
 | [Chakra UI](https://chakra-ui.com) | design system | out: own primitives, Base UI is the base | pagecraft (ui-sources) | Accessible, prop-driven components with theming. |
-| [Tailwind Plus](https://tailwindcss.com/plus) | library | new: paid | pagecraft (ui-sources) | Official Tailwind components, templates and blocks. |
-| [Tremor](https://www.tremor.so) | library | new | pagecraft (ui-sources) | Dashboard components and charts on Tailwind. |
-| [Bencho](https://bencho.dev) | registry | new: registry at /r/registry.json | pagecraft (ui-sources) | Interactive UI blocks you can tweak in place before taking the code. |
-| [devl.dev](https://devl.dev) | registry | new: registry @devl, pulls coss primitives (ledger: coss waiting 1) | pagecraft (ui-sources) | Two years of UI experiments, 159 components on the shadcn registry. |
-| [Shoogle](https://shoogle.dev) | registry | new: registry @shoogle | pagecraft (ui-sources) | Search components and blocks across every shadcn registry at once. |
-| [crd-ui](https://crd-ui.juanda.co) | registry | new: registry @crd-ui | pagecraft (ui-sources) | Payment card field with live brand detection and a 3D flip. |
+| [Tailwind Plus](https://tailwindcss.com/plus) | library | vetted 2026-12-11: paid, price unread; React code thought to use Headless UI (out), unverified | pagecraft (ui-sources); layers 9, 11, 12 | Official Tailwind components, templates and blocks. |
+| [Tremor](https://www.tremor.so) | library | vetted 2026-12-11: no registry; repo last push 2025-10; base unverified; Apache-2.0 | pagecraft (ui-sources); layers 6, 10 | Dashboard components and charts on Tailwind. |
+| [Bencho](https://bencho.dev) | registry | vetted 2026-12-11: no primitives; registry at /r/registry.json, not in the index; licence unknown | pagecraft (ui-sources); layers 5-8, 9 | Interactive UI blocks you can tweak in place before taking the code. |
+| [devl.dev](https://devl.dev) | registry | vetted 2026-12-11: registry @devl; 8 Base UI items, pulls coss primitives by URL (ledger: coss waiting 1); licence unknown | pagecraft (ui-sources); layers 5-8, 9, micro, effect | Two years of UI experiments, 159 components on the shadcn registry. |
+| [Shoogle](https://shoogle.dev) | web tool | vetted 2026-12-11: a search tool across registries, not a source (its registry lists 0 items) | pagecraft (ui-sources) | Search components and blocks across every shadcn registry at once. |
+| [crd-ui](https://crd-ui.juanda.co) | registry | vetted 2026-12-11: registry @crd-ui; one item, the payment-card field; licence unknown | pagecraft (ui-sources); layers 5 | Payment card field with live brand detection and a 3D flip. |
 
 ### Micro-interactions
 
 | Site | Kind | Status | Used by | What it is |
 | --- | --- | --- | --- | --- |
-| [interior.dev](https://www.interior.dev) | registry | new: registry @interior | pagecraft (ui-sources), stagecraft | React micro-interactions tuned frame by frame. |
-| [React Bits](https://www.reactbits.dev) | registry | in source map | pagecraft (ui-sources), stagecraft | Animated text, backgrounds and components with prop playgrounds. |
-| [React Bits Pro](https://pro.reactbits.dev) | registry | paid tier of a source-map registry | pagecraft (ui-sources), stagecraft | Paid React Bits tier: marketing and app blocks, templates, and an agent kit that installs them. |
-| [Motion Primitives](https://motion-primitives.com) | registry | in source map | pagecraft (ui-sources), stagecraft | Copy-paste Motion components: text effects, morphing dialogs. |
-| [Fancy Components](https://www.fancycomponents.dev) | registry | new: registry @fancy | pagecraft (ui-sources), stagecraft | Playful, experimental React components with motion. |
-| [Cult UI](https://www.cult-ui.com) | registry | in source map | pagecraft (ui-sources), stagecraft | Distinctive shadcn-compatible components with texture. |
-| [Magic UI](https://magicui.design) | registry | in source map | pagecraft (ui-sources), stagecraft | Animated components for landing pages. |
-| [Aceternity UI](https://ui.aceternity.com) | registry | in source map | pagecraft (ui-sources), stagecraft | Showy Tailwind and Motion effects for heroes. |
-| [Cursify](https://cursify.vercel.app) | library | new | pagecraft (ui-sources), stagecraft | Custom cursor effects as drop-in React components. |
-| [NumberFlow](https://number-flow.barvian.me) | library | new | pagecraft (ui-sources), stagecraft | Animated number transitions with correct digit rolling. |
-| [Animata](https://animata.design) | library | new | pagecraft (ui-sources), stagecraft | Hand-crafted interaction and animation snippets. |
-| [Kokonut UI](https://kokonutui.com) | registry | in use: the user menu (NOTICE) | pagecraft (ui-sources), stagecraft | Modern components with subtle motion. |
-| [Framer University Resources](https://framer.university/resources) | library | new | pagecraft (ui-sources), stagecraft | Free Framer components, effects and templates. |
-| [Rare UI](https://www.rareui.com) | library | new | pagecraft (ui-sources), stagecraft | Animated React components, one file each, installed with the shadcn CLI. |
-| [Transitions.dev](https://transitions.dev) | library | new | pagecraft (ui-sources), stagecraft | The handful of transitions web apps actually need, ready to paste in. |
-| [morphicons](https://www.morphicons.com) | library | new | pagecraft (ui-sources), stagecraft | Morph any SVG icon into another with spring physics. |
-| [Calligraph](https://calligraph.raphaelsalaja.com) | library | new | pagecraft (ui-sources), stagecraft | Fluid text transitions built on Motion. |
-| [Torph](https://torph.lochie.me) | library | new | pagecraft (ui-sources), stagecraft | Animated text component with no dependencies. |
+| [interior.dev](https://www.interior.dev) | registry | vetted 2026-12-11: no primitives; MIT | pagecraft (ui-sources), stagecraft; layers micro | React micro-interactions tuned frame by frame. |
+| [React Bits](https://www.reactbits.dev) | registry | vetted 2026-12-11: no primitives; MIT plus Commons Clause; always the TS and Tailwind variant | pagecraft (ui-sources), stagecraft; layers effect | Animated text, backgrounds and components with prop playgrounds. |
+| [React Bits Pro](https://pro.reactbits.dev) | registry | paid tier of React Bits; not vetted | pagecraft (ui-sources), stagecraft; layers effect, 9 | Paid React Bits tier: marketing and app blocks, templates, and an agent kit that installs them. |
+| [Motion Primitives](https://motion-primitives.com) | registry | vetted 2026-12-11: no primitives (one item mentions react-aria: check it); MIT | pagecraft (ui-sources), stagecraft; layers micro, effect | Copy-paste Motion components: text effects, morphing dialogs. |
+| [Fancy Components](https://www.fancycomponents.dev) | registry | vetted 2026-12-11: no primitives; MIT | pagecraft (ui-sources), stagecraft; layers micro, effect | Playful, experimental React components with motion. |
+| [Cult UI](https://www.cult-ui.com) | registry | vetted 2026-12-11: mixed: 15 Base UI, 18 Radix items (those fail); MIT | pagecraft (ui-sources), stagecraft; layers 3, micro, effect | Distinctive shadcn-compatible components with texture. |
+| [Magic UI](https://magicui.design) | registry | vetted 2026-12-11: bento-grid is Radix (fails), the rest use no primitives; MIT | pagecraft (ui-sources), stagecraft; layers effect, 9 | Animated components for landing pages. |
+| [Aceternity UI](https://ui.aceternity.com) | registry | vetted 2026-12-11: degraded 80.9; 5 Radix items; most items paywalled; proprietary, $169 a year or $199 lifetime; pulls Tabler icons, swap to the chosen set; no reduced motion on its scroll items | pagecraft (ui-sources), stagecraft; layers effect, 9 | Showy Tailwind and Motion effects for heroes. |
+| [Cursify](https://cursify.vercel.app) | library | vetted 2026-12-11: no registry; repo has no licence | pagecraft (ui-sources), stagecraft; layers effect | Custom cursor effects as drop-in React components. |
+| [NumberFlow](https://number-flow.barvian.me) | library | vetted 2026-12-11: a package: goes through stackcraft; MIT | pagecraft (ui-sources), stagecraft; layers micro | Animated number transitions with correct digit rolling. |
+| [Animata](https://animata.design) | library | vetted 2026-12-11: no registry; MIT | pagecraft (ui-sources), stagecraft; layers micro, effect | Hand-crafted interaction and animation snippets. |
+| [Kokonut UI](https://kokonutui.com) | registry | in use: the user menu (NOTICE); vetted 2026-12-11: 3 Base UI items, the rest use no primitives; MIT; Pro $119 lifetime | pagecraft (ui-sources), stagecraft; layers micro, effect, 9, 5-8 | Modern components with subtle motion. |
+| [Framer University Resources](https://framer.university/resources) | reference | vetted 2026-12-11: Framer-only components: a reference, not React code to copy | pagecraft (ui-sources), stagecraft | Free Framer components, effects and templates. |
+| [Rare UI](https://www.rareui.com) | library | vetted 2026-12-11: unreachable (429) on two tries; not checked | pagecraft (ui-sources), stagecraft; layers micro, effect | Animated React components, one file each, installed with the shadcn CLI. |
+| [Transitions.dev](https://transitions.dev) | library | vetted 2026-12-11: licence unknown; not checked | pagecraft (ui-sources), stagecraft; layers micro | The handful of transitions web apps actually need, ready to paste in. |
+| [morphicons](https://www.morphicons.com) | library | vetted 2026-12-11: icon motion; MIT per site; not checked | pagecraft (ui-sources), stagecraft; layers 4, micro | Morph any SVG icon into another with spring physics. |
+| [Calligraph](https://calligraph.raphaelsalaja.com) | library | vetted 2026-12-11: a package: goes through stackcraft; MIT | pagecraft (ui-sources), stagecraft; layers micro | Fluid text transitions built on Motion. |
+| [Torph](https://torph.lochie.me) | library | vetted 2026-12-11: a package: goes through stackcraft; MIT | pagecraft (ui-sources), stagecraft; layers micro, effect | Animated text component with no dependencies. |
 
 ### Agent interfaces
 
 | Site | Kind | Status | Used by | What it is |
 | --- | --- | --- | --- | --- |
-| [Beautiful UI](https://www.beautifului.dev) | registry | new: registry at /r/registry.json | pagecraft (ui-sources) | Primitives for agent products: traces, tool chips, approvals. |
-| [AI Elements](https://ai-sdk.dev/elements) | registry | new: registry @ai-elements | pagecraft (ui-sources) | Vercel's components for chat, reasoning and sources. |
-| [assistant-ui](https://www.assistant-ui.com) | registry | new: registry @assistant-ui | pagecraft (ui-sources) | Composable React primitives for chat interfaces. |
-| [prompt-kit](https://www.prompt-kit.com) | registry | new: registry @prompt-kit | pagecraft (ui-sources) | Prompt inputs, message lists and markdown blocks. |
-| [CopilotKit](https://www.copilotkit.ai) | library | new | pagecraft (ui-sources) | In-app copilots and generative UI wired to app state. |
-| [AICSS](https://aicss.dev) | library | new | pagecraft (ui-sources) | Thinking states, tool calls and citations for agent chat, in React, Vue and Svelte. |
-| [Thinking orbs](https://orbs.jakubantalik.com) | library | new | pagecraft (ui-sources) | Dotted thought-orbs for the wait between prompt and answer. |
-| [Dot Matrix](https://dotmatrix.zzzzshawn.cloud) | registry | new: registry @dotmatrix | pagecraft (ui-sources) | Dot-matrix loaders you install from the shadcn registry and own. |
+| [Beautiful UI](https://www.beautifului.dev) | registry | vetted 2026-12-11: no primitives; registry at /r/registry.json, not in the index; MIT | pagecraft (ui-sources); layers 5-8 | Primitives for agent products: traces, tool chips, approvals. |
+| [AI Elements](https://ai-sdk.dev/elements) | registry | vetted 2026-12-11: degraded 86.1; pulls shadcn names and its own items by URL; licence file not standard | pagecraft (ui-sources); layers 5-8, 10 | Vercel's components for chat, reasoning and sources. |
+| [assistant-ui](https://www.assistant-ui.com) | registry | vetted 2026-12-11: 2 Base UI, 9 Radix items (those fail); MIT | pagecraft (ui-sources); layers 5-8, 10 | Composable React primitives for chat interfaces. |
+| [prompt-kit](https://www.prompt-kit.com) | registry | vetted 2026-12-11: pulls shadcn primitives; MIT | pagecraft (ui-sources); layers 5-8 | Prompt inputs, message lists and markdown blocks. |
+| [CopilotKit](https://www.copilotkit.ai) | library | vetted 2026-12-11: a runtime framework: goes through stackcraft; MIT | pagecraft (ui-sources); layers 10 | In-app copilots and generative UI wired to app state. |
+| [AICSS](https://aicss.dev) | library | vetted 2026-12-11: paid, Personal $89 one-time; not checked | pagecraft (ui-sources); layers 5-8 | Thinking states, tool calls and citations for agent chat, in React, Vue and Svelte. |
+| [Thinking orbs](https://orbs.jakubantalik.com) | library | vetted 2026-12-11: licence unknown; not checked | pagecraft (ui-sources); layers micro, effect | Dotted thought-orbs for the wait between prompt and answer. |
+| [Dot Matrix](https://dotmatrix.zzzzshawn.cloud) | registry | vetted 2026-12-11: registry @dotmatrix; no primitives; licence unverified | pagecraft (ui-sources); layers micro, 6 | Dot-matrix loaders you install from the shadcn registry and own. |
 
 ### Charts, tables & canvases
 
@@ -87,7 +88,7 @@ A tagged snapshot of the Resources section of [stealth.pm](https://www.stealth.p
 | [Embla Carousel](https://www.embla-carousel.com) | package | new | pagecraft (ui-sources), stackcraft | Lightweight carousel with precise swiping. |
 | [Sandpack](https://sandpack.codesandbox.io) | package | new | pagecraft (ui-sources), stackcraft | Live, editable code playgrounds for docs. |
 | [Liveline](https://github.com/benjitaylor/liveline) | package | new | pagecraft (ui-sources), stackcraft | Real-time line chart for React that stays smooth under a live feed. |
-| [dither-kit](https://www.tripwire.sh/dither-kit) | registry | new: registry at /r/registry.json | pagecraft (ui-sources), stackcraft | Dithered charts with a Recharts-style children-as-config API. |
+| [dither-kit](https://www.tripwire.sh/dither-kit) | registry | vetted 2026-12-11: registry at tripwire.sh/r/registry.json (the /dither-kit/r/ path 404s); no primitives; licence unknown | pagecraft (ui-sources), stackcraft; layers 6, 10 | Dithered charts with a Recharts-style children-as-config API. |
 
 ## [Look](https://www.stealth.pm/look) (34)
 
@@ -174,62 +175,62 @@ A tagged snapshot of the Resources section of [stealth.pm](https://www.stealth.p
 
 | Site | Kind | Status | Used by | What it is |
 | --- | --- | --- | --- | --- |
-| [Rive](https://rive.app) | authoring app | new | stagecraft | Interactive, state-machine vector animation with tiny runtimes. |
-| [Jitter](https://jitter.video) | authoring app | new | stagecraft | Motion design for UI, exported as video or Lottie. |
-| [Cavalry](https://cavalry.scenegroup.co) | authoring app | new | stagecraft | Procedural 2D animation for data, type and generative motion. |
-| [Lottie Creator](https://lottiefiles.com/lottie-creator) | authoring app | new | stagecraft | Browser-based editor for making and tweaking Lottie files. |
-| [Lottielab](https://www.lottielab.com) | authoring app | new | stagecraft | Animate in the browser and export Lottie for product UI. |
-| [Theatre.js](https://www.theatrejs.com) | authoring app | new | stagecraft | Visual timeline editor for code-driven animation. |
+| [Rive](https://rive.app) | authoring app | new | stagecraft, pagecraft (ui-sources); layers micro, effect | Interactive, state-machine vector animation with tiny runtimes. |
+| [Jitter](https://jitter.video) | authoring app | new | stagecraft, pagecraft (ui-sources); layers micro, effect | Motion design for UI, exported as video or Lottie. |
+| [Cavalry](https://cavalry.scenegroup.co) | authoring app | new | stagecraft, pagecraft (ui-sources); layers micro, effect | Procedural 2D animation for data, type and generative motion. |
+| [Lottie Creator](https://lottiefiles.com/lottie-creator) | authoring app | new | stagecraft, pagecraft (ui-sources); layers micro, effect | Browser-based editor for making and tweaking Lottie files. |
+| [Lottielab](https://www.lottielab.com) | authoring app | new | stagecraft, pagecraft (ui-sources); layers micro, effect | Animate in the browser and export Lottie for product UI. |
+| [Theatre.js](https://www.theatrejs.com) | authoring app | new | stagecraft, pagecraft (ui-sources); layers micro, effect | Visual timeline editor for code-driven animation. |
 
 ### 3D & spatial
 
 | Site | Kind | Status | Used by | What it is |
 | --- | --- | --- | --- | --- |
-| [Spline](https://spline.design) | authoring app | new | stagecraft | Collaborative 3D design in the browser with web export. |
-| [Blender](https://www.blender.org) | authoring app | in use: headless bakes and renders | stagecraft | Open-source 3D suite for modeling, rendering and animation. |
-| [Houdini](https://www.sidefx.com) | authoring app | new | stagecraft | Procedural 3D and VFX. Steep, and unmatched for simulation. |
-| [Womp](https://womp.com) | authoring app | new | stagecraft | Friendly browser 3D modeling built on soft, blobby shapes. |
-| [Bezi](https://www.bezi.com) | authoring app | new | stagecraft | AI assistant inside the Unity Editor for code, shaders and debugging. |
+| [Spline](https://spline.design) | authoring app | new | stagecraft, pagecraft (ui-sources); layers effect | Collaborative 3D design in the browser with web export. |
+| [Blender](https://www.blender.org) | authoring app | in use: headless bakes and renders | stagecraft, pagecraft (ui-sources); layers effect | Open-source 3D suite for modeling, rendering and animation. |
+| [Houdini](https://www.sidefx.com) | authoring app | new | stagecraft, pagecraft (ui-sources); layers effect | Procedural 3D and VFX. Steep, and unmatched for simulation. |
+| [Womp](https://womp.com) | authoring app | new | stagecraft, pagecraft (ui-sources); layers effect | Friendly browser 3D modeling built on soft, blobby shapes. |
+| [Bezi](https://www.bezi.com) | authoring app | new | stagecraft, pagecraft (ui-sources); layers effect | AI assistant inside the Unity Editor for code, shaders and debugging. |
 
 ### Scanning & splats
 
 | Site | Kind | Status | Used by | What it is |
 | --- | --- | --- | --- | --- |
-| [Luma AI](https://lumalabs.ai/interactive-scenes) | authoring app | new | stagecraft | Turn phone video into interactive 3D scenes. |
-| [Polycam](https://poly.cam) | authoring app | new | stagecraft | Photogrammetry, LiDAR and splat capture on phone or web. |
-| [KIRI Engine](https://www.kiriengine.app) | authoring app | new | stagecraft | 3D scanning app with photogrammetry and Gaussian splatting. |
-| [RealityScan](https://www.unrealengine.com/en-US/realityscan) | authoring app | new | stagecraft | Epic's free app for turning photos into 3D models. |
-| [SuperSplat](https://superspl.at/editor) | authoring app | new | stagecraft | Open-source browser editor for cleaning and publishing splats. |
-| [Depthkit](https://www.depthkit.tv) | authoring app | new | stagecraft | Volumetric video capture for people and performances. |
+| [Luma AI](https://lumalabs.ai/interactive-scenes) | authoring app | new | stagecraft, pagecraft (ui-sources); layers effect | Turn phone video into interactive 3D scenes. |
+| [Polycam](https://poly.cam) | authoring app | new | stagecraft, pagecraft (ui-sources); layers effect | Photogrammetry, LiDAR and splat capture on phone or web. |
+| [KIRI Engine](https://www.kiriengine.app) | authoring app | new | stagecraft, pagecraft (ui-sources); layers effect | 3D scanning app with photogrammetry and Gaussian splatting. |
+| [RealityScan](https://www.unrealengine.com/en-US/realityscan) | authoring app | new | stagecraft, pagecraft (ui-sources); layers effect | Epic's free app for turning photos into 3D models. |
+| [SuperSplat](https://superspl.at/editor) | authoring app | new | stagecraft, pagecraft (ui-sources); layers effect | Open-source browser editor for cleaning and publishing splats. |
+| [Depthkit](https://www.depthkit.tv) | authoring app | new | stagecraft, pagecraft (ui-sources); layers effect | Volumetric video capture for people and performances. |
 
 ### Node & generative
 
 | Site | Kind | Status | Used by | What it is |
 | --- | --- | --- | --- | --- |
-| [TouchDesigner](https://derivative.ca) | authoring app | new | stagecraft | Node-based real-time visuals for installations and live shows. |
-| [cables.gl](https://cables.gl) | authoring app | new | stagecraft | Browser-based node editor for WebGL, exportable to the web. |
-| [Nodes](https://nodes.io) | authoring app | new | stagecraft | Visual programming that composes reusable code blocks into programs. |
-| [Bitspace](https://bitspace.sh) | authoring app | new | stagecraft | Node-based creative canvas for generative experiments. |
+| [TouchDesigner](https://derivative.ca) | authoring app | new | stagecraft, pagecraft (ui-sources); layers effect | Node-based real-time visuals for installations and live shows. |
+| [cables.gl](https://cables.gl) | authoring app | new | stagecraft, pagecraft (ui-sources); layers effect | Browser-based node editor for WebGL, exportable to the web. |
+| [Nodes](https://nodes.io) | authoring app | new | stagecraft, pagecraft (ui-sources); layers effect | Visual programming that composes reusable code blocks into programs. |
+| [Bitspace](https://bitspace.sh) | authoring app | new | stagecraft, pagecraft (ui-sources); layers effect | Node-based creative canvas for generative experiments. |
 
 ### Digital fashion
 
 | Site | Kind | Status | Used by | What it is |
 | --- | --- | --- | --- | --- |
-| [CLO](https://www.clo3d.com) | authoring app | new | stagecraft | Industry-standard 3D garment design and fitting. |
-| [Marvelous Designer](https://www.marvelousdesigner.com) | authoring app | new | stagecraft | Cloth simulation for characters, games and film. |
-| [Style3D](https://www.linctex.com) | authoring app | new | stagecraft | 3D fashion design and digital sampling platform. |
+| [CLO](https://www.clo3d.com) | authoring app | new | stagecraft, pagecraft (ui-sources) | Industry-standard 3D garment design and fitting. |
+| [Marvelous Designer](https://www.marvelousdesigner.com) | authoring app | new | stagecraft, pagecraft (ui-sources) | Cloth simulation for characters, games and film. |
+| [Style3D](https://www.linctex.com) | authoring app | new | stagecraft, pagecraft (ui-sources) | 3D fashion design and digital sampling platform. |
 
 ### Whiteboards
 
 | Site | Kind | Status | Used by | What it is |
 | --- | --- | --- | --- | --- |
-| [tldraw](https://www.tldraw.com) | authoring app | new | stagecraft concept | Infinite canvas, and an SDK for building your own. |
-| [Excalidraw](https://excalidraw.com) | authoring app | new | stagecraft concept | Hand-drawn diagrams with encrypted sharing. |
-| [FigJam](https://www.figma.com/figjam) | authoring app | new | stagecraft concept | Figma's whiteboard for workshops and flows. |
-| [Muse](https://museapp.com) | authoring app | new | stagecraft concept | Spatial canvas for thinking with notes, PDFs and images. |
-| [Whimsical](https://whimsical.com) | authoring app | new | stagecraft concept | Fast flowcharts, wireframes and mind maps. |
-| [Eraser](https://www.eraser.io) | authoring app | new | stagecraft concept | Diagrams as code for architecture docs. |
-| [Miro](https://miro.com) | authoring app | new | stagecraft concept | Large collaborative canvas with templates. |
+| [tldraw](https://www.tldraw.com) | authoring app | new | stagecraft concept, pagecraft (ui-sources) | Infinite canvas, and an SDK for building your own. |
+| [Excalidraw](https://excalidraw.com) | authoring app | new | stagecraft concept, pagecraft (ui-sources) | Hand-drawn diagrams with encrypted sharing. |
+| [FigJam](https://www.figma.com/figjam) | authoring app | new | stagecraft concept, pagecraft (ui-sources) | Figma's whiteboard for workshops and flows. |
+| [Muse](https://museapp.com) | authoring app | new | stagecraft concept, pagecraft (ui-sources) | Spatial canvas for thinking with notes, PDFs and images. |
+| [Whimsical](https://whimsical.com) | authoring app | new | stagecraft concept, pagecraft (ui-sources) | Fast flowcharts, wireframes and mind maps. |
+| [Eraser](https://www.eraser.io) | authoring app | new | stagecraft concept, pagecraft (ui-sources) | Diagrams as code for architecture docs. |
+| [Miro](https://miro.com) | authoring app | new | stagecraft concept, pagecraft (ui-sources) | Large collaborative canvas with templates. |
 
 ## [Build](https://www.stealth.pm/build) (67)
 
@@ -616,3 +617,34 @@ A tagged snapshot of the Resources section of [stealth.pm](https://www.stealth.p
 ## [People](https://www.stealth.pm/people) (0)
 
 No sites listed.
+
+## Added outside Stealth (24)
+
+Component registries the `ui-sources` agent reads that stealth.pm does not list, mostly from the live shadcn index, vetted the same way.
+
+| Site | Kind | Status | Used by | What it is |
+| --- | --- | --- | --- | --- |
+| [7ovr](https://7ovr.com) | registry | vetted 2026-12-11: registry @7ovr; 230 Base UI, 0 Radix; healthy 98.7; MIT free blocks, Pro $119 one-time | pagecraft (ui-sources); layers 9, 10, 11, 12 | Blocks and page kits on Base UI. |
+| [Animate UI](https://animate-ui.com) | registry | vetted 2026-12-11: registry @animate-ui; Base variants import the old @base-ui-components/react, rewrite to @base-ui/react; healthy 98.7; MIT plus Commons Clause | pagecraft (ui-sources); layers 3, micro, effect | Animated primitives with Base and Radix variants. |
+| [AtroUI](https://www.atroui.com) | registry | vetted 2026-12-11: registry @atroui; 37 Base UI, 0 Radix; healthy 98.6; MIT per site | pagecraft (ui-sources); layers 3, 9 | Section blocks and primitives. |
+| [blode](https://blode.co/ui) | registry | vetted 2026-12-11: registry @blode; 46 Base UI, 0 Radix; healthy 98.6; MIT | pagecraft (ui-sources); layers 3, 12 | Primitives and chrome. |
+| [coss](https://coss.com/ui) | registry | vetted 2026-12-11: registry @coss; 54 Base UI primitives, blocks pull them; healthy 96.2; ledger: waiting 1 (button) | pagecraft (ui-sources); layers 3, 5-8 | Base UI primitives and blocks. |
+| [Dashboard Blocks](https://www.dashboardblocks.com) | registry | vetted 2026-12-11: registry @dashboardblocks at /r/base-vega/; healthy 97.9; MIT free tier, $59 / $279 one-time; ledger: waiting 2 | pagecraft (ui-sources); layers 10, 12 | Dashboard and app-shell blocks. |
+| [dashboardcn](https://dashboardcn.com) | registry | vetted 2026-12-11: registry @dashboardcn; pulls shadcn names that install as Base UI; healthy 98.4; MIT | pagecraft (ui-sources); layers 10 | Dashboard blocks. |
+| [dresscode](https://dresscodeui.com) | registry | vetted 2026-12-11: registry @dresscode; uses shadcn primitives; healthy 98.1; MIT; templates $39-49, All Access $149 one-time | pagecraft (ui-sources); layers 1-2, 9, 11 | Themes, fonts and section blocks. |
+| [Facade](https://facadeui.dev) | registry | vetted 2026-12-11: registry @facade; 9 Base UI, 0 Radix; healthy 96.1; MIT | pagecraft (ui-sources); layers 9, 11, micro | Landing sections and templates. |
+| [gridcn](https://gridcn.vercel.app) | registry | vetted 2026-12-11: registry @gridcn; pulls shadcn primitives; healthy 98.6; licence not stated | pagecraft (ui-sources); layers 7-8, 10 | Data grid and table blocks. |
+| [HextaUI](https://hextaui.com) | registry | vetted 2026-12-11: registry @hextaui; 62 Base UI, 0 Radix; healthy 98.7; MIT core, Pro $79 / $249 one-time; ledger: waiting 1 (button) | pagecraft (ui-sources); layers 3, 5-8 | Components for chat, forms, navigation and overlays. |
+| [Hirael](https://hirael.com) | registry | ledger: permanently banned (2026-12-11) | pagecraft (ui-sources) | Blocks and app shells with a Base UI variant. |
+| [Ikada](https://sproutboat.com/ikada) | registry | vetted 2026-12-11: registry @ikada; 23 Base UI, 0 Radix; healthy 98.5; MIT | pagecraft (ui-sources); layers 3, 10 | Dashboard and chart components. |
+| [ilinxa](https://ui.ilinxa.com) | registry | vetted 2026-12-11: registry @ilinxa; pulls shadcn primitives; healthy 98.7; open-source claim only | pagecraft (ui-sources); layers 5-8, 10, 12 | Kanban, node editor, data and app-shell blocks. |
+| [Kibo UI](https://www.kibo-ui.com) | registry | ledger: permanently banned (2026-12-11) | pagecraft (ui-sources) | Composable patterns such as kanban and gantt. |
+| [minidev](https://ui.minidev.pro) | registry | vetted 2026-12-11: registry @minidev; 36 Base UI, 0 Radix; healthy 96.2; MIT per site | pagecraft (ui-sources); layers 3, 5-8, 10, 12 | Components and navigation on Base UI. |
+| [ndeko](https://ui.ndekocode.dev) | registry | vetted 2026-12-11: registry @ndeko; 132 Base UI, 0 Radix, 18 React Aria (skip those); healthy 96.2; MIT; strip its theme and primitives | pagecraft (ui-sources); layers 3, 5-8, 9, 10, 11, 12 | Large block library that pulls its own primitives by URL. |
+| [PanelUI](https://panelui.dev/docs/web) | registry | vetted 2026-12-11: registry @panelui; 88 Base UI, 0 Radix; healthy 98.5; MIT per site | pagecraft (ui-sources); layers 3, 5-8, 10, 12 | Dense app components on Base UI. |
+| [shadcnblocks](https://shadcnblocks.com) | registry | vetted 2026-12-11: registry @shadcnblocks; degraded 74.9; paywalled, base unknown; $149 / $299 / $399 one-time | pagecraft (ui-sources); layers 9, 11 | Large marketing block catalogue. |
+| [SmoothUI](https://smoothui.dev) | registry | vetted 2026-12-11: registry @smoothui; 31 Base UI, 6 Radix (those fail); healthy 98.7; MIT | pagecraft (ui-sources); layers micro, 9 | Micro-interactions and section blocks. |
+| [Tailark](https://tailark.com) | registry | vetted 2026-12-11: registry @tailark; degraded 75.1; mostly paywalled; 4 Radix items; free tier, $249 / $299 / $499 one-time | pagecraft (ui-sources); layers 9, 11 | Marketing blocks. |
+| [Taut UI](https://taut-ui.com) | registry | vetted 2026-12-11: registry @taut-ui; 39 Base UI primitives; healthy 98.1; licence not stated | pagecraft (ui-sources); layers 3 | Primitives with pressed-surface detail. |
+| [tweakcn](https://tweakcn.com) | web tool | vetted 2026-12-11: theme generator, read by URL; Apache-2.0 | pagecraft (ui-sources); layers 1-2 | Visual theme editor that writes shadcn tokens. |
+| [Velora](https://velora.colorlib.com) | registry | vetted 2026-12-11: registry @velora; no primitives; healthy 98.6; MIT free tier, paid tiers coming | pagecraft (ui-sources); layers 9, 12 | Marketing sections and navbars. |

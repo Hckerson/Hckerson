@@ -1,58 +1,353 @@
 {
-    "Base UI": { "status": "in use: the primitive base" },
-    "Recharts": { "status": "in use" },
-    "Kokonut UI": { "kind": "registry", "status": "in use: the user menu (NOTICE)" },
-    "Motion": { "status": "in use" },
-    "GSAP": { "status": "in use: the stage's only scroll owner" },
-    "Lenis": { "status": "in use" },
-    "Three.js": { "status": "in use" },
-    "React Three Fiber": { "status": "in use" },
-    "Next.js": { "status": "in use" },
-    "React": { "status": "in use" },
-    "Tailwind CSS": { "status": "in use" },
-    "Claude Code": { "status": "in use" },
-    "VS Code": { "status": "in use" },
-    "Context7": { "status": "in use" },
-    "Poly Haven": { "status": "in use: stage textures and HDRIs" },
-    "Blender": { "status": "in use: headless bakes and renders" },
-    "Playwright MCP": { "status": "not allowed: no MCP browser server (global rule)" },
-    "Radix Primitives": { "status": "lint-banned" },
-    "React Aria": { "status": "lint-banned" },
-    "Origin UI": { "kind": "registry", "status": "lint-banned: built on Radix" },
-    "HeroUI": { "kind": "design system", "status": "lint-banned: built on React Aria" },
-    "Chakra UI": { "kind": "design system", "status": "out: own primitives, Base UI is the base" },
-    "Mantine": { "kind": "design system", "status": "out: own primitives, Base UI is the base" },
-    "Park UI": { "kind": "design system", "status": "out: built on Ark UI, Base UI is the base" },
-    "Ark UI": { "kind": "package", "status": "out: Base UI is the base" },
-    "Headless UI": { "kind": "package", "status": "out: Base UI is the base" },
-    "Tabler Icons": { "status": "ledger: permanently banned" },
-    "Remix Icon": { "status": "ledger: waiting 1; lint-banned" },
-    "Lucide": { "status": "lint-banned: Solar is the set" },
-    "Phosphor": { "status": "lint-banned: Solar is the set" },
-    "Heroicons": { "status": "lint-banned: Solar is the set" },
-    "Iconoir": { "status": "lint-banned: Solar is the set" },
-    "Hugeicons": { "status": "shadcn iconLibrary only; Solar is the set" },
-    "Radix Icons": { "status": "out: Solar is the set" },
-    "shadcn/ui": { "kind": "registry", "status": "in source map" },
-    "21st.dev": { "kind": "registry", "status": "in source map" },
-    "Aceternity UI": { "kind": "registry", "status": "in source map" },
-    "Magic UI": { "kind": "registry", "status": "in source map" },
-    "Cult UI": { "kind": "registry", "status": "in source map" },
-    "Motion Primitives": { "kind": "registry", "status": "in source map" },
-    "React Bits": { "kind": "registry", "status": "in source map" },
-    "React Bits Pro": { "kind": "registry", "status": "paid tier of a source-map registry" },
-    "Fancy Components": { "kind": "registry", "status": "new: registry @fancy" },
-    "interior.dev": { "kind": "registry", "status": "new: registry @interior" },
-    "crd-ui": { "kind": "registry", "status": "new: registry @crd-ui" },
-    "Shoogle": { "kind": "registry", "status": "new: registry @shoogle" },
-    "devl.dev": { "kind": "registry", "status": "new: registry @devl, pulls coss primitives (ledger: coss waiting 1)" },
-    "Bencho": { "kind": "registry", "status": "new: registry at /r/registry.json" },
-    "Beautiful UI": { "kind": "registry", "status": "new: registry at /r/registry.json" },
-    "dither-kit": { "kind": "registry", "status": "new: registry at /r/registry.json" },
-    "prompt-kit": { "kind": "registry", "status": "new: registry @prompt-kit" },
-    "assistant-ui": { "kind": "registry", "status": "new: registry @assistant-ui" },
-    "AI Elements": { "kind": "registry", "status": "new: registry @ai-elements" },
-    "Dot Matrix": { "kind": "registry", "status": "new: registry @dotmatrix" },
-    "Tailwind Plus": { "kind": "library", "status": "new: paid" },
-    "Mobbin": { "status": "connector available in Claude sessions" }
+    "Base UI": {
+        "status": "in use: the primitive base"
+    },
+    "Recharts": {
+        "status": "in use"
+    },
+    "Kokonut UI": {
+        "kind": "registry",
+        "status": "in use: the user menu (NOTICE); vetted 2026-12-11: 3 Base UI items, the rest use no primitives; MIT; Pro $119 lifetime",
+        "layers": "micro, effect, 9, 5-8"
+    },
+    "Motion": {
+        "status": "in use"
+    },
+    "GSAP": {
+        "status": "in use: the stage's only scroll owner"
+    },
+    "Lenis": {
+        "status": "in use"
+    },
+    "Three.js": {
+        "status": "in use"
+    },
+    "React Three Fiber": {
+        "status": "in use"
+    },
+    "Next.js": {
+        "status": "in use"
+    },
+    "React": {
+        "status": "in use"
+    },
+    "Tailwind CSS": {
+        "status": "in use"
+    },
+    "Claude Code": {
+        "status": "in use"
+    },
+    "VS Code": {
+        "status": "in use"
+    },
+    "Context7": {
+        "status": "in use"
+    },
+    "Poly Haven": {
+        "status": "in use: stage textures and HDRIs"
+    },
+    "Blender": {
+        "status": "in use: headless bakes and renders",
+        "layers": "effect"
+    },
+    "Playwright MCP": {
+        "status": "not allowed: no MCP browser server (global rule)"
+    },
+    "Radix Primitives": {
+        "status": "lint-banned"
+    },
+    "React Aria": {
+        "status": "lint-banned"
+    },
+    "Origin UI": {
+        "kind": "registry",
+        "status": "new: built on Radix (port to Base UI on land)"
+    },
+    "HeroUI": {
+        "kind": "design system",
+        "status": "lint-banned: built on React Aria"
+    },
+    "Chakra UI": {
+        "kind": "design system",
+        "status": "out: own primitives, Base UI is the base"
+    },
+    "Mantine": {
+        "kind": "design system",
+        "status": "out: own primitives, Base UI is the base"
+    },
+    "Park UI": {
+        "kind": "design system",
+        "status": "out: built on Ark UI, Base UI is the base"
+    },
+    "Ark UI": {
+        "kind": "package",
+        "status": "out: Base UI is the base"
+    },
+    "Headless UI": {
+        "kind": "package",
+        "status": "out: Base UI is the base"
+    },
+    "Tabler Icons": {
+        "status": "ledger: permanently banned"
+    },
+    "Remix Icon": {
+        "status": "ledger: waiting 1; lint-banned"
+    },
+    "Lucide": {
+        "status": "lint-banned: Solar is the set"
+    },
+    "Phosphor": {
+        "status": "lint-banned: Solar is the set"
+    },
+    "Heroicons": {
+        "status": "lint-banned: Solar is the set"
+    },
+    "Iconoir": {
+        "status": "lint-banned: Solar is the set"
+    },
+    "Hugeicons": {
+        "status": "shadcn iconLibrary only; Solar is the set"
+    },
+    "Radix Icons": {
+        "status": "out: Solar is the set"
+    },
+    "shadcn/ui": {
+        "kind": "registry",
+        "status": "vetted 2026-12-11: base-vega items are Base UI; MIT; the fallback; sidebar blocks: ledger waiting 1",
+        "layers": "3, 12"
+    },
+    "21st.dev": {
+        "kind": "registry",
+        "status": "vetted 2026-12-11: base depends on the author, read each item's code with the API key; free 2 copies a day, Builder $6/mo",
+        "layers": "micro, effect"
+    },
+    "Aceternity UI": {
+        "kind": "registry",
+        "status": "vetted 2026-12-11: degraded 80.9; 5 Radix items; most items paywalled; proprietary, $169 a year or $199 lifetime; pulls Tabler icons, swap to the chosen set; no reduced motion on its scroll items",
+        "layers": "effect, 9"
+    },
+    "Magic UI": {
+        "kind": "registry",
+        "status": "vetted 2026-12-11: bento-grid is Radix (fails), the rest use no primitives; MIT",
+        "layers": "effect, 9"
+    },
+    "Cult UI": {
+        "kind": "registry",
+        "status": "vetted 2026-12-11: mixed: 15 Base UI, 18 Radix items (those fail); MIT",
+        "layers": "3, micro, effect"
+    },
+    "Motion Primitives": {
+        "kind": "registry",
+        "status": "vetted 2026-12-11: no primitives (one item mentions react-aria: check it); MIT",
+        "layers": "micro, effect"
+    },
+    "React Bits": {
+        "kind": "registry",
+        "status": "vetted 2026-12-11: no primitives; MIT plus Commons Clause; always the TS and Tailwind variant",
+        "layers": "effect"
+    },
+    "React Bits Pro": {
+        "kind": "registry",
+        "status": "paid tier of React Bits; not vetted",
+        "layers": "effect, 9"
+    },
+    "Fancy Components": {
+        "kind": "registry",
+        "status": "vetted 2026-12-11: no primitives; MIT",
+        "layers": "micro, effect"
+    },
+    "interior.dev": {
+        "kind": "registry",
+        "status": "vetted 2026-12-11: no primitives; MIT",
+        "layers": "micro"
+    },
+    "crd-ui": {
+        "kind": "registry",
+        "status": "vetted 2026-12-11: registry @crd-ui; one item, the payment-card field; licence unknown",
+        "layers": "5"
+    },
+    "Shoogle": {
+        "kind": "web tool",
+        "status": "vetted 2026-12-11: a search tool across registries, not a source (its registry lists 0 items)"
+    },
+    "devl.dev": {
+        "kind": "registry",
+        "status": "vetted 2026-12-11: registry @devl; 8 Base UI items, pulls coss primitives by URL (ledger: coss waiting 1); licence unknown",
+        "layers": "5-8, 9, micro, effect"
+    },
+    "Bencho": {
+        "kind": "registry",
+        "status": "vetted 2026-12-11: no primitives; registry at /r/registry.json, not in the index; licence unknown",
+        "layers": "5-8, 9"
+    },
+    "Beautiful UI": {
+        "kind": "registry",
+        "status": "vetted 2026-12-11: no primitives; registry at /r/registry.json, not in the index; MIT",
+        "layers": "5-8"
+    },
+    "dither-kit": {
+        "kind": "registry",
+        "status": "vetted 2026-12-11: registry at tripwire.sh/r/registry.json (the /dither-kit/r/ path 404s); no primitives; licence unknown",
+        "layers": "6, 10"
+    },
+    "prompt-kit": {
+        "kind": "registry",
+        "status": "vetted 2026-12-11: pulls shadcn primitives; MIT",
+        "layers": "5-8"
+    },
+    "assistant-ui": {
+        "kind": "registry",
+        "status": "vetted 2026-12-11: 2 Base UI, 9 Radix items (those fail); MIT",
+        "layers": "5-8, 10"
+    },
+    "AI Elements": {
+        "kind": "registry",
+        "status": "vetted 2026-12-11: degraded 86.1; pulls shadcn names and its own items by URL; licence file not standard",
+        "layers": "5-8, 10"
+    },
+    "Dot Matrix": {
+        "kind": "registry",
+        "status": "vetted 2026-12-11: registry @dotmatrix; no primitives; licence unverified",
+        "layers": "micro, 6"
+    },
+    "Tailwind Plus": {
+        "kind": "library",
+        "status": "vetted 2026-12-11: paid, price unread; React code thought to use Headless UI (out), unverified",
+        "layers": "9, 11, 12"
+    },
+    "Mobbin": {
+        "status": "connector available in Claude sessions"
+    },
+    "Tremor": {
+        "status": "vetted 2026-12-11: no registry; repo last push 2025-10; base unverified; Apache-2.0",
+        "layers": "6, 10"
+    },
+    "Cursify": {
+        "status": "vetted 2026-12-11: no registry; repo has no licence",
+        "layers": "effect"
+    },
+    "NumberFlow": {
+        "status": "vetted 2026-12-11: a package: goes through stackcraft; MIT",
+        "layers": "micro"
+    },
+    "Animata": {
+        "status": "vetted 2026-12-11: no registry; MIT",
+        "layers": "micro, effect"
+    },
+    "Rare UI": {
+        "status": "vetted 2026-12-11: unreachable (429) on two tries; not checked",
+        "layers": "micro, effect"
+    },
+    "Transitions.dev": {
+        "status": "vetted 2026-12-11: licence unknown; not checked",
+        "layers": "micro"
+    },
+    "morphicons": {
+        "status": "vetted 2026-12-11: icon motion; MIT per site; not checked",
+        "layers": "4, micro"
+    },
+    "Calligraph": {
+        "status": "vetted 2026-12-11: a package: goes through stackcraft; MIT",
+        "layers": "micro"
+    },
+    "Torph": {
+        "status": "vetted 2026-12-11: a package: goes through stackcraft; MIT",
+        "layers": "micro, effect"
+    },
+    "Framer University Resources": {
+        "status": "vetted 2026-12-11: Framer-only components: a reference, not React code to copy",
+        "kind": "reference"
+    },
+    "CopilotKit": {
+        "status": "vetted 2026-12-11: a runtime framework: goes through stackcraft; MIT",
+        "layers": "10"
+    },
+    "AICSS": {
+        "status": "vetted 2026-12-11: paid, Personal $89 one-time; not checked",
+        "layers": "5-8"
+    },
+    "Thinking orbs": {
+        "status": "vetted 2026-12-11: licence unknown; not checked",
+        "layers": "micro, effect"
+    },
+    "Rive": {
+        "status": "new",
+        "layers": "micro, effect"
+    },
+    "Jitter": {
+        "status": "new",
+        "layers": "micro, effect"
+    },
+    "Cavalry": {
+        "status": "new",
+        "layers": "micro, effect"
+    },
+    "Lottie Creator": {
+        "status": "new",
+        "layers": "micro, effect"
+    },
+    "Lottielab": {
+        "status": "new",
+        "layers": "micro, effect"
+    },
+    "Theatre.js": {
+        "status": "new",
+        "layers": "micro, effect"
+    },
+    "Spline": {
+        "status": "new",
+        "layers": "effect"
+    },
+    "Houdini": {
+        "status": "new",
+        "layers": "effect"
+    },
+    "Womp": {
+        "status": "new",
+        "layers": "effect"
+    },
+    "Bezi": {
+        "status": "new",
+        "layers": "effect"
+    },
+    "Luma AI": {
+        "status": "new",
+        "layers": "effect"
+    },
+    "Polycam": {
+        "status": "new",
+        "layers": "effect"
+    },
+    "KIRI Engine": {
+        "status": "new",
+        "layers": "effect"
+    },
+    "RealityScan": {
+        "status": "new",
+        "layers": "effect"
+    },
+    "SuperSplat": {
+        "status": "new",
+        "layers": "effect"
+    },
+    "Depthkit": {
+        "status": "new",
+        "layers": "effect"
+    },
+    "TouchDesigner": {
+        "status": "new",
+        "layers": "effect"
+    },
+    "cables.gl": {
+        "status": "new",
+        "layers": "effect"
+    },
+    "Nodes": {
+        "status": "new",
+        "layers": "effect"
+    },
+    "Bitspace": {
+        "status": "new",
+        "layers": "effect"
+    }
 }
