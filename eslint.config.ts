@@ -168,6 +168,18 @@ const BANNED_ICON_SETS = {
         "This icon set is banned (docs/source-ledger.md, or Radix Icons by the primitive base); Iconify does not bring it back.",
 };
 
+const LEDGER_BANS = {
+    group: [
+        "@tabler/*",
+        "@mingcute/react",
+        "@remixicon/*",
+        "@mantine/*",
+        "@park-ui/*",
+    ],
+    message:
+        "This source is permanently banned (docs/source-ledger.md). Pick another through ui-sources or stackcraft.",
+};
+
 const restrictedImports = (
     paths: RestrictedPath[] = [],
     patterns = [DEEP_RELATIVE],
@@ -179,7 +191,7 @@ const restrictedImports = (
             { name: "nanoid", message: ID_SOURCE },
             ...paths,
         ],
-        patterns: [PRIMITIVE_BASE, CLASS_JOIN, LOST_ON_MERIT, BANNED_ICON_SETS, ...patterns],
+        patterns: [PRIMITIVE_BASE, CLASS_JOIN, LOST_ON_MERIT, BANNED_ICON_SETS, LEDGER_BANS, ...patterns],
     },
 ];
 
