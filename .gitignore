@@ -23,6 +23,7 @@
 # misc
 .DS_Store
 *.pem
+*.code-workspace
 
 # debug
 npm-debug.log*
@@ -49,3 +50,6 @@ __pycache__/
 
 # generated output (design OS and other generators)
 /generated/
+
+# Owner skill kit (proprietary)
+/.agents/
