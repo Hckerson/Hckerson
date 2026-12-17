@@ -2,9 +2,9 @@ import { describe, expect, it } from "vitest";
 import { HOME_ROUTE } from "@/lib/constants";
 import { internalPath } from "./internal-path";
 
-describe("post-login redirect targets", () => {
+describe("internal redirect targets", () => {
     it("keeps a path within the app", () => {
-        expect(internalPath("/dashboard/settings")).toBe("/dashboard/settings");
+        expect(internalPath("/work/case-study")).toBe("/work/case-study");
     });
 
     it("refuses an absolute url pointing off-site", () => {
