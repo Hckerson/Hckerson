@@ -1,0 +1,258 @@
+{
+    "name": "Aderibigbe Emmanuel",
+    "name_caps": "ADERIBIGBE EMMANUEL",
+    "title": "Full-Stack Software Engineer",
+    "contact": {
+        "location": "Ikeja, Lagos, Nigeria",
+        "email": "emmanueladeribigbe415@gmail.com",
+        "links": [
+            {
+                "key": "github",
+                "label_v00": "GitHub",
+                "label_v01": "github.com/Hckerson",
+                "url": "https://github.com/Hckerson"
+            },
+            {
+                "key": "linkedin",
+                "label_v00": "LinkedIn",
+                "label_v01": "linkedin.com/in/hckerson",
+                "url": "https://www.linkedin.com/in/hckerson"
+            },
+            {
+                "key": "x",
+                "label_v00": "X",
+                "label_v01": "x.com/theHckerson",
+                "url": "https://x.com/theHckerson"
+            },
+            {
+                "key": "portfolio",
+                "label_v00": "Portfolio",
+                "label_v01": "hckerson.vercel.app",
+                "url": "https://hckerson.vercel.app"
+            }
+        ]
+    },
+    "education": {
+        "degree": "B.Sc. Computer Engineering",
+        "school": "Obafemi Awolowo University",
+        "abbrev": "OAU",
+        "city": "Ile-Ife",
+        "country": "Nigeria",
+        "dates": "2023 – Expected 2028",
+        "cgpa": "4.55 / 5.00 (First Class)",
+        "coursework": "Data Structures &amp; Algorithms, Database Systems, Operating Systems, Computer Networks"
+    },
+    "summary": {
+        "v00": "Full-stack engineer building payments, identity and verification systems in production with TypeScript, NestJS, PostgreSQL, React and Next.js. Owns features from schema to interface and brings automated testing and CI to every codebase.",
+        "v01": "Full-stack engineer building <b>payments, identity and verification systems</b> in production with TypeScript, <b>NestJS, PostgreSQL, React and Next.js</b>. Owns features from schema to interface and brings <b>automated testing and CI</b> to every codebase."
+    },
+    "experience": [
+        {
+            "role": "Full-Stack Developer",
+            "org": "Vouchmark",
+            "dates": "Sep 2025 – Present",
+            "arrangement": "Remote",
+            "note": "Business-verification platform: registry and tax checks, trust scores, vendor monitoring and a prepaid wallet",
+            "bullets": [
+                {
+                    "id": "payments",
+                    "v00": "Owned the payments and billing system: wallet ledger, Paystack reconciliation, refunds, chargebacks, VAT invoicing and spend controls across 5 paid products. Caught test-mode payments booked as revenue and eliminated duplicate charges at source.",
+                    "v01": "Owned the <b>payments and billing system</b>: wallet ledger, Paystack reconciliation, refunds, chargebacks, VAT invoicing and spend controls across <b>5 paid products</b>. Caught <b>test-mode payments booked as revenue</b> and eliminated <b>duplicate charges</b> at source."
+                },
+                {
+                    "id": "ai-verification",
+                    "v00": "Rebuilt AI document verification for company-registry and tax certificates, moving verdicts from model output into deterministic code, backed by an accuracy evaluation harness and prompt-injection guards.",
+                    "v01": "Rebuilt <b>AI document verification</b> for company-registry and tax certificates, moving verdicts from model output into deterministic code, backed by an <b>accuracy evaluation harness</b> and prompt-injection guards."
+                },
+                {
+                    "id": "quality",
+                    "v00": "Established the API's CI pipeline, which had never actually run, and made tests part of every change; restored vendor monitoring after three upstream sources failed, closing a race that could double-charge.",
+                    "v01": "Established the API's <b>CI pipeline</b>, which had never actually run, and made tests part of every change; restored vendor monitoring after three upstream sources failed, closing a race that could double-charge."
+                },
+                {
+                    "id": "admin-system",
+                    "v00": "Designed the admin console's shared component system behind its payments, KYB, disputes and compliance screens.",
+                    "v01": "Designed the <b>admin console's shared component system</b> behind its payments, KYB, disputes and compliance screens."
+                }
+            ]
+        },
+        {
+            "role": "Full-Stack Engineer",
+            "org": "Tekcify",
+            "dates": "Oct 2025 – Present",
+            "arrangement": "Remote, part-time",
+            "note": "Shared identity provider and internal admin platform serving 28,000+ active users across 50+ countries (5 products)",
+            "bullets": [
+                {
+                    "id": "two-factor",
+                    "v00": "Built two-factor authentication end to end across the identity provider, sign-in UI, account dashboard and admin console: enrollment, email-based recovery, backup-code login and support-led reset.",
+                    "v01": "Built <b>two-factor authentication end to end</b> across the identity provider, sign-in UI, account dashboard and admin console: enrollment, email-based recovery, backup-code login and support-led reset."
+                },
+                {
+                    "id": "sessions",
+                    "v00": "Fixed a session-lifetime flaw in the shared sign-in service, where 30-day sessions renewed on every visit and never expired, adding an absolute cap and <code>max_age</code>; closed two redirect-hijacking paths.",
+                    "v01": "Fixed a <b>session-lifetime flaw</b> in the shared sign-in service, where 30-day sessions renewed on every visit and never expired, adding an absolute cap and <code>max_age</code>; closed two <b>redirect-hijacking</b> paths."
+                },
+                {
+                    "id": "admin-platform",
+                    "v00": "Built admin dashboards for 5 products (users, revenue, analytics and service health), plus role management and incident alerting.",
+                    "v01": "Built <b>admin dashboards for 5 products</b> (users, revenue, analytics and service health), plus role management and incident alerting."
+                },
+                {
+                    "id": "ci",
+                    "v00": "Set up CI across 4 product repositories, including Postgres-backed integration and end-to-end tests for the identity provider.",
+                    "v01": "Set up <b>CI across 4 product repositories</b>, including Postgres-backed integration and end-to-end tests for the identity provider."
+                }
+            ]
+        }
+    ],
+    "projects": [
+        {
+            "name": "Client Education Platform",
+            "tagline": "Freelance, pre-launch",
+            "year": "2026",
+            "stack": "NestJS · Prisma · PostgreSQL · Next.js · Paystack · GitHub Actions",
+            "bullets": [
+                {
+                    "id": "architecture",
+                    "v00": "Architected the platform and built its backend and admin console: contests and judging, mentoring, school management and an in-app Paystack wallet, serving students, guardians, schools, mentors and judges.",
+                    "v01": "Architected the platform and built its <b>backend and admin console</b>: contests and judging, mentoring, school management and an in-app <b>Paystack wallet</b>, serving students, guardians, schools, mentors and judges."
+                },
+                {
+                    "id": "compliance",
+                    "v00": "Implemented child-safety compliance (guardian consent with age checks, a tamper-proof audit log, data-subject requests and a breach register), with the client's policy requirements automated as acceptance tests.",
+                    "v01": "Implemented <b>child-safety compliance</b> (guardian consent with age checks, a tamper-proof audit log, data-subject requests and a breach register), with the client's policy requirements automated as acceptance tests."
+                },
+                {
+                    "id": "release-gate",
+                    "v00": "Built the release gate: every pull request runs end-to-end tests against a real Postgres database, type-check, lint and an API-contract check that keeps both frontends in sync.",
+                    "v01": "Built the <b>release gate</b>: every pull request runs end-to-end tests against a real Postgres database, type-check, lint and an API-contract check that keeps both frontends in sync."
+                }
+            ]
+        },
+        {
+            "name": "Keyhold",
+            "tagline": "Personal, live",
+            "year": "2026",
+            "stack": "NestJS · TypeScript · PostgreSQL · Prisma · Stripe · Next.js · React Query",
+            "bullets": [
+                {
+                    "id": "marketplace",
+                    "v00": "Designed and built a property marketplace end to end (listings, search, offers, Stripe escrow and generated purchase agreements) across buyer, seller and admin portals.",
+                    "v01": "Designed and built a <b>property marketplace</b> end to end (listings, search, offers, <b>Stripe escrow</b> and generated purchase agreements) across buyer, seller and admin portals."
+                },
+                {
+                    "id": "tests",
+                    "v00": "Backed it with acceptance-criteria and accessibility tests, which caught an escrow release that could fire twice.",
+                    "v01": "Backed it with <b>acceptance-criteria and accessibility tests</b>, which caught an escrow release that could fire twice."
+                }
+            ]
+        }
+    ],
+    "skills_v00": [
+        {
+            "k": "Languages &amp; Tools",
+            "v": [
+                "TypeScript",
+                "JavaScript",
+                "Go",
+                "C#",
+                "Python",
+                "SQL",
+                "Git",
+                "Docker",
+                "Vercel",
+                "Claude Code",
+                "Cursor"
+            ]
+        },
+        {
+            "k": "Backend",
+            "v": [
+                "NestJS",
+                "Node.js",
+                "REST APIs",
+                "PostgreSQL",
+                "Prisma",
+                "Drizzle",
+                "Redis"
+            ]
+        },
+        {
+            "k": "Frontend",
+            "v": ["React", "Next.js", "Tailwind CSS", "React Query", "Zustand"]
+        },
+        {
+            "k": "Testing &amp; CI",
+            "v": [
+                "Jest",
+                "Vitest",
+                "Supertest",
+                "Testing Library",
+                "fast-check",
+                "GitHub Actions"
+            ]
+        },
+        {
+            "k": "Security &amp; Payments",
+            "v": [
+                "OAuth 2.0 / OIDC",
+                "JWT",
+                "RBAC",
+                "TOTP MFA",
+                "CSP &amp; CSRF",
+                "Paystack",
+                "Stripe"
+            ]
+        }
+    ],
+    "skills_v01": [
+        {
+            "k": "Languages",
+            "v": ["TypeScript", "JavaScript", "Go", "C#", "Python", "SQL"]
+        },
+        {
+            "k": "Backend",
+            "v": [
+                "NestJS",
+                "Node.js",
+                "REST APIs",
+                "PostgreSQL",
+                "Prisma",
+                "Drizzle",
+                "Redis"
+            ]
+        },
+        {
+            "k": "Frontend",
+            "v": ["React", "Next.js", "Tailwind CSS", "React Query", "Zustand"]
+        },
+        {
+            "k": "Testing &amp; CI",
+            "v": [
+                "Jest",
+                "Vitest",
+                "Supertest",
+                "Testing Library",
+                "fast-check",
+                "GitHub Actions"
+            ]
+        },
+        {
+            "k": "Security &amp; Payments",
+            "v": [
+                "OAuth 2.0 / OIDC",
+                "JWT",
+                "RBAC",
+                "TOTP MFA",
+                "CSP &amp; CSRF",
+                "Paystack",
+                "Stripe"
+            ]
+        },
+        {
+            "k": "Tools",
+            "v": ["Git", "Docker", "Vercel", "Claude Code", "Cursor"]
+        }
+    ]
+}
