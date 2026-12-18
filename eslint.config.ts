@@ -151,6 +151,11 @@ const LOST_ON_MERIT = {
         "jsonwebtoken",
         "fast-jwt",
         "axios",
+        "gray-matter",
+        "@next/mdx",
+        "velite",
+        "next-mdx-remote",
+        "@sanity/client",
     ],
     message:
         "This package lost on merit to the one docs/stack.md records for the same job. Use that, or rank it again through stackcraft.",
@@ -191,7 +196,14 @@ const restrictedImports = (
             { name: "nanoid", message: ID_SOURCE },
             ...paths,
         ],
-        patterns: [PRIMITIVE_BASE, CLASS_JOIN, LOST_ON_MERIT, BANNED_ICON_SETS, LEDGER_BANS, ...patterns],
+        patterns: [
+            PRIMITIVE_BASE,
+            CLASS_JOIN,
+            LOST_ON_MERIT,
+            BANNED_ICON_SETS,
+            LEDGER_BANS,
+            ...patterns,
+        ],
     },
 ];
 

@@ -15,6 +15,8 @@
         "contract": "node tools/contract/run-generate-contract.ts",
         "contract:check": "node tools/contract/run-generate-contract.ts --check",
         "lint": "eslint",
+        "resume:sync": "node tools/resume/run-sync-resume.ts",
+        "resume:check": "node tools/resume/run-sync-resume.ts --check",
         "prepare": "git config --unset-all core.hooksPath || exit 0",
         "contract:parity": "node tools/contract/run-generate-contract.ts --parity"
     },
@@ -23,11 +25,17 @@
         "@tanstack/react-query": "^5.108.7",
         "class-variance-authority": "0.7.1",
         "colorjs.io": "0.7.1",
+        "hast-util-to-jsx-runtime": "^2.3.7",
         "next": "16.5.1",
         "react": "19.3.1",
         "react-dom": "19.3.1",
+        "remark-gfm": "^4.0.1",
+        "remark-parse": "^11.0.0",
+        "remark-rehype": "^11.1.2",
         "server-only": "^0.0.1",
         "tailwind-merge": "^3.7.3",
+        "unified": "^11.0.5",
+        "yaml": "^2.9.1",
         "zod": "^4.6.7"
     },
     "devDependencies": {
