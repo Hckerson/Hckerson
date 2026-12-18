@@ -7,7 +7,8 @@ export interface Site {
     url: string;
 }
 
-const LD_JSON = /<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g;
+const LD_JSON =
+    /<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g;
 
 const isEntry = (value: Record<string, unknown>) =>
     typeof value.url === "string" &&

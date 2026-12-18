@@ -96,7 +96,10 @@ describe("schema-to-zod", () => {
         expect(
             zodExpression({
                 type: "object",
-                properties: { name: { type: "string" }, id: { type: "string" } },
+                properties: {
+                    name: { type: "string" },
+                    id: { type: "string" },
+                },
                 required: ["id", "name"],
             }),
         ).toBe('z.object({"id": z.string(),"name": z.string(),})');

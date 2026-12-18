@@ -41,8 +41,7 @@ export const apiClient = {
         method: Method = "GET",
         body?: unknown,
         options?: RequestOptions,
-    ) =>
-        send<ApiResponse<T>>(`${API_BASE_URL}${url}`, method, body, options),
+    ) => send<ApiResponse<T>>(`${API_BASE_URL}${url}`, method, body, options),
 };
 
 export const local = {
