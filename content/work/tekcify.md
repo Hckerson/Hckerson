@@ -17,7 +17,7 @@ summary: Built end-to-end 2FA, fixed unbounded session renewal and redirect hija
 resumeKey: Tekcify
 evidence: []
 privateReason: The shared identity provider and internal admin platform are private production systems owned by Tekcify.
-draft: true
+draft: false
 ---
 
 ## Problem

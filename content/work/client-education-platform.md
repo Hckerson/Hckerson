@@ -18,7 +18,7 @@ summary: Architected a multi-role education platform with child-safety complianc
 resumeKey: Client Education Platform
 evidence: []
 privateReason: Pre-launch freelance engagement; the client remains unnamed and repositories stay private until public launch and permission.
-draft: true
+draft: false
 ---
 
 ## Problem

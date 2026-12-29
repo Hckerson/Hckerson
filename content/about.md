@@ -2,7 +2,7 @@
 title: About Aderibigbe Emmanuel
 summary: Full-stack software engineer in Lagos building payments, identity, and verification systems with TypeScript, NestJS, PostgreSQL, React, and Next.js.
 updatedAt: "2026-12-18"
-draft: true
+draft: false
 ---
 
 I am Aderibigbe Emmanuel, a full-stack software engineer based in Ikeja, Lagos, Nigeria. I build payments, identity, and verification systems in production with TypeScript, NestJS, PostgreSQL, React, and Next.js.

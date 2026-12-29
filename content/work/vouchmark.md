@@ -17,7 +17,7 @@ summary: Owned payments, deterministic AI document verification, API CI, and the
 resumeKey: Vouchmark
 evidence: []
 privateReason: Production repositories and internal admin consoles belong to Vouchmark and are private.
-draft: true
+draft: false
 ---
 
 ## Problem
