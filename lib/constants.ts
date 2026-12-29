@@ -15,6 +15,7 @@ export const WRITING_ROUTE = "/writing";
 export const RESUME_ROUTE = "/resume";
 export const CONTACT_ROUTE = "/contact";
 export const RESUME_PDF_ROUTE = "/resume.pdf";
+export const BEACON_ROUTE = "/api/beacon";
 export const RESUME_DOWNLOAD_NAME = "Aderibigbe-Emmanuel-Resume.pdf";
 export const FEED_ROUTE = "/writing/feed.xml";
 export const SITEMAP_ROUTE = "/sitemap.xml";

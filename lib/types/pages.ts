@@ -1,0 +1,63 @@
+import type { AvailabilityView } from "@/lib/content/availability";
+import type { ENQUIRY_FIELDS } from "@/lib/site/constants";
+import type { EnquiryKind } from "@/lib/types/enquiry";
+import type {
+    AboutDoc,
+    ApproachItem,
+    CaseStudy,
+    CaseStudySummary,
+    PostSummary,
+} from "@/lib/types/content";
+import type {
+    ResumeEducation,
+    ResumeExperience,
+    ResumeLink,
+    ResumeProject,
+} from "@/lib/types/resume";
+
+export type ResumeEntry =
+    | { kind: "experience"; entry: ResumeExperience }
+    | { kind: "project"; entry: ResumeProject };
+
+export type Identity = { name: string; title: string };
+
+export type HomeView = {
+    identity: Identity;
+    caseStudies: CaseStudySummary[];
+    approach: readonly ApproachItem[];
+    availability: AvailabilityView;
+    latestPosts: PostSummary[];
+};
+
+export type CaseStudyView = {
+    study: CaseStudy;
+    related: CaseStudySummary[];
+    relatedPosts: PostSummary[];
+    resumeEntry: ResumeEntry | undefined;
+};
+
+export type Headshot = {
+    src: string;
+    width: number;
+    height: number;
+    alt: string;
+};
+
+export type AboutView = {
+    about: AboutDoc;
+    identity: Identity;
+    education: ResumeEducation;
+    profiles: ResumeLink[];
+    location: string;
+    headshot: Headshot;
+};
+
+export type ContactView = {
+    identity: Identity;
+    email: string;
+    location: string;
+    availability: AvailabilityView;
+    kinds: readonly EnquiryKind[];
+    fields: typeof ENQUIRY_FIELDS;
+    formToken: string;
+};

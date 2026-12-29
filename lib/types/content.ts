@@ -48,3 +48,7 @@ export type ApproachItem = {
     statement: string;
     caseStudySlug: string;
 };
+
+export type CaseStudySummary = CaseStudyMeta & { readingMinutes: number };
+
+export type PostSummary = PostMeta & { readingMinutes: number };
