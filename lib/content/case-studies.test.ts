@@ -8,18 +8,21 @@ import { APPROACH_ITEMS } from "@/lib/data/approach";
 import { HOME_CASE_STUDY_SLUGS } from "@/lib/data/home";
 
 describe("case studies loader", () => {
-    it("loads and validates all drafted launch case studies in order", () => {
+    it("loads and validates all launch case studies in order", () => {
         const studies = readAllCaseStudies({ includeDrafts: true });
 
         expect(studies.map((study) => study.slug)).toEqual([
             ...HOME_CASE_STUDY_SLUGS,
         ]);
-        expect(studies.every((study) => study.draft)).toBe(true);
     });
 
-    it("excludes drafts by default so unpublished work never builds", () => {
+    it("publishes every approved launch case study", () => {
         const published = readAllCaseStudies();
-        expect(published).toEqual([]);
+
+        expect(published.map((study) => study.slug)).toEqual([
+            ...HOME_CASE_STUDY_SLUGS,
+        ]);
+        expect(published.every((study) => !study.draft)).toBe(true);
     });
 
     it("resolves every approach item slug to a real case study", () => {

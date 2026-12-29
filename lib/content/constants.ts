@@ -46,3 +46,7 @@ export const CONTENT_PATHS = {
     writingDir: "content/writing",
     aboutFile: "content/about.md",
 } as const;
+
+export const HOME_LATEST_POSTS = 3;
+
+export const RELATED_LIMIT = 3;
