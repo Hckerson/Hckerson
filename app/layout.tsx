@@ -9,6 +9,7 @@ import {
     SITE_URL,
 } from "@/lib/constants";
 import { themeScript } from "@/lib/theme/script";
+import { fontVariables } from "@/app/fonts";
 
 export const metadata: Metadata = {
     metadataBase: new URL(SITE_URL),
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
     return (
-        <html lang="en" suppressHydrationWarning>
+        <html lang="en" className={fontVariables} suppressHydrationWarning>
             <head>
                 <script dangerouslySetInnerHTML={{ __html: themeScript }} />
             </head>
