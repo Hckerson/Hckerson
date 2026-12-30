@@ -57,9 +57,10 @@ export const parseFrontmatter = (
     }
 
     try {
+        const [, frontmatter = "", body = ""] = match;
         return {
-            data: parseYaml(match[1]),
-            body: match[2].trim(),
+            data: parseYaml(frontmatter),
+            body: body.trim(),
         };
     } catch (error) {
         const message =

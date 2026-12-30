@@ -6,11 +6,13 @@ type Method = "GET" | "POST" | "PATCH" | "PUT" | "DELETE";
 type RequestOptions = Omit<RequestInit, "method" | "body">;
 
 export class HttpError extends Error {
-    constructor(
-        readonly status: number,
-        readonly body: unknown,
-    ) {
+    readonly status: number;
+    readonly body: unknown;
+
+    constructor(status: number, body: unknown) {
         super(REQUEST_FAILED);
+        this.status = status;
+        this.body = body;
     }
 }
 
@@ -26,7 +28,7 @@ const send = async <T>(
         ...options,
         method,
         headers: { ...JSON_HEADERS, ...options.headers },
-        body: body === undefined ? undefined : JSON.stringify(body),
+        body: body === undefined ? null : JSON.stringify(body),
     });
     const data: unknown = await response.json().catch(() => null);
 

@@ -36,7 +36,8 @@ describe("case studies loader", () => {
 
     it("ranks related case studies by shared domain count and excludes self", () => {
         const studies = readAllCaseStudies({ includeDrafts: true });
-        const vouchmark = studies[0];
+        const [vouchmark] = studies;
+        if (!vouchmark) throw new Error("expected at least one case study");
         const related = relatedCaseStudies(vouchmark, studies, 3);
 
         expect(related.length).toBeGreaterThan(0);

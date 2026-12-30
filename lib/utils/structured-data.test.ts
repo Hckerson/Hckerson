@@ -23,7 +23,7 @@ describe("structured-data", () => {
         const json = serializeJsonLd(node);
 
         expect(node["@type"]).toBe("Person");
-        expect(node.sameAs).toEqual(urls);
+        expect(node["sameAs"]).toEqual(urls);
         expect(json).not.toContain("telephone");
         expect(json).not.toContain("+234");
     });
@@ -35,7 +35,7 @@ describe("structured-data", () => {
         ]);
 
         expect(list["@type"]).toBe("BreadcrumbList");
-        expect(list.itemListElement).toEqual([
+        expect(list["itemListElement"]).toEqual([
             expect.objectContaining({ position: 1, name: "Home" }),
             expect.objectContaining({ position: 2, name: "Work" }),
         ]);

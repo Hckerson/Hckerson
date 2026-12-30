@@ -70,8 +70,8 @@ describe("extract-transport-to-hook", () => {
 
         expect(plan.skips).toEqual([]);
         expect(plan.extractions).toHaveLength(1);
-        expect(plan.extractions[0].name).toBe("useUsers");
-        expect(plan.extractions[0].hookPath).toBe("/lib/hooks/use-users.ts");
+        expect(plan.extractions[0]?.name).toBe("useUsers");
+        expect(plan.extractions[0]?.hookPath).toBe("/lib/hooks/use-users.ts");
 
         applyExtraction(project, plan);
 
@@ -107,7 +107,7 @@ describe("extract-transport-to-hook", () => {
 
         const plan = planExtraction(project, "");
 
-        expect(plan.extractions[0].parameters).toEqual([
+        expect(plan.extractions[0]?.parameters).toEqual([
             { name: "id", type: "string" },
         ]);
 
@@ -140,7 +140,7 @@ describe("extract-transport-to-hook", () => {
         const plan = planExtraction(project, "");
 
         expect(plan.extractions).toEqual([]);
-        expect(plan.skips[0].reason).toContain("non-GET");
+        expect(plan.skips[0]?.reason).toContain("non-GET");
     });
 
     it("skips calls whose arguments depend on non-primitive local values", () => {
@@ -159,7 +159,7 @@ describe("extract-transport-to-hook", () => {
         const plan = planExtraction(project, "");
 
         expect(plan.extractions).toEqual([]);
-        expect(plan.skips[0].reason).toContain("filters");
+        expect(plan.skips[0]?.reason).toContain("filters");
     });
 
     it("names the hook after the contract operation it calls", () => {
@@ -177,8 +177,8 @@ describe("extract-transport-to-hook", () => {
         const plan = planExtraction(project, "");
 
         expect(plan.skips).toEqual([]);
-        expect(plan.extractions[0].name).toBe("useUsersFindOne");
-        expect(plan.extractions[0].hookPath).toBe(
+        expect(plan.extractions[0]?.name).toBe("useUsersFindOne");
+        expect(plan.extractions[0]?.hookPath).toBe(
             "/lib/hooks/use-users-find-one.ts",
         );
     });
@@ -200,7 +200,7 @@ describe("extract-transport-to-hook", () => {
         const plan = planExtraction(project, "");
 
         expect(plan.extractions).toHaveLength(1);
-        expect(plan.skips[0].reason).toContain("already claims");
+        expect(plan.skips[0]?.reason).toContain("already claims");
     });
 
     it("refuses to overwrite a hook file that already exists", () => {
@@ -219,7 +219,7 @@ describe("extract-transport-to-hook", () => {
         const plan = planExtraction(project, "");
 
         expect(plan.extractions).toEqual([]);
-        expect(plan.skips[0].reason).toContain("already exists");
+        expect(plan.skips[0]?.reason).toContain("already exists");
     });
 
     it("leaves existing hooks alone", () => {

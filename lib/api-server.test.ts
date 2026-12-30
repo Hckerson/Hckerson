@@ -2,8 +2,14 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { API_BASE_URL } from "@/lib/constants";
 import { backendFetch } from "./api-server";
 
+const firstCall = () => {
+    const call = vi.mocked(fetch).mock.calls[0];
+    if (!call) throw new Error("fetch was not called");
+    return call;
+};
+
 const headersOfLastCall = () => {
-    const [, init] = vi.mocked(fetch).mock.calls[0];
+    const [, init] = firstCall();
     return new Headers(init?.headers);
 };
 
@@ -28,7 +34,7 @@ describe("calling the backend from the server", () => {
     it("resolves the path against the backend, not the app origin", async () => {
         await backendFetch("/api/users/me");
 
-        expect(vi.mocked(fetch).mock.calls[0][0]).toBe(
+        expect(firstCall()[0]).toBe(
             `${API_BASE_URL}/api/users/me`,
         );
     });
@@ -36,7 +42,7 @@ describe("calling the backend from the server", () => {
     it("never serves a stale response", async () => {
         await backendFetch("/api/users/me");
 
-        const [, init] = vi.mocked(fetch).mock.calls[0];
+        const [, init] = firstCall();
         expect(init?.cache).toBe("no-store");
     });
 });

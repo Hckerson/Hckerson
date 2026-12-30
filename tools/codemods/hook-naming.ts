@@ -8,7 +8,7 @@ const words = (value: string): string[] =>
 
 export const pascalCase = (value: string): string =>
     words(value)
-        .map((word) => word[0].toUpperCase() + word.slice(1).toLowerCase())
+        .map((word) => word.charAt(0).toUpperCase() + word.slice(1).toLowerCase())
         .join("");
 
 export const kebabCase = (value: string): string =>

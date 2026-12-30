@@ -82,7 +82,7 @@ export const checkResume = async (paths: SyncPaths): Promise<CheckResult> => {
         [TARGET_DATA, dataTarget],
         [TARGET_META, metaTarget],
         [TARGET_PDF, pdfTarget],
-    ]) {
+    ] as const) {
         if (!existsSync(filePath)) {
             issues.push(`Missing ${label}; run pnpm resume:sync`);
         }

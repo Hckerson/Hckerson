@@ -12,8 +12,8 @@ const manifest = JSON.parse(
 ) as Record<string, Record<string, string> | undefined>;
 
 const installed = Object.keys({
-    ...manifest.dependencies,
-    ...manifest.devDependencies,
+    ...manifest["dependencies"],
+    ...manifest["devDependencies"],
 });
 
 const record = new Map(

@@ -93,7 +93,9 @@ describe("posts loader", () => {
         });
 
         const studies = readAllCaseStudies({ includeDrafts: true });
-        const related = relatedCaseStudiesForPost(posts[0], studies);
+        const [firstPost] = posts;
+        if (!firstPost) throw new Error("expected at least one post");
+        const related = relatedCaseStudiesForPost(firstPost, studies);
         expect(related[0]?.slug).toBe("tekcify");
     });
 });

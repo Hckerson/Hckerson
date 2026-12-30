@@ -58,7 +58,7 @@ export const readPostBySlug = (
 export const postNeighbours = <T extends PostMeta>(
     slug: string,
     posts: T[],
-): { newer?: T; older?: T } => {
+): { newer?: T | undefined; older?: T | undefined } => {
     const index = posts.findIndex((post) => post.slug === slug);
     if (index === -1) return {};
 

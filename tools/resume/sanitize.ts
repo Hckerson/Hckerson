@@ -13,9 +13,9 @@ export const TARGET_PDF = "public/resume.pdf";
 
 export type SyncPaths = {
     rootDir: string;
-    sourceDir?: string;
-    sourceJson?: string;
-    sourcePdf?: string;
+    sourceDir?: string | undefined;
+    sourceJson?: string | undefined;
+    sourcePdf?: string | undefined;
 };
 
 export const sha256 = (data: Buffer | string): string =>
@@ -53,24 +53,24 @@ export const sanitizeResumeSource = (raw: unknown) => {
 
     const record = raw as Record<string, unknown>;
     const rawContact =
-        record.contact && typeof record.contact === "object"
-            ? (record.contact as Record<string, unknown>)
+        record["contact"] && typeof record["contact"] === "object"
+            ? (record["contact"] as Record<string, unknown>)
             : {};
 
     return publicResumeSchema.parse({
-        name: record.name,
-        name_caps: record.name_caps,
-        title: record.title,
+        name: record["name"],
+        name_caps: record["name_caps"],
+        title: record["title"],
         contact: {
-            location: rawContact.location,
-            email: rawContact.email,
-            links: rawContact.links,
+            location: rawContact["location"],
+            email: rawContact["email"],
+            links: rawContact["links"],
         },
-        education: record.education,
-        summary: record.summary,
-        experience: record.experience,
-        projects: record.projects,
-        skills_v00: record.skills_v00,
-        skills_v01: record.skills_v01,
+        education: record["education"],
+        summary: record["summary"],
+        experience: record["experience"],
+        projects: record["projects"],
+        skills_v00: record["skills_v00"],
+        skills_v01: record["skills_v01"],
     });
 };
