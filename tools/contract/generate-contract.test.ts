@@ -1,10 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { JsonSchema, openApiDocument } from "./openapi-document";
+import { type JsonSchema, openApiDocument } from "./openapi-document";
 import {
     responseDataSchema,
     routeBuilder,
     routeKey,
     routesFile,
+    schemaSides,
     schemasFile,
 } from "./generate-contract";
 import {
@@ -60,6 +61,76 @@ describe("schema-to-zod", () => {
                 required: ["avatar"],
             }),
         ).toBe('z.object({"avatar": z.string().nullable(),})');
+    });
+
+    it("keeps every key of a free-form object instead of stripping them", () => {
+        expect(
+            zodExpression({ type: "object", additionalProperties: true }),
+        ).toBe("z.record(z.string(), z.unknown())");
+        expect(
+            zodExpression({ type: "object", additionalProperties: {} }),
+        ).toBe("z.record(z.string(), z.unknown())");
+        expect(
+            zodExpression({
+                type: "object",
+                additionalProperties: { type: "string" },
+            }),
+        ).toBe("z.record(z.string(), z.string())");
+        expect(
+            zodExpression({ type: "object", additionalProperties: false }),
+        ).toBe("z.object({})");
+    });
+
+    it("emits length and item bounds on both sides", () => {
+        expect(
+            zodExpression({ type: "string", minLength: 8, maxLength: 72 }),
+        ).toBe("z.string().min(8).max(72)");
+        expect(
+            zodExpression({
+                type: "array",
+                items: { type: "string" },
+                minItems: 1,
+                maxItems: 100,
+            }),
+        ).toBe("z.array(z.string()).min(1).max(100)");
+    });
+
+    it("checks formats only on the request side", () => {
+        const request = { request: true, shared: new Set<string>() };
+
+        expect(zodExpression({ type: "string", format: "email" })).toBe(
+            "z.string()",
+        );
+        expect(
+            zodExpression({ type: "string", format: "email" }, request),
+        ).toBe("z.email()");
+        expect(zodExpression({ type: "string", format: "uuid" }, request)).toBe(
+            "z.uuid()",
+        );
+        expect(
+            zodExpression(
+                { type: "string", format: "date-time", maxLength: 40 },
+                request,
+            ),
+        ).toBe("z.iso.datetime({ offset: true }).max(40)");
+        expect(zodExpression({ type: "string", format: "date" }, request)).toBe(
+            "z.string()",
+        );
+    });
+
+    it("points a request schema at the request variant of a shared schema", () => {
+        expect(
+            zodExpression(
+                { $ref: "#/components/schemas/Address" },
+                { request: true, shared: new Set(["Address"]) },
+            ),
+        ).toBe("addressRequestSchema");
+        expect(
+            zodExpression(
+                { $ref: "#/components/schemas/Address" },
+                { request: false, shared: new Set(["Address"]) },
+            ),
+        ).toBe("addressSchema");
     });
 
     it("references other schemas by their generated const name", () => {
@@ -322,6 +393,100 @@ describe("schemasFile", () => {
         expect(file).toContain(
             "export type LoginDto = z.infer<typeof loginDtoSchema>;",
         );
+    });
+});
+
+describe("schemaSides", () => {
+    const ref = (name: string) => ({ $ref: `#/components/schemas/${name}` });
+    const document = openApiDocument.parse({
+        paths: {
+            "/api/users/{id}": {
+                patch: {
+                    ...envelopeOperation("Users_update", ref("User")),
+                    parameters: [
+                        { name: "id", in: "path", schema: ref("UserId") },
+                    ],
+                    requestBody: {
+                        content: {
+                            "application/json": { schema: ref("Update") },
+                        },
+                    },
+                },
+            },
+        },
+        components: {
+            schemas: {
+                UserId: { type: "string", format: "uuid" },
+                Address: {
+                    type: "object",
+                    properties: { email: { type: "string", format: "email" } },
+                },
+                Update: {
+                    type: "object",
+                    properties: { address: ref("Address") },
+                },
+                User: {
+                    type: "object",
+                    properties: { id: ref("UserId"), address: ref("Address") },
+                },
+            },
+        },
+    });
+
+    it("follows references from request bodies, parameters and responses", () => {
+        const sides = schemaSides(document);
+
+        expect([...sides.request].sort()).toEqual([
+            "Address",
+            "Update",
+            "UserId",
+        ]);
+        expect([...sides.response].sort()).toEqual([
+            "Address",
+            "User",
+            "UserId",
+        ]);
+    });
+
+    it("keeps shared schemas structural and adds a request variant", () => {
+        const file = schemasFile(
+            document.components?.schemas ?? {},
+            schemaSides(document),
+        );
+
+        expect(file).toContain(
+            'export const addressSchema = z.object({"email": z.string().optional(),});',
+        );
+        expect(file).toContain(
+            'export const addressRequestSchema = z.object({"email": z.email().optional(),});',
+        );
+        expect(file).toContain(
+            'export const updateSchema = z.object({"address": addressRequestSchema.optional(),});',
+        );
+        expect(file).toContain(
+            'export const userSchema = z.object({"address": addressSchema.optional(),"id": userIdSchema.optional(),});',
+        );
+        expect(file.indexOf("addressRequestSchema =")).toBeLessThan(
+            file.indexOf("updateSchema ="),
+        );
+    });
+
+    it("emits formats on a schema only requests reach", () => {
+        const file = schemasFile(
+            {
+                LoginDto: {
+                    type: "object",
+                    properties: { email: { type: "string", format: "email" } },
+                    required: ["email"],
+                },
+            },
+            { request: new Set(["LoginDto"]), response: new Set() },
+        );
+
+        expect(file).toContain(
+            'export const loginDtoSchema = z.object({"email": z.email(),});',
+        );
+        expect(file).not.toContain("loginDtoRequestSchema");
     });
 });
 

@@ -5,35 +5,89 @@ const REF_PREFIX = "#/components/schemas/";
 export const refName = (ref: string): string => ref.slice(REF_PREFIX.length);
 
 export const schemaConstName = (name: string): string =>
-    `${name[0].toLowerCase()}${name.slice(1)}Schema`;
+    `${name.charAt(0).toLowerCase()}${name.slice(1)}Schema`;
+
+export const requestSchemaConstName = (name: string): string =>
+    `${name.charAt(0).toLowerCase()}${name.slice(1)}RequestSchema`;
+
+export interface ZodOptions {
+    request: boolean;
+    shared: ReadonlySet<string>;
+}
+
+const STRUCTURAL: ZodOptions = { request: false, shared: new Set() };
+
+const REQUEST_FORMATS: Record<string, string> = {
+    email: "z.email()",
+    uuid: "z.uuid()",
+    "date-time": "z.iso.datetime({ offset: true })",
+};
 
 const enumExpression = (values: (string | number)[]): string =>
     values.every((value) => typeof value === "string")
         ? `z.enum([${values.map((value) => JSON.stringify(value)).join(", ")}])`
         : `z.union([${values.map((value) => `z.literal(${JSON.stringify(value)})`).join(", ")}])`;
 
-export const zodExpression = (schema: JsonSchema): string => {
-    if (schema.$ref) return schemaConstName(refName(schema.$ref));
+const bounds = (min: number | undefined, max: number | undefined): string =>
+    `${min === undefined ? "" : `.min(${min})`}${max === undefined ? "" : `.max(${max})`}`;
+
+const stringExpression = (schema: JsonSchema, options: ZodOptions): string => {
+    const format = options.request
+        ? REQUEST_FORMATS[schema.format ?? ""]
+        : undefined;
+
+    return `${format ?? "z.string()"}${bounds(schema.minLength, schema.maxLength)}`;
+};
+
+const referenceExpression = (ref: string, options: ZodOptions): string => {
+    const name = refName(ref);
+
+    return options.request && options.shared.has(name)
+        ? requestSchemaConstName(name)
+        : schemaConstName(name);
+};
+
+export const zodExpression = (
+    schema: JsonSchema,
+    options: ZodOptions = STRUCTURAL,
+): string => {
+    if (schema.$ref) return referenceExpression(schema.$ref, options);
     if (schema.enum) return enumExpression(schema.enum);
 
     switch (schema.type) {
         case "string":
-            return "z.string()";
+            return stringExpression(schema, options);
         case "number":
         case "integer":
             return "z.number()";
         case "boolean":
             return "z.boolean()";
         case "array":
-            return `z.array(${schema.items ? zodExpression(schema.items) : "z.unknown()"})`;
+            return `z.array(${schema.items ? zodExpression(schema.items, options) : "z.unknown()"})${bounds(schema.minItems, schema.maxItems)}`;
         case "object":
-            return objectExpression(schema);
+            return objectExpression(schema, options);
         default:
             return "z.unknown()";
     }
 };
 
-const objectExpression = (schema: JsonSchema): string => {
+const recordExpression = (
+    values: true | JsonSchema,
+    options: ZodOptions,
+): string =>
+    `z.record(z.string(), ${values === true ? "z.unknown()" : zodExpression(values, options)})`;
+
+const objectExpression = (schema: JsonSchema, options: ZodOptions): string => {
+    const { additionalProperties, properties } = schema;
+
+    if (
+        properties === undefined &&
+        additionalProperties !== undefined &&
+        additionalProperties !== false
+    ) {
+        return recordExpression(additionalProperties, options);
+    }
+
     const required = new Set(schema.required ?? []);
     const entries = Object.entries(schema.properties ?? {})
         .sort(([a], [b]) => a.localeCompare(b))
@@ -41,7 +95,7 @@ const objectExpression = (schema: JsonSchema): string => {
             const nullable = value.nullable ? ".nullable()" : "";
             const optional = required.has(property) ? "" : ".optional()";
 
-            return `${JSON.stringify(property)}: ${zodExpression(value)}${nullable}${optional},`;
+            return `${JSON.stringify(property)}: ${zodExpression(value, options)}${nullable}${optional},`;
         });
 
     return `z.object({${entries.join("")}})`;
@@ -74,6 +128,9 @@ export const referencedSchemas = (schema: JsonSchema): string[] => {
         ...(schema.items ? [schema.items] : []),
         ...(schema.allOf ?? []),
         ...Object.values(schema.properties ?? {}),
+        ...(typeof schema.additionalProperties === "object"
+            ? [schema.additionalProperties]
+            : []),
     ];
 
     return children.reduce(
@@ -97,7 +154,9 @@ export const orderByDependency = (
 
         visiting.add(name);
 
-        for (const dependency of referencedSchemas(schemas[name]).sort()) {
+        for (const dependency of referencedSchemas(
+            schemas[name] ?? {},
+        ).sort()) {
             if (schemas[dependency]) visit(dependency);
         }
 
@@ -108,4 +167,23 @@ export const orderByDependency = (
     for (const name of Object.keys(schemas).sort()) visit(name);
 
     return ordered;
+};
+
+export const reachableSchemas = (
+    roots: JsonSchema[],
+    schemas: Record<string, JsonSchema>,
+): Set<string> => {
+    const reached = new Set<string>();
+    const pending = roots.flatMap(referencedSchemas);
+
+    for (let name = pending.pop(); name !== undefined; name = pending.pop()) {
+        const schema = schemas[name];
+
+        if (reached.has(name) || !schema) continue;
+
+        reached.add(name);
+        pending.push(...referencedSchemas(schema));
+    }
+
+    return reached;
 };
