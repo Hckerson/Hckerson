@@ -26,13 +26,12 @@ const HEADER = `# Resource directory
 A tagged snapshot of the Resources section of [stealth.pm](${SOURCE}): outside sites in nine subgroups, each split into topics. Every skill that sources anything reads its part of this file; it widens a sweep and never sets the order. Stealth UI's own components are not part of it and stay out of every source map.
 
 - **Refresh:** \`pnpm resources\` re-reads the site and rewrites this file; \`pnpm resources --check\` fails when the site has changed. Never edit the tables by hand: tags live in \`tools/resource-directory/overrides.json\` (per site), \`additions.json\` (sources stealth.pm does not list) and \`topics.ts\` (per topic).
-- **Layers:** the pagecraft layers a source covers, by number, plus \`micro\` (a micro-interaction on a control), \`effect\` (a decorative effect), \`check\` (a tool that tunes or verifies values: contrast, easing, SVG and images; never a source), \`inspo\` (a real product to learn structure, flow and states from; never a source and never its look) and \`tool\` (an app to design, generate, prototype or plan in; not a source, used when a need calls for it). A tag says where a source is known to have parts, not a limit: any code source (kind \`registry\`, \`library\` or \`design system\`) can supply any component layer, so the \`ui-sources\` agent sweeps every code source tagged with a layer from 3 to 12, \`micro\` or \`effect\` for each component need, and packages, authoring apps and asset sources only for their own tags, in shuffled order; no row outranks another.
-- **Kind:** registry (a shadcn registry ui-sources can read), library (components without a registry), package (installed through stackcraft), design system (brings its own primitives), reference (to study, never to copy), authoring app, web tool, asset source, reading, service, agent tooling, desktop app.
+- **Layers:** the pagecraft layers a source covers, by number, plus \`micro\` (a micro-interaction on a control), \`effect\` (a decorative effect), \`check\` (a tool that tunes or verifies values: contrast, easing, SVG and images; never a source), \`inspo\` (a real product to learn structure, flow and states from; never a component source, though the owner may pick one of its pages as a page reference) and \`tool\` (an app to design, generate, prototype or plan in; not a source, used when a need calls for it). A tag says where a source is known to have parts, not a limit: any code source (kind \`registry\`, \`library\` or \`design system\`) can supply any component layer, so the \`ui-sources\` agent sweeps every code source tagged with a layer from 3 to 12, \`micro\` or \`effect\` for each component need, and packages, authoring apps and asset sources only for their own tags, in shuffled order; no row outranks another.
+- **Kind:** registry (a shadcn registry ui-sources can read), library (components without a registry), package (installed through stackcraft), design system (brings its own primitives), reference (a page the owner may pick as a page reference, which pagecraft copies; never a component source), authoring app, web tool, asset source, reading, service, agent tooling, desktop app.
 - **Status:** \`new\` means nobody has vetted it yet. Every site is vetted like any other source before it is used; banned and lint-banned sources are left out of this file; \`docs/source-ledger.md\` and \`eslint.config.ts\` keep the record.
 `;
 
-const cell = (text: string) =>
-    text.replaceAll("|", "\\|").replaceAll("\n", " ");
+const cell = (text: string) => text.replaceAll("|", "\\|").replaceAll("\n", " ");
 
 const usedBy = (base: string, layers?: string) =>
     layers ? `${base}; layers ${layers}` : base;
@@ -46,8 +45,7 @@ const row = (site: Site, overrides: Record<string, Override>) => {
 const additionRow = (addition: Addition) =>
     `| [${cell(addition.name)}](${addition.url}) | ${addition.kind} | ${cell(addition.status)} | ${usedBy(PAGE_AGENT, addition.layers)} | ${cell(addition.description)} |`;
 
-const TABLE_HEAD =
-    "| Site | Kind | Status | Used by | What it is |\n| --- | --- | --- | --- | --- |";
+const TABLE_HEAD = "| Site | Kind | Status | Used by | What it is |\n| --- | --- | --- | --- | --- |";
 
 const additionsSection = (additions: Addition[]) => {
     if (additions.length === 0) return "";
@@ -63,8 +61,7 @@ const isBanned = (status?: string) =>
 
 const group = <T>(items: T[], key: (item: T) => string) => {
     const groups = new Map<string, T[]>();
-    for (const item of items)
-        groups.set(key(item), [...(groups.get(key(item)) ?? []), item]);
+    for (const item of items) groups.set(key(item), [...(groups.get(key(item)) ?? []), item]);
     return groups;
 };
 
@@ -73,26 +70,18 @@ export const renderDirectory = (
     subgroups: readonly string[],
     overrides: Record<string, Override>,
     additions: Addition[] = [],
-    ledger: LedgerBans = {
-        names: new Set(),
-        hosts: new Set(),
-        namespaces: new Set(),
-    },
+    ledger: LedgerBans = { names: new Set(), hosts: new Set(), namespaces: new Set() },
 ) => {
     const kept = sites.filter(
-        (site) =>
-            !isBanned(overrides[site.name]?.status) &&
-            !isInLedger(ledger, site.name, site.url),
+        (site) => !isBanned(overrides[site.name]?.status) && !isInLedger(ledger, site.name, site.url),
     );
     const listed = additions.filter(
-        (addition) =>
-            !isBanned(addition.status) &&
-            !isInLedger(ledger, addition.name, addition.url),
+        (addition) => !isBanned(addition.status) && !isInLedger(ledger, addition.name, addition.url),
     );
     const bySubgroup = group(kept, (site) => site.subgroup);
     const sections = subgroups.map((subgroup) => {
         const members = bySubgroup.get(subgroup) ?? [];
-        const title = `## [${subgroup[0].toUpperCase()}${subgroup.slice(1)}](${SOURCE}/${subgroup}) (${members.length})`;
+        const title = `## [${subgroup.charAt(0).toUpperCase()}${subgroup.slice(1)}](${SOURCE}/${subgroup}) (${members.length})`;
         if (members.length === 0) return `${title}\n\nNo sites listed.`;
         const topics = [...group(members, (site) => site.topic)].map(
             ([topic, list]) =>

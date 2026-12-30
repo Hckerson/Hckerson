@@ -225,6 +225,7 @@ const LEDGER_BANS = {
         "honestui",
         "iconaut-react",
         "@fortawesome/*",
+        "@localmode/*",
     ],
     message:
         "This source is permanently banned (docs/source-ledger.md). Pick another through ui-sources or stackcraft.",

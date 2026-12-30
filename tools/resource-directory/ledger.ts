@@ -19,12 +19,7 @@ const host = (url: string) => {
         const parsed = new URL(url);
         const name = parsed.host.replace(/^www\./, "").toLowerCase();
         if (!SHARED_HOSTS.has(name)) return name;
-        const owner = parsed.pathname
-            .split("/")
-            .filter(Boolean)
-            .slice(0, 2)
-            .join("/")
-            .toLowerCase();
+        const owner = parsed.pathname.split("/").filter(Boolean).slice(0, 2).join("/").toLowerCase();
         return owner ? `${name}/${owner}` : name;
     } catch {
         return "";
@@ -37,12 +32,7 @@ export const parsePermanentBans = (markdown: string): LedgerBans => {
     const namespaces = new Set<string>();
     const section = markdown.split("## Permanent ban")[1] ?? "";
     for (const line of section.split("\n")) {
-        if (
-            !line.startsWith("| ") ||
-            line.startsWith("| Source") ||
-            line.startsWith("| ---")
-        )
-            continue;
+        if (!line.startsWith("| ") || line.startsWith("| Source") || line.startsWith("| ---")) continue;
         const source = line.split("|")[1] ?? "";
         const name = source.split(" (")[0]?.trim().toLowerCase();
         if (name) names.add(name);

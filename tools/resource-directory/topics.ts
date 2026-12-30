@@ -21,10 +21,7 @@ export const SUBGROUPS = [
 ] as const;
 
 export const TOPICS: Record<string, TopicUse> = {
-    "Charts, tables & canvases": {
-        kind: "package",
-        usedBy: `${PAGE}, ${STACK}`,
-    },
+    "Charts, tables & canvases": { kind: "package", usedBy: `${PAGE}, ${STACK}` },
     "Agent interfaces": { kind: "library", usedBy: PAGE },
     "Micro-interactions": { kind: "library", usedBy: PAGE },
     "Component libraries": { kind: "library", usedBy: PAGE },
@@ -53,19 +50,13 @@ export const TOPICS: Record<string, TopicUse> = {
     "Code & product shots": { kind: "web tool", usedBy: PAGE },
     "SVG & images": { kind: "web tool", usedBy: `${PAGE} layer 4` },
     "CSS & type": { kind: "web tool", usedBy: `${PAGE} layers 1-2` },
-    "Color & contrast": {
-        kind: "web tool",
-        usedBy: `${PAGE} layer 1, ${AUDIT}`,
-    },
+    "Color & contrast": { kind: "web tool", usedBy: `${PAGE} layer 1, ${AUDIT}` },
     "Motion & easing": { kind: "web tool", usedBy: `${PAGE} layer 1` },
     Audio: { kind: "asset source", usedBy: PAGE },
     "Textures, models & photo": { kind: "asset source", usedBy: PAGE },
     "Color systems": { kind: "asset source", usedBy: `${PAGE} layer 1` },
     Illustration: { kind: "asset source", usedBy: PAGE },
-    "Icons & emoji": {
-        kind: "asset source",
-        usedBy: `${PAGE} layer 4, ${STACK}`,
-    },
+    "Icons & emoji": { kind: "asset source", usedBy: `${PAGE} layer 4, ${STACK}` },
     Typefaces: { kind: "asset source", usedBy: `${PAGE} layer 4, ${STACK}` },
     "Patterns & guidelines": { kind: "reading", usedBy: AUDIT },
     "Courses & books": { kind: "reading", usedBy: OWNER },

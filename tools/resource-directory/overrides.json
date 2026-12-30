@@ -4,7 +4,7 @@
     },
     "Recharts": {
         "status": "new",
-        "layers": "6, 10"
+        "layers": "5, 10"
     },
     "Kokonut UI": {
         "kind": "registry",
@@ -13,15 +13,15 @@
     },
     "Motion": {
         "status": "new",
-        "layers": "micro, 3, 7-8, 11"
+        "layers": "micro, 3, 7-8, 9"
     },
     "GSAP": {
-        "status": "new: page scroll only (ScrollTrigger, a scene that changes on scroll), never on app screens",
-        "layers": "11, effect"
+        "status": "new: page scroll only (a scene that changes on scroll), never on app screens",
+        "layers": "9, effect"
     },
     "Lenis": {
-        "status": "new: page scroll only, paired with GSAP; never on app screens",
-        "layers": "11"
+        "status": "new: page scroll smoothing only; never on app screens",
+        "layers": "9"
     },
     "Three.js": {
         "status": "new: a 3D object or scene in a section (pagecraft 3d.md); a page told through 3D when the owner chooses it (pagecraft, 3D is the owner's call)",
@@ -128,7 +128,7 @@
     "shadcn/ui": {
         "kind": "registry",
         "status": "vetted 2026-12-11: base-vega items are Base UI; MIT; the fallback; allowed for its primitives; only its blocks are on the ledger (2026-12-12)",
-        "layers": "3, 12"
+        "layers": "3, 13"
     },
     "21st.dev": {
         "kind": "registry",
@@ -203,7 +203,7 @@
     "dither-kit": {
         "kind": "registry",
         "status": "vetted 2026-12-11: registry at tripwire.sh/r/registry.json (the /dither-kit/r/ path 404s); no primitives; licence unknown",
-        "layers": "6, 10"
+        "layers": "5, 10, effect"
     },
     "prompt-kit": {
         "kind": "registry",
@@ -223,12 +223,12 @@
     "Dot Matrix": {
         "kind": "registry",
         "status": "vetted 2026-12-11: registry @dotmatrix; no primitives; licence unverified",
-        "layers": "micro, 6"
+        "layers": "micro, 3"
     },
     "Tailwind Plus": {
         "kind": "library",
         "status": "vetted 2026-12-11: paid, price unread; React code thought to use Headless UI (out), unverified",
-        "layers": "9, 11, 12"
+        "layers": "9, 12, 13"
     },
     "Mobbin": {
         "status": "connector available in Claude sessions",
@@ -236,7 +236,7 @@
     },
     "Tremor": {
         "status": "vetted 2026-12-11: no registry; repo last push 2025-10; base unverified; Apache-2.0",
-        "layers": "6, 10"
+        "layers": "5, 10"
     },
     "Cursify": {
         "status": "down: cursify.vercel.app returns 402, deployment disabled (checked 2026-12-12); repo has no licence"
@@ -428,11 +428,11 @@
     },
     "visx": {
         "status": "new",
-        "layers": "6, 10"
+        "layers": "5, 10"
     },
     "Liveline": {
         "status": "new",
-        "layers": "6, 10"
+        "layers": "5, 10"
     },
     "React Flow": {
         "status": "new: a node editor on a console (10), or a read-only diagram in a section (9), weighed against plain SVG",
@@ -623,7 +623,7 @@
         "layers": "inspo"
     },
     "Savee": {
-        "status": "new",
+        "status": "ledger: permanently banned (2026-12-30)",
         "layers": "inspo"
     },
     "Pinterest": {

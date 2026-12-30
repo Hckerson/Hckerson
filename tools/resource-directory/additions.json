@@ -12,7 +12,7 @@
         "url": "https://dresscodeui.com",
         "kind": "registry",
         "status": "ledger: permanently banned (2026-12-12)",
-        "layers": "1-2, 9, 11",
+        "layers": "1-2, 9, 12",
         "description": "Themes, fonts and section blocks."
     },
     {
@@ -20,7 +20,7 @@
         "url": "https://panelui.dev/docs/web",
         "kind": "registry",
         "status": "vetted 2026-12-11: registry @panelui; 88 Base UI, 0 Radix; healthy 98.5; MIT per site",
-        "layers": "3, 5-8, 10, 12",
+        "layers": "3, 5-8, 10, 13",
         "description": "Dense app components on Base UI."
     },
     {
@@ -58,7 +58,7 @@
         "url": "https://ui.ilinxa.com",
         "kind": "registry",
         "status": "vetted 2026-12-11: registry @ilinxa; pulls shadcn primitives; healthy 98.7; open-source claim only",
-        "layers": "5-8, 10, 12",
+        "layers": "5-8, 10, 13",
         "description": "Kanban, node editor, data and app-shell blocks."
     },
     {
@@ -89,7 +89,7 @@
         "url": "https://facadeui.dev",
         "kind": "registry",
         "status": "ledger: permanently banned (2026-12-12)",
-        "layers": "9, 11, micro",
+        "layers": "9, 12, micro",
         "description": "Landing sections and templates."
     },
     {
@@ -97,7 +97,7 @@
         "url": "https://tailark.com",
         "kind": "registry",
         "status": "vetted 2026-12-11: registry @tailark; degraded 75.1; mostly paywalled; 4 Radix items; free tier, $249 / $299 / $499 one-time",
-        "layers": "9, 11",
+        "layers": "9, 12",
         "description": "Marketing blocks."
     },
     {
@@ -135,7 +135,7 @@
         "url": "https://ui.ndekocode.dev",
         "kind": "registry",
         "status": "vetted 2026-12-11: registry @ndeko; 132 Base UI, 0 Radix, 18 React Aria (ported to Base UI on land); healthy 96.2; MIT; strip its theme and primitives",
-        "layers": "3, 5-8, 9, 10, 11, 12",
+        "layers": "3, 5-8, 9, 10, 12, 13",
         "description": "Large block library that pulls its own primitives by URL."
     },
     {
@@ -143,7 +143,7 @@
         "url": "https://7ovr.com",
         "kind": "registry",
         "status": "ledger: permanently banned (2026-12-12)",
-        "layers": "9, 10, 11, 12",
+        "layers": "9, 10, 12, 13",
         "description": "Blocks and page kits on Base UI."
     },
     {
@@ -151,7 +151,7 @@
         "url": "https://shadcnblocks.com",
         "kind": "registry",
         "status": "vetted 2026-12-11: registry @shadcnblocks; degraded 74.9; paywalled, base unknown; $149 / $299 / $399 one-time",
-        "layers": "9, 11",
+        "layers": "9, 12",
         "description": "Large marketing block catalogue."
     },
     {
@@ -159,7 +159,7 @@
         "url": "https://ui.minidev.pro",
         "kind": "registry",
         "status": "ledger: permanently banned (2026-12-12)",
-        "layers": "3, 5-8, 10, 12",
+        "layers": "3, 5-8, 10, 13",
         "description": "Components and navigation on Base UI."
     },
     {
