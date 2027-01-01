@@ -19,7 +19,7 @@ Each placeholder below is defined once here and referenced everywhere else in th
 - **{{SCALE_TARGET}}** — the target scale the system must support.
 - **{{TIER}}** — the product's tier (e.g. consumer, SMB, enterprise); sets how much governance, permissions and cross-product consistency the spec carries.
 - **{{CONTRACT_COUNT}}** — target interaction contract count.
-- **{{SECTION_COUNT}}** — target section count.
+- **{{SECTION_COUNT}}** — the base section count: the minimum the spec lists, never a cap.
 - **{{PAGE_COUNT}}** — target page count.
 - **{{TIMELINE_WEEKS}}** — implementation timeline in weeks.
 - **{{QA_ITEM_COUNT}}** — target QA item count.
@@ -356,7 +356,7 @@ States describe what happens and what the user is told, never where it appears o
 
 # PHASE 5 — Section Blueprints
 
-Break every page into sections by the job each one does.
+Break every page into sections by the job each one does. **These sections are the jobs each page must do at minimum: never a limit on the jobs it does, and never a statement of how its jobs are grouped on screen.** A section is a job, not a visual block.
 
 Each section must include:
 
@@ -382,7 +382,7 @@ Reuse potential
 
 Technical notes (data, validation and dependencies; never components to build, cards or shared visual shells)
 
-No section should solve multiple unrelated jobs.
+No section should solve multiple unrelated jobs. (A section is a job; how jobs are grouped on screen is decided when the page is built.)
 
 Describe behaviour only. Never specify what the section shows, which components or controls it uses, layout, order on screen, sizing, imagery, animation or wireframes.
 
@@ -454,7 +454,7 @@ Stores
 
 API organization
 
-Component organization
+Component organization (page components are grouped when each page is built; never one component or folder per Phase 5 section)
 
 Shared libraries
 
@@ -478,7 +478,7 @@ Include:
 
 Development phases
 
-Priority order
+Priority order (the first page built is a major page: the page most visitors land on or the one carrying the primary flow, never a utility, document or error page; in a multi-session build the coordinating session builds it, and its reference sets the design tokens)
 
 Sprint breakdown
 
@@ -498,7 +498,7 @@ Per-feature build status (see Build Status Vocabulary below)
 
 ## Build Status Vocabulary
 
-Every page, section, interaction contract and flow specified in Phases 1–7 appears in the roadmap carrying exactly one status drawn from this fixed set:
+Every page, section, interaction contract and flow specified in Phases 1–7 appears in the roadmap carrying exactly one status drawn from this fixed set (a purely visual band a built page adds, with no job of its own, is not a feature and gets no status):
 
 - **Specified** — defined in the blueprints, not yet scheduled.
 - **Scheduled** — assigned to a sprint or milestone.
@@ -580,7 +580,7 @@ Generate supporting documentation that helps teams navigate and use the design O
 - Quick start in 3 bullet points
 - Complete file listing with purpose for each (phases 1-9 + implementation files)
 - How to use for different roles (Product, Designers, Engineers, QA)
-- Key statistics (9 phases, {{CONTRACT_COUNT}}+ interaction contracts, {{SECTION_COUNT}} sections, {{PAGE_COUNT}} pages, {{TIMELINE_WEEKS}} weeks, {{QA_ITEM_COUNT}}+ QA items)
+- Key statistics (9 phases, {{CONTRACT_COUNT}}+ interaction contracts, {{SECTION_COUNT}}+ base sections, {{PAGE_COUNT}} pages, {{TIMELINE_WEEKS}} weeks, {{QA_ITEM_COUNT}}+ QA items)
 - Getting started (5-minute workflow)
 - Design OS philosophy (no ambiguity, no reinvention, production-ready)
 
@@ -670,13 +670,13 @@ Generate supporting documentation that helps teams navigate and use the design O
 - Overview (what this prompt does, how to use it)
 - References to Phases 1-6 (required reading before coding)
 - **Visual Design Hand-off** (REQUIRED SECTION, include verbatim)
-    - "This design OS defines what each page must do, not how it looks. The look of each page is decided when it is built: before coding a page, run a visual concept for it with the repo's UI skills, present it to the owner, and build only after approval. Review the rendered page before marking it Built."
+    - "This design OS defines what each page must do, not how it looks. The look of each page is decided when it is built: before coding a page, run a visual concept for it with the repo's UI skills, present it to the owner, and build only after approval. Review the rendered page before marking it Built. The sections each page lists are the jobs it must do at minimum, never its limit: the page as built may group several jobs together, split one across the page, or carry more than its list. Never assume one block per listed section. A job the built look has no place for is sourced, never dropped."
 - Phase 7 Implementation (Architecture setup)
     - Folder structure (exact paths)
     - Route structure (exact routes)
     - Providers and contexts
     - Hooks organization
-    - Component organization
+    - Component organization (page components are grouped when each page is built; never one component or folder per Phase 5 section)
 - Phase 8 Implementation (Sprint breakdown)
     - Sprint breakdown sized to {{TIMELINE_WEEKS}} weeks
     - What to build each sprint
@@ -800,7 +800,7 @@ Before delivering, audit Phases 1–5, Phase 8 and the implementation prompt aga
 - ranks what a page or section shows ("primary", "by priority", "in priority order", "first"), which is layout by another name;
 - lists the fields, buttons, links or headings a page or section contains;
 - names the components, cards, shells or controls a page or section is built from;
-- says where something appears: top, bottom, under, above, beside, left, right, sidebar, header, banner, hero, card, modal or any other position or container.
+- says where something appears: top, bottom, under, above, beside, left, right, sidebar, header, banner, hero, card, modal, band, strip, block or any other position or container.
 
 Phase 6 names interactive element types because its job is their behaviour, and Phase 7 names files and folders because its job is code organisation. Neither may say how or where anything appears.
 
@@ -810,7 +810,7 @@ List what the audit rewrote or removed under **Changed** in the manifest.
 
 A specified feature is never removed because it has not been built.
 
-"Not built", "not started", "deferred" and "out of scope for this sprint" are **statuses**, recorded in Phase 8's Build Status Vocabulary. They are never resolved by deletion. Implementation state never edits Phases 1–7 — the blueprints record intent, the roadmap records progress, and the two are not the same document.
+"Not built", "not started", "deferred" and "out of scope for this sprint" are **statuses**, recorded in Phase 8's Build Status Vocabulary. They are never resolved by deletion. Implementation state never edits Phases 1–7 — the blueprints record intent, the roadmap records progress, and the two are not the same document. A job found when a page is built that no section covers is a spec addition, not implementation state: it gets a new section with the next free ID, never renumbering, plus its contracts, status and QA entries, and is listed under **Added**.
 
 Absence from the codebase is evidence about the codebase, not about the spec.
 
