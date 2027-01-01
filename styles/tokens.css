@@ -40,6 +40,7 @@
     --colors-wash-hover: oklch(0.000 0.000 0.0 / 0.0392156862745098);
     --colors-wash-active: oklch(0.000 0.000 0.0 / 0.0784313725490196);
     --colors-skeleton: oklch(0.946 0.000 0.0);
+    --colors-logo-plate: var(--colors-background-alt);
 
     --colors-overlay: oklch(0.000 0.000 0.0 / 0.4);
     --colors-focus: oklch(0.178 0.000 0.0);
@@ -235,6 +236,7 @@
     --colors-wash-hover: oklch(1.000 0.000 0.0 / 0.0392156862745098);
     --colors-wash-active: oklch(1.000 0.000 0.0 / 0.0784313725490196);
     --colors-skeleton: oklch(0.232 0.006 285.9);
+    --colors-logo-plate: oklch(0.976 0.001 106.4);
 
     --colors-overlay: oklch(0.000 0.000 0.0 / 0.6);
     --colors-focus: oklch(0.967 0.001 286.4);

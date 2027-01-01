@@ -47,6 +47,7 @@
     --color-popover-foreground: var(--colors-text);
     --color-primary-foreground: var(--colors-text-inverse);
     --color-secondary: var(--colors-secondary);
+    --color-logo-plate: var(--colors-logo-plate);
     --color-secondary-foreground: var(--colors-text);
     --color-accent-foreground: var(--colors-text);
     --color-destructive: var(--colors-error);

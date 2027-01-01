@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { WORK_ROUTE, caseStudyRoute } from "@/lib/constants";
+import { WorkLogo } from "@/components/home/work-logo";
 import { HOME_COPY } from "@/lib/home/constants";
 import type { CaseStudySummary } from "@/lib/types/content";
 
@@ -16,10 +17,7 @@ export function WorkCards({ studies }: { studies: CaseStudySummary[] }) {
                             href={caseStudyRoute(study.slug)}
                             className="border-border bg-card duration-fast hover:border-border-dark block h-full rounded-[1.375rem] border p-5 transition-colors lg:p-7"
                         >
-                            <span
-                                aria-hidden
-                                className="bg-secondary mb-4 block size-11 rounded-full"
-                            />
+                            <WorkLogo slug={study.slug} />
                             <span className="text-text block text-base font-medium sm:text-[1.0625rem]">
                                 {study.name}
                             </span>

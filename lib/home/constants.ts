@@ -43,3 +43,9 @@ export const RAIL_ICONS = {
     "/about": "about",
     "/contact": "contact",
 } as const satisfies Record<string, IconName>;
+
+export const WORK_LOGOS: Partial<Record<string, string>> = {
+    vouchmark: "/brand/work/vouchmark.svg",
+    tekcify: "/brand/work/tekcify.svg",
+    keyhold: "/brand/work/keyhold.svg",
+};
