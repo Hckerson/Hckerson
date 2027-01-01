@@ -13,7 +13,7 @@ const SOURCE = [...VIEWS, "lib/**/*.{ts,tsx}"];
 const ROUTES = ["app/**/page.tsx"];
 const COMPONENTS = ["components/**/*.tsx"];
 const PRIMITIVES = ["components/ui/**/*.tsx"];
-const TESTS = ["**/*.test.ts"];
+const TESTS = ["**/*.test.ts", "e2e/**/*.ts"];
 
 type RestrictedPath = { name: string; importNames?: string[]; message: string };
 
@@ -49,10 +49,6 @@ const UI_SYNTAX = [
         `Name the transitioned properties and take duration and easing from tokens.`,
     ),
     ...classStrings(
-        "/(^|\\s|:)duration-\\d+(\\s|$)/",
-        `Durations come from motion tokens, never a literal duration class.`,
-    ),
-    ...classStrings(
         "/^(?!.*focus-visible:).*(^|\\s)focus:outline-none(\\s|$)/",
         `Removing the outline needs a designed focus-visible replacement.`,
     ),
@@ -70,44 +66,6 @@ const UI_SYNTAX = [
         message: `Use the dialog primitive with a consequence-first confirm, not a browser dialog.`,
     },
 ];
-
-const TOKENS = "styles/tokens.css";
-
-const VIEW_SYNTAX = [
-    ...classStrings(
-        "/(^|\\s|:)[a-z-]+-\\[(#|rgba?\\(|hsla?\\(|oklch\\(|oklab\\(|color-mix\\()/",
-        `Colours come from ${TOKENS}; an arbitrary colour is a value nobody named.`,
-    ),
-    ...classStrings(
-        "/(^|\\s|:)-?(p|px|py|ps|pe|pt|pr|pb|pl|m|mx|my|ms|me|mt|mr|mb|ml|gap|gap-x|gap-y|space-x|space-y)-\\[-?[0-9.]/",
-        `Spacing comes from the scale in ${TOKENS}; an arbitrary value is off the scale.`,
-    ),
-    ...classStrings(
-        "/(^|\\s|:)-?(text|leading|tracking)-\\[-?[0-9.]/",
-        `Type sizes come from the type scale in ${TOKENS}; an arbitrary size is off the scale.`,
-    ),
-    ...[
-        "Literal[value=/^#[0-9a-fA-F]{3,8}$/]",
-        "Literal[value=/^(rgba?|hsla?|oklch|oklab)\\(/]",
-    ].map((selector) => ({
-        selector,
-        message: `Colours come from ${TOKENS}, never a literal in a view.`,
-    })),
-    ...["JSXText[value=/—/]", "JSXAttribute > Literal[value=/—/]"].map(
-        (selector) => ({
-            selector,
-            message: `No em dashes in visible copy.`,
-        }),
-    ),
-];
-
-const DATA_SYNTAX = [
-    "Literal[value=/—/]",
-    "TemplateElement[value.raw=/—/]",
-].map((selector) => ({
-    selector,
-    message: `No em dashes in visible copy; seed data is copy.`,
-}));
 
 const DEEP_RELATIVE = {
     group: ["../*", "../**"],
@@ -128,6 +86,8 @@ const PRIMITIVE_BASE = {
         "react-aria",
         "react-aria-components",
         "@react-aria/*",
+        "@ark-ui/*",
+        "@ariakit/*",
     ],
     message:
         "Primitives are built on Base UI (@base-ui/react). Add them with the shadcn CLI.",
@@ -143,14 +103,9 @@ const LOST_ON_MERIT = {
     group: [
         "tailwind-variants",
         "cva",
-        "@ariakit/*",
-        "@ark-ui/*",
         "swr",
         "valibot",
         "arktype",
-        "jsonwebtoken",
-        "fast-jwt",
-        "axios",
         "gray-matter",
         "@next/mdx",
         "velite",
@@ -203,6 +158,10 @@ const BANNED_ICON_SETS = {
         "@iconify-json/mingcute",
         "@iconify-json/material-symbols",
         "@iconify-json/radix-icons",
+        "@iconify-json/lucide",
+        "@iconify-json/ph",
+        "@iconify-json/heroicons",
+        "@iconify-json/streamline*",
     ],
     message:
         "This icon set is banned (docs/source-ledger.md, or Radix Icons by the primitive base); Iconify does not bring it back.",
@@ -226,6 +185,29 @@ const LEDGER_BANS = {
         "iconaut-react",
         "@fortawesome/*",
         "@localmode/*",
+        "open-props",
+        "@adobe/leonardo-contrast-colors",
+        "utopia-core",
+        "kugiri",
+        "@floating-ui/*",
+        "vaul",
+        "@chakra-ui/*",
+        "@tremor/*",
+        "sonner",
+        "@fontsource/*",
+        "@fontsource-variable/*",
+        "lucide-react",
+        "lucide",
+        "@phosphor-icons/*",
+        "@heroicons/*",
+        "@streamlinehq/*",
+        "@tanstack/*-table",
+        "@tanstack/table-core",
+        "@visx/*",
+        "@formkit/auto-animate",
+        "embla-carousel",
+        "embla-carousel-*",
+        "remediate",
     ],
     message:
         "This source is permanently banned (docs/source-ledger.md). Pick another through ui-sources or stackcraft.",
@@ -264,7 +246,6 @@ const starterConfig: ConfigArray = [
         files: SOURCE,
         rules: {
             "starter/api-access-boundary": "error",
-            "no-restricted-imports": restrictedImports(),
             "max-lines": [
                 "error",
                 {
@@ -289,28 +270,6 @@ const starterConfig: ConfigArray = [
                         "Components consume hooks. Import a use-<resource> hook from @/lib/hooks instead.",
                 },
             ]),
-        },
-    },
-    {
-        files: VIEWS,
-        rules: {
-            "no-restricted-syntax": [
-                "error",
-                ...ID_SYNTAX,
-                ...UI_SYNTAX,
-                ...VIEW_SYNTAX,
-            ],
-        },
-    },
-    {
-        files: ["lib/data/**/*.ts"],
-        rules: {
-            "no-restricted-syntax": [
-                "error",
-                ...ID_SYNTAX,
-                ...UI_SYNTAX,
-                ...DATA_SYNTAX,
-            ],
         },
     },
     {

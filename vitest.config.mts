@@ -12,6 +12,6 @@ export default defineConfig({
     },
     test: {
         testTimeout: 30_000,
-        exclude: [...configDefaults.exclude, ".claude/**"],
+        exclude: [...configDefaults.exclude, ".claude/**", "e2e/**"],
     },
 });
