@@ -1,16 +1,9 @@
-import { Google_Sans_Code, Onest, Redaction_20 } from "next/font/google";
+import { Google_Sans_Code, Inter } from "next/font/google";
 
-export const displayFont = Redaction_20({
-    weight: "400",
+export const bodyFont = Inter({
     subsets: ["latin"],
     display: "swap",
-    variable: "--font-redaction-20",
-});
-
-export const bodyFont = Onest({
-    subsets: ["latin"],
-    display: "swap",
-    variable: "--font-onest",
+    variable: "--font-inter",
 });
 
 export const monoFont = Google_Sans_Code({
@@ -20,8 +13,4 @@ export const monoFont = Google_Sans_Code({
     variable: "--font-google-sans-code",
 });
 
-export const fontVariables = [
-    displayFont.variable,
-    bodyFont.variable,
-    monoFont.variable,
-].join(" ");
+export const fontVariables = [bodyFont.variable, monoFont.variable].join(" ");

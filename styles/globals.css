@@ -1,6 +1,7 @@
 @import "tailwindcss";
 @import "./tokens.css";
 @source not "../.claude";
+@source not "../.agents";
 
 @custom-variant dark (&:where(.dark, .dark *));
 
@@ -42,22 +43,20 @@
     --color-muted-foreground: var(--colors-text-muted);
     --color-card: var(--colors-background-alt);
     --color-card-foreground: var(--colors-text);
-    --color-popover: var(--colors-background-alt);
+    --color-popover: var(--colors-popover);
     --color-popover-foreground: var(--colors-text);
     --color-primary-foreground: var(--colors-text-inverse);
-    --color-secondary: var(--colors-background-muted);
+    --color-secondary: var(--colors-secondary);
     --color-secondary-foreground: var(--colors-text);
     --color-accent-foreground: var(--colors-text);
     --color-destructive: var(--colors-error);
     --color-destructive-foreground: var(--colors-text-inverse);
     --color-input: var(--colors-border-dark);
     --color-ring: var(--colors-focus);
-    --color-sidebar: var(--colors-background-muted);
-    --color-sidebar-foreground: var(--colors-text-secondary);
+    --color-sidebar: var(--colors-sidebar);
+    --color-sidebar-foreground: var(--colors-text);
     --color-sidebar-primary: var(--colors-primary);
     --color-sidebar-primary-foreground: var(--colors-text-inverse);
-    --color-sidebar-accent: var(--colors-accent-light);
-    --color-sidebar-accent-foreground: var(--colors-text);
     --color-sidebar-border: var(--colors-border);
     --color-sidebar-ring: var(--colors-focus);
 
@@ -66,6 +65,7 @@
     --text-micro--font-weight: var(--font-weights-micro);
     --text-micro--letter-spacing: var(--letter-spacings-micro);
 
+    --spacing: var(--spacing-1);
     --spacing-sidebar: var(--sizes-sidebar);
     --spacing-sidebar-mobile: var(--sizes-sidebar-mobile);
     --spacing-sidebar-rail: var(--sizes-sidebar-rail);
@@ -79,7 +79,7 @@
     --spacing-avatar: var(--sizes-avatar);
     --spacing-form-label: var(--measures-form-label);
 
-    --container-prose: var(--measures-prose);
+    --container-measure-prose: var(--measures-prose);
     --container-settings: var(--measures-settings);
 
     --opacity-disabled: var(--opacities-disabled);
@@ -109,18 +109,18 @@
     --text-h6: var(--font-sizes-h6);
     --text-h6--line-height: var(--line-heights-h6);
     --text-h6--font-weight: var(--font-weights-h6);
-    --text-lg: var(--font-sizes-lg);
-    --text-lg--line-height: var(--line-heights-lg);
-    --text-lg--font-weight: var(--font-weights-lg);
-    --text-base: var(--font-sizes-base);
-    --text-base--line-height: var(--line-heights-base);
-    --text-base--font-weight: var(--font-weights-base);
-    --text-sm: var(--font-sizes-sm);
-    --text-sm--line-height: var(--line-heights-sm);
-    --text-sm--font-weight: var(--font-weights-sm);
-    --text-xs: var(--font-sizes-xs);
-    --text-xs--line-height: var(--line-heights-xs);
-    --text-xs--font-weight: var(--font-weights-xs);
+    --text-ui-lg: var(--font-sizes-lg);
+    --text-ui-lg--line-height: var(--line-heights-lg);
+    --text-ui-lg--font-weight: var(--font-weights-lg);
+    --text-ui-base: var(--font-sizes-base);
+    --text-ui-base--line-height: var(--line-heights-base);
+    --text-ui-base--font-weight: var(--font-weights-base);
+    --text-ui-sm: var(--font-sizes-sm);
+    --text-ui-sm--line-height: var(--line-heights-sm);
+    --text-ui-sm--font-weight: var(--font-weights-sm);
+    --text-ui-xs: var(--font-sizes-xs);
+    --text-ui-xs--line-height: var(--line-heights-xs);
+    --text-ui-xs--font-weight: var(--font-weights-xs);
     --text-label: var(--font-sizes-label);
     --text-label--line-height: var(--line-heights-label);
     --text-label--font-weight: var(--font-weights-label);
@@ -134,33 +134,55 @@
     --gap-lg: var(--gaps-lg);
     --gap-xl: var(--gaps-xl);
 
+    --padding-xs: var(--paddings-xs);
+    --padding-sm: var(--paddings-sm);
+    --padding-md: var(--paddings-md);
+    --padding-lg: var(--paddings-lg);
+    --padding-xl: var(--paddings-xl);
+    --padding-2xl: var(--paddings-2xl);
+
     --margin-section-sm: var(--margins-section-sm);
     --margin-section-md: var(--margins-section-md);
     --margin-section-lg: var(--margins-section-lg);
     --margin-section-xl: var(--margins-section-xl);
 
-    --ease-in: var(--timing-functions-in);
-    --ease-out: var(--timing-functions-out);
-    --ease-in-out: var(--timing-functions-in-out);
-    --ease-linear: var(--timing-functions-linear);
+    --ease-ui-in: var(--timing-functions-in);
+    --ease-ui-out: var(--timing-functions-out);
+    --ease-ui-in-out: var(--timing-functions-in-out);
+    --ease-ui-linear: var(--timing-functions-linear);
     --ease-smooth: var(--timing-functions-smooth);
 
-    --shadow-sm: var(--shadows-sm);
-    --shadow-md: var(--shadows-md);
-    --shadow-lg: var(--shadows-lg);
-    --shadow-xl: var(--shadows-xl);
-    --shadow-2xl: var(--shadows-2xl);
+    --shadow-ui-sm: var(--shadows-sm);
+    --shadow-ui-md: var(--shadows-md);
+    --shadow-ui-lg: var(--shadows-lg);
+    --shadow-ui-xl: var(--shadows-xl);
+    --shadow-ui-2xl: var(--shadows-2xl);
 
     --radius-none: var(--radii-none);
-    --radius-xs: var(--radii-xs);
-    --radius-sm: var(--radii-sm);
-    --radius-md: var(--radii-md);
-    --radius-lg: var(--radii-lg);
-    --radius-xl: var(--radii-xl);
+    --radius-ui-xs: var(--radii-xs);
+    --radius-ui-sm: var(--radii-sm);
+    --radius-ui-md: var(--radii-md);
+    --radius-ui-lg: var(--radii-lg);
+    --radius-ui-xl: var(--radii-xl);
     --radius-full: var(--radii-full);
 
-    --default-transition-duration: var(--durations-fast);
-    --default-transition-timing-function: var(--timing-functions-out);
+    --transition-duration-fast: var(--durations-fast);
+    --transition-duration-normal: var(--durations-normal);
+    --transition-duration-slow: var(--durations-slow);
+    --transition-duration-slower: var(--durations-slower);
+    --transition-duration-stagger: var(--durations-stagger);
+    --transition-duration-overlay-enter: var(--durations-overlay-enter);
+    --transition-duration-overlay-exit: var(--durations-overlay-exit);
+
+    --z-index-base: var(--z-indices-base);
+    --z-index-dropdown: var(--z-indices-dropdown);
+    --z-index-sticky: var(--z-indices-sticky);
+    --z-index-fixed: var(--z-indices-fixed);
+    --z-index-modal-backdrop: var(--z-indices-modal-backdrop);
+    --z-index-modal: var(--z-indices-modal);
+    --z-index-popover: var(--z-indices-popover);
+    --z-index-tooltip: var(--z-indices-tooltip);
+    --z-index-skip-link: var(--z-indices-skip-link);
 }
 
 @layer base {
@@ -178,65 +200,52 @@
     :where(input, select, textarea, button) {
         font: inherit;
     }
-}
 
-*,
-*::before,
-*::after {
-    box-sizing: border-box;
-}
+    :focus-visible {
+        outline: 2px solid var(--colors-focus);
+        outline-offset: 2px;
+    }
 
-::selection {
-    background-color: var(--colors-accent);
-    color: var(--colors-text-inverse);
-}
+    ::selection {
+        background-color: var(--colors-accent);
+        color: var(--colors-text-inverse);
+    }
 
-::-moz-selection {
-    background-color: var(--colors-accent);
-    color: var(--colors-text-inverse);
-}
+    ::-moz-selection {
+        background-color: var(--colors-accent);
+        color: var(--colors-text-inverse);
+    }
 
-::-webkit-scrollbar {
-    width: 8px;
-    height: 8px;
-}
+    ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+    }
 
-::-webkit-scrollbar-track {
-    background: var(--colors-background-muted);
-}
+    ::-webkit-scrollbar-track {
+        background: var(--colors-background-muted);
+    }
 
-::-webkit-scrollbar-thumb {
-    background: var(--colors-border);
-    border-radius: 4px;
-}
+    ::-webkit-scrollbar-thumb {
+        background: var(--colors-border);
+        border-radius: 4px;
+    }
 
-::-webkit-scrollbar-thumb:hover {
-    background: var(--colors-border-dark);
-}
+    ::-webkit-scrollbar-thumb:hover {
+        background: var(--colors-border-dark);
+    }
 
-:focus-visible {
-    outline: var(--outline-widths-focus) solid var(--colors-focus);
-    outline-offset: var(--outline-offsets-focus);
-}
+    :root,
+    .light {
+        color-scheme: light;
+    }
 
-@media (prefers-reduced-motion: reduce) {
-    *,
-    *::before,
-    *::after {
-        animation-duration: 1ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 1ms !important;
+    .dark {
+        color-scheme: dark;
     }
 }
 
-@keyframes enter {
-    from {
-        opacity: 0;
-        translate: 0 0.5rem;
+@utility forced-boundary {
+    @media (forced-colors: active) {
+        border: 1px solid CanvasText;
     }
-}
-
-.animate-enter {
-    animation: enter var(--durations-slower) var(--timing-functions-smooth) both;
-    animation-delay: calc(var(--stagger, 0) * var(--durations-stagger));
 }
