@@ -21,7 +21,7 @@ The dev server runs on [localhost:3210](http://localhost:3210).
 
 ## Scripts
 
-`pnpm dev` · `pnpm build` · `pnpm start` · `pnpm type-check` · `pnpm lint` · `pnpm test` · `pnpm format` · `pnpm resources`
+`pnpm dev` · `pnpm build` · `pnpm start` · `pnpm type-check` · `pnpm lint` · `pnpm test` · `pnpm format`
 
 ## Architecture
 

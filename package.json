@@ -9,7 +9,6 @@
         "start": "next start -p 3210",
         "format": "prettier --write .",
         "type-check": "node node_modules/typescript7/bin/tsc --noEmit",
-        "resources": "node tools/resource-directory/run-refresh.ts",
         "test": "vitest run",
         "e2e": "playwright test",
         "e2e:install": "playwright install chromium",

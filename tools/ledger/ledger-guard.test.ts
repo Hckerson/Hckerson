@@ -5,7 +5,7 @@ import {
     isInLedger,
     type LedgerBans,
     parsePermanentBans,
-} from "../resource-directory/ledger.ts";
+} from "./ledger.ts";
 
 const LEDGER_PATH = "docs/source-ledger.md";
 const SOURCES_PATH = "docs/component-sources.md";
