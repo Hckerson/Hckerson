@@ -1,0 +1,7 @@
+name: hckerson-infra
+description: Vercel project, env vars, tracing rules and the Upstash Marketplace connection for Hckerson, all imported, never created.
+runtime:
+  name: nodejs
+  options:
+    typescript: true
+main: index.ts

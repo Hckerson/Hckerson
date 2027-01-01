@@ -1,0 +1,37 @@
+config:
+  hckerson-infra:projectId: REPLACE_prj_id
+  hckerson-infra:projectName: hckerson
+  hckerson-infra:siteUrl: REPLACE_https_url_of_the_production_deployment
+  hckerson-infra:envVars:
+    NEXT_PUBLIC_SITE_URL:
+      id: REPLACE_env_id
+      sensitive: false
+      targets: [production, preview]
+    POSTMARK_SERVER_TOKEN:
+      id: REPLACE_env_id
+      sensitive: true
+      targets: [production, preview]
+    ENQUIRY_TO_EMAIL:
+      id: REPLACE_env_id
+      sensitive: true
+      targets: [production, preview]
+    ENQUIRY_FROM_EMAIL:
+      id: REPLACE_env_id
+      sensitive: true
+      targets: [production, preview]
+    ENQUIRY_TOKEN_SECRET:
+      id: REPLACE_env_id
+      sensitive: true
+      targets: [production, preview]
+    ENQUIRY_IP_SECRET:
+      id: REPLACE_env_id
+      sensitive: true
+      targets: [production, preview]
+    CRON_SECRET:
+      id: REPLACE_env_id
+      sensitive: true
+      targets: [production, preview]
+  hckerson-infra:marketplace:
+    resourceId: REPLACE_store_id
+    connectionId: REPLACE_team_or_account_id/store_id/conn_id
+    environments: [production, preview, development]
