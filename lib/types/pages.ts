@@ -13,6 +13,7 @@ import type {
     ResumeExperience,
     ResumeLink,
     ResumeProject,
+    ResumeSkillGroup,
 } from "@/lib/types/resume";
 
 export type ResumeEntry =
@@ -21,11 +22,20 @@ export type ResumeEntry =
 
 export type Identity = { name: string; title: string };
 
+export type HomeStat = { label: string; value: string; suffix?: string; evidence: string };
+
 export type HomeView = {
     identity: Identity;
+    lead: string;
+    email: string;
+    location: string;
+    stats: readonly HomeStat[];
     caseStudies: CaseStudySummary[];
     approach: readonly ApproachItem[];
     availability: AvailabilityView;
+    experience: ResumeExperience[];
+    education: ResumeEducation;
+    stack: ResumeSkillGroup[];
     latestPosts: PostSummary[];
 };
 

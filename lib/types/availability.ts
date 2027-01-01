@@ -7,3 +7,5 @@ import type {
 export type AvailabilityEntry = z.infer<typeof availabilityEntrySchema>;
 
 export type Availability = z.infer<typeof availabilitySchema>;
+
+export type AvailabilityLine = { title: string; detail: string };
