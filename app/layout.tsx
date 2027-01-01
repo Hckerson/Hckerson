@@ -8,7 +8,7 @@ import {
     SITE_TITLE_TEMPLATE,
     SITE_URL,
 } from "@/lib/constants";
-import { DARK_CLASS, DEFAULT_THEME, THEME_COLOR } from "@/lib/theme/constants";
+import { DEFAULT_THEME, THEME_COLOR } from "@/lib/theme/constants";
 import { themeScript } from "@/lib/theme/script";
 import { fontVariables } from "@/app/fonts";
 
@@ -25,15 +25,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
     return (
-        <html
-            lang="en"
-            className={
-                DEFAULT_THEME === "dark"
-                    ? `${fontVariables} ${DARK_CLASS}`
-                    : fontVariables
-            }
-            suppressHydrationWarning
-        >
+        <html lang="en" className={fontVariables} suppressHydrationWarning>
             <head>
                 <script dangerouslySetInnerHTML={{ __html: themeScript }} />
             </head>

@@ -3,7 +3,7 @@
 @source not "../.claude";
 @source not "../.agents";
 
-@custom-variant dark (&:where(.dark, .dark *));
+@custom-variant dark (&:where(.dark, .dark *, :root:not(.light), :root:not(.light) *));
 
 @theme inline {
     --color-success: var(--colors-success);
@@ -239,7 +239,8 @@
         color-scheme: light;
     }
 
-    .dark {
+    .dark,
+    :root:not(.light) {
         color-scheme: dark;
     }
 }

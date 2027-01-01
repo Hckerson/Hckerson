@@ -193,7 +193,8 @@
     --z-indices-skip-link: 900;
 }
 
-.dark {
+.dark,
+:root:not(.light) {
     --colors-primary: oklch(0.967 0.001 286.4);
     --colors-primary-dark: oklch(0.871 0.005 286.3);
     --colors-primary-light: oklch(1.000 0.000 0.0);

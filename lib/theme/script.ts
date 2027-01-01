@@ -1,6 +1,7 @@
 import {
     DARK_CLASS,
     DARK_QUERY,
+    LIGHT_CLASS,
     DEFAULT_THEME,
     THEMES,
     THEME_CHANGE_EVENT,
@@ -23,6 +24,7 @@ export const themeScript = `(() => {
         const theme = read();
         const dark = theme === "dark" || (theme === "system" && query.matches);
         document.documentElement.classList.toggle(${json(DARK_CLASS)}, dark);
+        document.documentElement.classList.toggle(${json(LIGHT_CLASS)}, !dark);
     };
     apply();
     query.addEventListener("change", apply);
