@@ -1,8 +1,7 @@
 import { HOME_COPY } from "@/lib/home/constants";
 import type { ResumeEducation, ResumeExperience } from "@/lib/types/resume";
 
-const ROW =
-    "grid grid-cols-1 gap-0.5 px-4 py-3 sm:grid-cols-[10rem_1fr_1fr] sm:gap-4 sm:px-5 sm:py-3.5";
+const ROW = "grid grid-cols-[10rem_1fr_1fr] gap-4 px-5 py-3.5";
 
 export function ExperienceTable({
     experience,
@@ -37,14 +36,32 @@ export function ExperienceTable({
             >
                 {HOME_COPY.experienceHeading}
             </h2>
+            <ul className="sm:hidden">
+                {rows.map((row) => (
+                    <li
+                        key={row.key}
+                        className="border-border-light border-b py-3 last:border-b-0"
+                    >
+                        <p className="text-text text-[0.9375rem]">
+                            {row.where}
+                        </p>
+                        <p className="text-text-muted text-[0.8125rem]">
+                            {row.dates}
+                        </p>
+                        <p className="text-text-secondary text-[0.8125rem]">
+                            {row.role}
+                        </p>
+                    </li>
+                ))}
+            </ul>
             <div
                 role="region"
                 aria-label={HOME_COPY.experienceTableLabel}
                 tabIndex={0}
-                className="overflow-x-auto rounded-[0.875rem]"
+                className="hidden overflow-x-auto rounded-[0.875rem] sm:block"
             >
-                <table className="border-border w-full overflow-hidden rounded-[0.875rem] border text-left sm:min-w-[34rem]">
-                    <thead className="max-sm:sr-only">
+                <table className="border-border w-full min-w-[34rem] overflow-hidden rounded-[0.875rem] border text-left">
+                    <thead>
                         <tr
                             role="row"
                             className={`${ROW} border-border text-text-muted border-b text-[0.875rem] font-medium`}
@@ -68,23 +85,17 @@ export function ExperienceTable({
                                 role="row"
                                 className={`${ROW} border-border-light border-b text-[0.9375rem] last:border-b-0`}
                             >
-                                <td
-                                    role="cell"
-                                    className="text-text-muted max-sm:text-[0.8125rem]"
-                                >
+                                <td role="cell" className="text-text-muted">
                                     {row.dates}
                                 </td>
                                 <th
                                     scope="row"
                                     role="rowheader"
-                                    className="text-text font-normal max-sm:order-first"
+                                    className="text-text font-normal"
                                 >
                                     {row.where}
                                 </th>
-                                <td
-                                    role="cell"
-                                    className="text-text-secondary max-sm:text-[0.8125rem]"
-                                >
+                                <td role="cell" className="text-text-secondary">
                                     {row.role}
                                 </td>
                             </tr>
