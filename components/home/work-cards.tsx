@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { WORK_ROUTE, caseStudyRoute } from "@/lib/constants";
-import { WorkLogo } from "@/components/home/work-logo";
+import { WorkLogo } from "@/components/common/work-logo";
 import { HOME_COPY } from "@/lib/home/constants";
 import type { CaseStudySummary } from "@/lib/types/content";
 

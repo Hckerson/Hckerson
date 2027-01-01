@@ -1,8 +1,8 @@
-import { ApproachCard } from "@/components/home/approach-card";
-import { AvailabilityCard } from "@/components/home/availability-card";
-import { ExperienceTable } from "@/components/home/experience-table";
+import { ApproachCard } from "@/components/common/approach-card";
+import { AvailabilityCard } from "@/components/common/availability-card";
+import { ExperienceTable } from "@/components/common/experience-table";
 import { OverviewCard } from "@/components/home/overview-card";
-import { StackCard } from "@/components/home/stack-card";
+import { StackCard } from "@/components/common/stack-card";
 import { TopBar } from "@/components/home/top-bar";
 import { WorkCards } from "@/components/home/work-cards";
 import { WritingCard } from "@/components/home/writing-card";

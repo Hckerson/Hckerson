@@ -39,6 +39,30 @@ export type HomeView = {
     latestPosts: PostSummary[];
 };
 
+export type WorkCard = Pick<
+    CaseStudySummary,
+    | "slug"
+    | "name"
+    | "organisation"
+    | "engagement"
+    | "period"
+    | "status"
+    | "summary"
+    | "domains"
+>;
+
+export type WorkView = {
+    studies: WorkCard[];
+    approach: readonly ApproachItem[];
+    availability: AvailabilityView;
+    experience: ResumeExperience[];
+    education: ResumeEducation;
+    stack: ResumeSkillGroup[];
+    profiles: ResumeLink[];
+    email: string;
+    hasPosts: boolean;
+};
+
 export type CaseStudyView = {
     study: CaseStudy;
     related: CaseStudySummary[];

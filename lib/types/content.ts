@@ -1,11 +1,20 @@
 import type { toJsxRuntime } from "hast-util-to-jsx-runtime";
 import type { z } from "zod";
 import type {
+    CASE_STUDY_DOMAINS,
+    CASE_STUDY_STATUSES,
+    ENGAGEMENTS,
+} from "@/lib/content/constants";
+import type {
     aboutFrontmatterSchema,
     caseStudyFrontmatterSchema,
     evidenceLinkSchema,
     postFrontmatterSchema,
 } from "@/lib/validations/content";
+
+export type CaseStudyDomain = (typeof CASE_STUDY_DOMAINS)[number];
+export type CaseStudyEngagement = (typeof ENGAGEMENTS)[number];
+export type CaseStudyStatus = (typeof CASE_STUDY_STATUSES)[number];
 
 export type HastNode = Parameters<typeof toJsxRuntime>[0];
 export type HastRoot = Extract<HastNode, { type: "root" }>;
