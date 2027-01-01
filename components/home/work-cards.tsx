@@ -3,6 +3,7 @@ import { WORK_ROUTE, caseStudyRoute } from "@/lib/constants";
 import { WorkLogo } from "@/components/common/work-logo";
 import { HOME_COPY } from "@/lib/home/constants";
 import type { CaseStudySummary } from "@/lib/types/content";
+import { DOMAIN_LABELS, ENGAGEMENT_LABELS } from "@/lib/work/constants";
 
 export function WorkCards({ studies }: { studies: CaseStudySummary[] }) {
     return (
@@ -23,10 +24,16 @@ export function WorkCards({ studies }: { studies: CaseStudySummary[] }) {
                             </span>
                             <span className="text-text-muted mt-0.5 block text-[0.75rem] sm:text-[0.8125rem]">
                                 {study.role} ·{" "}
+                                {ENGAGEMENT_LABELS[study.engagement]} ·{" "}
                                 {study.period.replace(" - ", " – ")}
                             </span>
-                            <span className="text-text-muted mt-1.5 line-clamp-4 block text-[0.8125rem] leading-[1.5] sm:text-[0.875rem]">
+                            <span className="text-text-muted mt-1.5 block text-[0.8125rem] leading-[1.5] sm:text-[0.875rem]">
                                 {study.summary}
+                            </span>
+                            <span className="text-text-secondary mt-3 block text-[0.75rem] sm:text-[0.8125rem]">
+                                {study.domains
+                                    .map((domain) => DOMAIN_LABELS[domain])
+                                    .join(" · ")}
                             </span>
                         </Link>
                     </li>
