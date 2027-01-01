@@ -7,5 +7,8 @@ declare namespace NodeJS {
         RESUME_SOURCE_DIR?: string;
         RESUME_SOURCE_JSON?: string;
         RESUME_SOURCE_PDF?: string;
+        CI?: string;
+        VERCEL_ENV?: "production" | "preview" | "development";
+        E2E_PORT?: string;
     }
 }
