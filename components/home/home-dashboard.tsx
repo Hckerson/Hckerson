@@ -10,7 +10,7 @@ import type { HomeView } from "@/lib/types/pages";
 
 export function HomeDashboard({ home }: { home: HomeView }) {
     return (
-        <main id="main" className="px-4 pb-10 lg:px-[1.875rem]">
+        <main id="main" className="px-4 pb-10">
             <TopBar location={home.location} />
             <div className="grid grid-cols-1 gap-3 lg:gap-4 lg:grid-cols-[minmax(0,1fr)_21.25rem]">
                 <div className="flex min-w-0 flex-col gap-3 lg:gap-4">
