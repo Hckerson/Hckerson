@@ -25,6 +25,13 @@ const ADDITIONAL_PROPERTIES = "additionalProperties";
 const isObject = (value: Json | undefined): value is JsonObject =>
     typeof value === "object" && value !== null && !Array.isArray(value);
 
+const isParameter = (
+    value: Json | undefined,
+): value is JsonObject & { in: string; name: string } =>
+    isObject(value) &&
+    typeof value["in"] === "string" &&
+    typeof value["name"] === "string";
+
 const isPrimitive = (value: Json): boolean =>
     value === null || typeof value !== "object";
 
@@ -128,7 +135,7 @@ const parameterFacet = (parameter: JsonObject): JsonObject => {
 
 const operationFacet = (operation: JsonObject): JsonObject => {
     const parameters = Array.isArray(operation["parameters"])
-        ? operation["parameters"].filter(isObject)
+        ? operation["parameters"].filter(isParameter)
         : [];
     const requestBody = isObject(operation["requestBody"])
         ? normalised({
@@ -140,7 +147,7 @@ const operationFacet = (operation: JsonObject): JsonObject => {
     return {
         parameters: Object.fromEntries(
             parameters.map((parameter) => [
-                `${String(parameter["in"])}:${String(parameter["name"])}`,
+                `${parameter.in}:${parameter.name}`,
                 parameterFacet(parameter),
             ]),
         ),

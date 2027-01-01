@@ -26,6 +26,18 @@ const host = (url: string) => {
     }
 };
 
+const scope = (url: string) => {
+    try {
+        const parsed = new URL(url);
+        const name = parsed.host.replace(/^www\./, "").toLowerCase();
+        const path = parsed.pathname.split("/").filter(Boolean).join("/").toLowerCase();
+        if (SHARED_HOSTS.has(name)) return host(url);
+        return path ? `${name}/${path}` : name;
+    } catch {
+        return "";
+    }
+};
+
 export const parsePermanentBans = (markdown: string): LedgerBans => {
     const names = new Set<string>();
     const hosts = new Set<string>();
@@ -40,7 +52,7 @@ export const parsePermanentBans = (markdown: string): LedgerBans => {
             if (namespace) namespaces.add(namespace.toLowerCase());
         }
         for (const [, url] of source.matchAll(/\]\((https?:\/\/[^)]+)\)/g)) {
-            const linked = host(url ?? "");
+            const linked = scope(url ?? "");
             if (linked) hosts.add(linked);
         }
     }
@@ -49,5 +61,9 @@ export const parsePermanentBans = (markdown: string): LedgerBans => {
 
 export const hostOf = host;
 
-export const isInLedger = (bans: LedgerBans, name: string, url: string) =>
-    bans.names.has(name.trim().toLowerCase()) || bans.hosts.has(host(url));
+const within = (target: string, banned: string) => target === banned || target.startsWith(`${banned}/`);
+
+export const isInLedger = (bans: LedgerBans, name: string, url: string) => {
+    const target = scope(url);
+    return bans.names.has(name.trim().toLowerCase()) || [...bans.hosts].some((banned) => within(target, banned));
+};

@@ -8,6 +8,7 @@ import {
 import { documentedErrorCodes, errorCodeDifferences } from "./error-codes.ts";
 import { z } from "zod";
 import { openApiDocument } from "./openapi-document.ts";
+import { parityScope } from "./parity-scope.ts";
 import { routesFile, schemaSides, schemasFile } from "./generate-contract.ts";
 import { IGNORED_KEYWORDS, schemaDifferences } from "./schema-parity.ts";
 
@@ -157,6 +158,15 @@ const conformanceCasesDiffer = (): boolean => {
 };
 
 const check = async (sources: string[]): Promise<void> => {
+    const scope = PARITY
+        ? parityScope(STARTER_CONTRACTS, existsSync)
+        : undefined;
+
+    if (scope?.kind === "starter-only") {
+        process.stdout.write(`${scope.message}\n`);
+        process.exit(1);
+    }
+
     let stale = false;
 
     for (const source of sources) {

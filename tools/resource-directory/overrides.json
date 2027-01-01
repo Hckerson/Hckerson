@@ -1,64 +1,218 @@
 {
     "Base UI": {
-        "status": "in use: the primitive base"
+        "status": "in use: the primitive base",
+        "evidence": "https://base-ui.com",
+        "checked": "2026-12-31"
     },
     "Recharts": {
         "status": "new",
-        "layers": "5, 10"
+        "layers": "5, 10",
+        "niche": "Charts",
+        "url": "https://recharts.github.io",
+        "evidence": "https://recharts.github.io",
+        "checked": "2026-12-31"
     },
     "Kokonut UI": {
         "kind": "registry",
-        "status": "vetted 2026-12-11: 3 Base UI items, the rest use no primitives; MIT; Pro $119 lifetime",
-        "layers": "micro, effect, 9, 5-8"
+        "status": "vetted 2026-12-11: 3 Base UI items, the rest use no primitives; MIT; Pro $119 lifetime; paid Pro and templates (checked 2026-12-31)",
+        "layers": "micro, effect, 9, 5-8",
+        "niche": "Motion kits",
+        "also": [
+            {
+                "topic": "Agent interfaces",
+                "niche": "Chat primitives",
+                "evidence": "https://kokonutui.com/docs/ai",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Effects & backgrounds",
+                "evidence": "https://kokonutui.com/docs",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://kokonutui.com/docs/agents",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Blocks & sections",
+                "evidence": "https://kokonutui.pro",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Page templates",
+                "evidence": "https://kokonutui.pro",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://kokonutui.com/docs",
+        "checked": "2026-12-31"
     },
     "Motion": {
-        "status": "new",
-        "layers": "micro, 3, 7-8, 9"
+        "status": "new; plus a paid component kit and tools (checked 2026-12-31)",
+        "layers": "micro, 3, 7-8, 9",
+        "niche": "React springs and layout",
+        "also": [
+            {
+                "topic": "Motion components",
+                "niche": "Motion kits",
+                "evidence": "https://motion.dev/ui",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Blocks & sections",
+                "niche": "Marketing blocks",
+                "evidence": "https://motion.dev/ui",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://motion.dev/ai-kit",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Motion & easing",
+                "niche": "Easing editors",
+                "evidence": "https://motion.dev/studio",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Courses & books",
+                "evidence": "https://motion.dev/examples",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Performance & accessibility",
+                "evidence": "https://motion.dev/docs/performance-doctor",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://motion.dev/docs/quick-start",
+        "checked": "2026-12-31"
     },
     "GSAP": {
         "status": "new: page scroll only (a scene that changes on scroll), never on app screens",
-        "layers": "9, effect"
+        "layers": "9, effect",
+        "niche": "Timelines and scroll",
+        "also": [
+            {
+                "topic": "Animation engines",
+                "niche": "Smooth scroll",
+                "evidence": "https://gsap.com/docs/v3/Plugins/ScrollSmoother/",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://gsap.com/core/",
+        "checked": "2026-12-31"
     },
     "Lenis": {
         "status": "new: page scroll smoothing only; never on app screens",
-        "layers": "9"
+        "layers": "9",
+        "niche": "Smooth scroll",
+        "evidence": "https://github.com/darkroomengineering/lenis",
+        "checked": "2026-12-31",
+        "url": "https://lenis.dev"
     },
     "Three.js": {
         "status": "new: a 3D object or scene in a section (pagecraft 3d.md); a page told through 3D when the owner chooses it (pagecraft, 3D is the owner's call)",
-        "layers": "effect"
+        "layers": "effect",
+        "also": [
+            {
+                "topic": "3D & spatial",
+                "evidence": "https://threejs.org/editor/",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://github.com/mrdoob/three.js/",
+        "checked": "2026-12-31"
     },
     "React Three Fiber": {
         "status": "new: a 3D object or scene in a section (pagecraft 3d.md); a page told through 3D when the owner chooses it (pagecraft, 3D is the owner's call)",
-        "layers": "effect"
+        "layers": "effect",
+        "evidence": "https://r3f.docs.pmnd.rs/getting-started/introduction",
+        "checked": "2026-12-31"
     },
     "Next.js": {
-        "status": "in use"
+        "status": "in use",
+        "also": [
+            {
+                "topic": "Courses & books",
+                "evidence": "https://nextjs.org/learn",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://nextjs.org",
+        "checked": "2026-12-31"
     },
     "React": {
-        "status": "in use"
+        "status": "in use",
+        "also": [
+            {
+                "topic": "Courses & books",
+                "evidence": "https://react.dev/learn",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://react.dev/reference/react",
+        "checked": "2026-12-31"
     },
     "Tailwind CSS": {
-        "status": "in use"
+        "status": "in use",
+        "also": [
+            {
+                "topic": "Web galleries",
+                "evidence": "https://tailwindcss.com/showcase",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://tailwindcss.com/docs",
+        "checked": "2026-12-31"
     },
     "Claude Code": {
-        "status": "in use"
+        "status": "in use",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://claude.com/marketplace/plugins",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://code.claude.com/docs/en/quickstart",
+        "checked": "2026-12-31"
     },
     "VS Code": {
-        "status": "in use"
+        "status": "in use; also a web app at vscode.dev (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Coding agents",
+                "evidence": "https://code.visualstudio.com/features/agents",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://code.visualstudio.com/features/code-editing",
+        "checked": "2026-12-31"
     },
     "Context7": {
-        "status": "in use"
+        "status": "in use; paid plans (checked 2026-12-31)",
+        "evidence": "https://context7.com/installation",
+        "checked": "2026-12-31"
     },
     "Poly Haven": {
         "status": "new: HDRIs and models for a 3D effect",
-        "layers": "effect"
+        "layers": "effect",
+        "evidence": "https://polyhaven.com/hdris",
+        "checked": "2026-12-31"
     },
     "Blender": {
-        "status": "tool: models and renders for a 3D effect, used when a need calls for it",
-        "layers": "tool"
+        "status": "tool: models and renders for a 3D effect, used when a need calls for it; checked by the owner in a browser (2027-01-01)",
+        "layers": "tool",
+        "evidence": "https://www.blender.org",
+        "checked": "2027-01-01"
     },
     "Playwright MCP": {
-        "status": "not allowed: no MCP browser server (global rule)"
+        "status": "not allowed: no MCP browser server (global rule)",
+        "evidence": "https://github.com/microsoft/playwright-mcp",
+        "checked": "2026-12-31"
     },
     "Radix Primitives": {
         "status": "lint-banned"
@@ -72,8 +226,35 @@
     },
     "HeroUI": {
         "kind": "design system",
-        "status": "new: built on React Aria, port to Base UI on land",
-        "layers": "3, 5-8"
+        "status": "new: built on React Aria, port to Base UI on land; paid Pro; also a React Native library and Cape, a desktop design app (checked 2026-12-31)",
+        "layers": "3, 5-8",
+        "niche": "Design system",
+        "also": [
+            {
+                "topic": "Color & contrast",
+                "niche": "Theme generators",
+                "evidence": "https://heroui.com/themes",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Blocks & sections",
+                "niche": "App and marketing block libraries",
+                "evidence": "https://heroui.pro",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://heroui.com/docs/react/getting-started/mcp-server",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Interface canvases",
+                "evidence": "https://cape.so/",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://heroui.com/docs/react/components",
+        "checked": "2026-12-31"
     },
     "Chakra UI": {
         "kind": "design system",
@@ -94,7 +275,9 @@
     },
     "Headless UI": {
         "kind": "package",
-        "status": "out: unstyled, Base UI covers it"
+        "status": "out: unstyled, Base UI covers it",
+        "evidence": "https://headlessui.com",
+        "checked": "2026-12-31"
     },
     "Tabler Icons": {
         "status": "ledger: permanently banned"
@@ -116,11 +299,30 @@
     },
     "Iconoir": {
         "status": "new",
-        "layers": "4"
+        "layers": "4",
+        "niche": "Icon sets",
+        "evidence": "https://iconoir.com",
+        "checked": "2026-12-31"
     },
     "Hugeicons": {
         "status": "new",
-        "layers": "4"
+        "layers": "4",
+        "niche": "Icon sets",
+        "also": [
+            {
+                "topic": "Icons & emoji",
+                "niche": "Brand logos",
+                "evidence": "https://hugeicons.com/logos",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://hugeicons.com/ai-agents",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://hugeicons.com",
+        "checked": "2026-12-31"
     },
     "Radix Icons": {
         "status": "lint-banned: under @radix-ui"
@@ -128,17 +330,93 @@
     "shadcn/ui": {
         "kind": "registry",
         "status": "vetted 2026-12-11: base-vega items are Base UI; MIT; the fallback; allowed for its primitives; only its blocks are on the ledger (2026-12-12)",
-        "layers": "3, 13"
+        "layers": "3, 13",
+        "niche": "Copy-and-own base",
+        "also": [
+            {
+                "topic": "Blocks & sections",
+                "niche": "App and marketing block libraries",
+                "evidence": "https://ui.shadcn.com/blocks",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Data & canvases",
+                "niche": "Charts",
+                "evidence": "https://ui.shadcn.com/docs/components",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Agent interfaces",
+                "evidence": "https://ui.shadcn.com/docs/changelog",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://ui.shadcn.com/docs/components",
+        "checked": "2026-12-31"
     },
     "21st.dev": {
         "kind": "registry",
-        "status": "vetted 2026-12-11: base depends on the author, read each item's code with the API key; free 2 copies a day, Builder $6/mo",
-        "layers": "micro, effect"
+        "status": "vetted 2026-12-11: base depends on the author, read each item's code with the API key; free 2 copies a day, Builder $6/mo; also an AI design tool and MCP, freemium (checked 2026-12-31)",
+        "layers": "micro, effect",
+        "niche": "Community registry",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://21st.dev/mcp.md",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Coding agents",
+                "evidence": "https://21st.dev/docs/design-bug-bot",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Web galleries",
+                "evidence": "https://21st.dev/docs/inspiration",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://21st.dev/community/components",
+        "checked": "2026-12-31"
     },
     "Aceternity UI": {
         "kind": "registry",
-        "status": "vetted 2026-12-11: degraded 80.9; 5 Radix items; most items paywalled; proprietary, $169 a year or $199 lifetime; pulls Tabler icons, swap to the chosen set; no reduced motion on its scroll items",
-        "layers": "effect, 9"
+        "status": "vetted 2026-12-11: degraded 80.9; 5 Radix items; most items paywalled; proprietary, $169 a year or $199 lifetime; pulls Tabler icons, swap to the chosen set; no reduced motion on its scroll items; paid templates and All-Access (checked 2026-12-31)",
+        "layers": "effect, 9",
+        "topic": "Effects & backgrounds",
+        "niche": "Hero effects",
+        "also": [
+            {
+                "topic": "Blocks & sections",
+                "niche": "Marketing blocks",
+                "evidence": "https://ui.aceternity.com/components",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Motion components",
+                "niche": "Control micro-interactions",
+                "evidence": "https://ui.aceternity.com/interactions",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "CSS & type",
+                "niche": "Shadows",
+                "evidence": "https://ui.aceternity.com/tools/box-shadows",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://ui.aceternity.com/mcp",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Page templates",
+                "evidence": "https://ui.aceternity.com/templates",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://ui.aceternity.com/components",
+        "checked": "2026-12-31"
     },
     "Magic UI": {
         "kind": "registry",
@@ -148,22 +426,77 @@
     "Cult UI": {
         "kind": "registry",
         "status": "vetted 2026-12-11: mixed: 15 Base UI, 18 Radix items (ported to Base UI on land); MIT",
-        "layers": "3, micro, effect"
+        "layers": "3, micro, effect",
+        "topic": "Component libraries",
+        "niche": "Textured, tactile"
     },
     "Motion Primitives": {
         "kind": "registry",
         "status": "vetted 2026-12-11: no primitives (one item mentions react-aria: check it); MIT",
-        "layers": "micro, effect"
+        "layers": "micro, effect",
+        "niche": "Motion kits",
+        "evidence": "https://motion-primitives.com",
+        "checked": "2027-01-01"
     },
     "React Bits": {
         "kind": "registry",
-        "status": "vetted 2026-12-11: no primitives; MIT plus Commons Clause; always the TS and Tailwind variant",
-        "layers": "effect"
+        "status": "vetted 2026-12-11: no primitives; MIT plus Commons Clause; always the TS and Tailwind variant; also a suite of web tools (checked 2026-12-31)",
+        "layers": "effect",
+        "topic": "Effects & backgrounds",
+        "niche": "Text and background effects",
+        "also": [
+            {
+                "topic": "Motion components",
+                "niche": "Motion kits",
+                "evidence": "https://www.reactbits.dev/c/components",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Code & product shots",
+                "niche": "Interface shots",
+                "evidence": "https://www.reactbits.dev/tools/center-stage",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Audio",
+                "evidence": "https://www.reactbits.dev/tools/sound-lab",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "SVG & images",
+                "evidence": "https://www.reactbits.dev/tools/shape-magic",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://www.reactbits.dev/c/components",
+        "checked": "2026-12-31"
     },
     "React Bits Pro": {
         "kind": "registry",
-        "status": "paid tier of React Bits; not vetted",
-        "layers": "effect, 9"
+        "status": "paid tier of React Bits; not vetted; paid (checked 2026-12-31)",
+        "layers": "effect, 9",
+        "topic": "Blocks & sections",
+        "niche": "App and marketing block libraries",
+        "also": [
+            {
+                "topic": "Motion components",
+                "niche": "Motion kits",
+                "evidence": "https://pro.reactbits.dev/docs/components",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://pro.reactbits.dev/docs/agent-kit",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Page templates",
+                "evidence": "https://pro.reactbits.dev",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://pro.reactbits.dev/docs/components",
+        "checked": "2026-12-31"
     },
     "Fancy Components": {
         "kind": "registry",
@@ -172,8 +505,23 @@
     },
     "interior.dev": {
         "kind": "registry",
-        "status": "vetted 2026-12-11: no primitives; MIT",
-        "layers": "micro"
+        "status": "vetted 2026-12-11: no primitives; MIT; paid Pro tier (checked 2026-12-31)",
+        "layers": "micro",
+        "niche": "Control micro-interactions",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://www.interior.dev/docs/ai",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Blocks & sections",
+                "evidence": "https://pro.interior.dev",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://www.interior.dev/docs",
+        "checked": "2026-12-31"
     },
     "crd-ui": {
         "kind": "registry",
@@ -183,22 +531,102 @@
     "Shoogle": {
         "kind": "web tool",
         "status": "tool: searches across shadcn registries; ui-sources already reads the full shadcn index directly, so it is not swept (checked 2026-12-12)",
-        "layers": "tool"
+        "layers": "tool",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://shoogle.dev/mcp",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://shoogle.dev",
+        "checked": "2026-12-31"
     },
     "devl.dev": {
         "kind": "registry",
         "status": "vetted 2026-12-11: registry @devl; 8 Base UI items, pulls coss primitives by URL (allowed; the coss parts it pulls are replaced with ours, since coss is on the ledger); licence unknown",
-        "layers": "5-8, 9, micro, effect"
+        "layers": "5-8, 9, micro, effect",
+        "niche": "Experimental lab",
+        "also": [
+            {
+                "topic": "Blocks & sections",
+                "niche": "App and marketing block libraries",
+                "evidence": "https://devl.dev/components",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Motion components",
+                "evidence": "https://devl.dev/components",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Illustration",
+                "evidence": "https://devl.dev/components",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://devl.dev/components",
+        "checked": "2026-12-31"
     },
     "Bencho": {
         "kind": "registry",
-        "status": "vetted 2026-12-11: no primitives; registry at /r/registry.json, not in the index; licence unknown",
-        "layers": "5-8, 9"
+        "status": "vetted 2026-12-11: no primitives; registry at /r/registry.json, not in the index; licence unknown; component-sized pieces plus a sound library, freemium (checked 2026-12-31)",
+        "layers": "5-8, 9",
+        "topic": "Blocks & sections",
+        "niche": "Tweakable blocks",
+        "also": [
+            {
+                "topic": "Motion components",
+                "niche": "Control micro-interactions",
+                "evidence": "https://bencho.dev/finds",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Audio",
+                "evidence": "https://bencho.dev",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Interaction references",
+                "evidence": "https://bencho.dev/finds",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://bencho.dev/mcp",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Data & canvases",
+                "niche": "Charts",
+                "evidence": "https://bencho.dev",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Motion components",
+                "niche": "Loaders",
+                "evidence": "https://bencho.dev",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://bencho.dev",
+        "checked": "2026-12-31"
     },
     "Beautiful UI": {
         "kind": "registry",
         "status": "vetted 2026-12-11: no primitives; registry at /r/registry.json, not in the index; MIT",
-        "layers": "5-8"
+        "layers": "5-8",
+        "niche": "Traces and approvals",
+        "also": [
+            {
+                "topic": "Agent interfaces",
+                "niche": "Chat primitives",
+                "evidence": "https://www.beautifului.dev",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://www.beautifului.dev",
+        "checked": "2026-12-31"
     },
     "dither-kit": {
         "kind": "registry",
@@ -212,8 +640,11 @@
     },
     "assistant-ui": {
         "kind": "registry",
-        "status": "vetted 2026-12-11: 2 Base UI, 9 Radix items (ported to Base UI on land); MIT",
-        "layers": "5-8, 10"
+        "status": "vetted 2026-12-11: 2 Base UI, 9 Radix items (ported to Base UI on land); MIT; plus a hosted service (checked 2026-12-31)",
+        "layers": "5-8, 10",
+        "niche": "Chat primitives",
+        "evidence": "https://www.assistant-ui.com/docs/runtimes/ai-sdk/overview",
+        "checked": "2026-12-31"
     },
     "AI Elements": {
         "kind": "registry",
@@ -223,7 +654,11 @@
     "Dot Matrix": {
         "kind": "registry",
         "status": "vetted 2026-12-11: registry @dotmatrix; no primitives; licence unverified",
-        "layers": "micro, 3"
+        "layers": "micro, 3",
+        "topic": "Motion components",
+        "niche": "Loaders",
+        "evidence": "https://dotmatrix.zzzzshawn.cloud/getting-started/introduction",
+        "checked": "2026-12-31"
     },
     "Tailwind Plus": {
         "kind": "library",
@@ -231,8 +666,22 @@
         "layers": "9, 12, 13"
     },
     "Mobbin": {
-        "status": "connector available in Claude sessions",
-        "layers": "inspo"
+        "status": "connector available in Claude sessions; plus an MCP and API (checked 2026-12-31)",
+        "layers": "inspo",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://mobbin.com/mcp",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Web galleries",
+                "evidence": "https://mobbin.com/explore",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://mobbin.com/explore",
+        "checked": "2026-12-31"
     },
     "Tremor": {
         "status": "vetted 2026-12-11: no registry; repo last push 2025-10; base unverified; Apache-2.0",
@@ -242,133 +691,383 @@
         "status": "down: cursify.vercel.app returns 402, deployment disabled (checked 2026-12-12); repo has no licence"
     },
     "NumberFlow": {
-        "status": "vetted 2026-12-11: a package: goes through stackcraft; MIT",
+        "status": "vetted 2026-12-11: a package: goes through stackcraft; MIT; React only (checked 2026-12-31)",
         "layers": "micro",
-        "kind": "package"
+        "kind": "package",
+        "evidence": "https://numberflow.barvian.me/",
+        "checked": "2026-12-31"
     },
     "Animata": {
         "status": "vetted 2026-12-11: no registry; MIT",
         "layers": "micro, effect"
     },
     "Rare UI": {
-        "status": "vetted 2026-12-11: unreachable (429) on two tries; not checked",
-        "layers": "micro, effect"
+        "status": "vetted 2026-12-11: unreachable (429) on two tries; not checked; checked by the owner in a browser (2027-01-01)",
+        "layers": "micro, effect",
+        "niche": "Motion kits",
+        "evidence": "https://www.rareui.com",
+        "checked": "2027-01-01"
     },
     "Transitions.dev": {
-        "status": "vetted 2026-12-11: licence unknown; not checked",
-        "layers": "micro"
+        "status": "vetted 2026-12-11: licence unknown; not checked; also an AI builder and an audit agent, freemium (checked 2026-12-31)",
+        "layers": "micro",
+        "niche": "Transitions",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://transitions.dev/agent.html",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Coding agents",
+                "evidence": "https://transitions.dev/skill.html",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://transitions.dev/library.html",
+        "checked": "2026-12-31"
     },
     "morphicons": {
         "status": "vetted 2026-12-11: icon motion; MIT per site; not checked",
-        "layers": "4, micro"
+        "layers": "4, micro",
+        "niche": "Icon morphing",
+        "also": [
+            {
+                "topic": "Icons & emoji",
+                "evidence": "https://www.morphicons.com",
+                "checked": "2026-12-31"
+            }
+        ],
+        "kind": "package",
+        "evidence": "https://www.morphicons.com",
+        "checked": "2026-12-31"
     },
     "Calligraph": {
         "status": "vetted 2026-12-11: a package: goes through stackcraft; MIT",
         "layers": "micro",
-        "kind": "package"
+        "kind": "package",
+        "evidence": "https://calligraph.raphaelsalaja.com",
+        "checked": "2026-12-31"
     },
     "Torph": {
         "status": "vetted 2026-12-11: a package: goes through stackcraft; MIT",
         "layers": "micro, effect",
-        "kind": "package"
+        "kind": "package",
+        "evidence": "https://torph.lochie.me",
+        "checked": "2026-12-31"
     },
     "Framer University Resources": {
         "kind": "reference",
-        "status": "Framer-only components, overrides and effects: recreate pixel for pixel on our primitives on land (checked 2026-12-12)",
-        "layers": "micro, effect"
+        "status": "Framer-only components, overrides and effects: recreate pixel for pixel on our primitives on land (checked 2026-12-12); Framer-only remixables plus a course, no code (checked 2026-12-31)",
+        "layers": "micro, effect",
+        "also": [
+            {
+                "topic": "Courses & books",
+                "evidence": "https://framer.university/resources",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://framer.university/resources",
+        "checked": "2026-12-31"
     },
     "CopilotKit": {
-        "status": "vetted 2026-12-11: a runtime framework: goes through stackcraft; MIT",
+        "status": "vetted 2026-12-11: a runtime framework: goes through stackcraft; MIT; plus a hosted cloud platform (checked 2026-12-31)",
         "layers": "10",
-        "kind": "package"
+        "kind": "package",
+        "niche": "In-app copilots",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://www.copilotkit.ai/mcp-apps",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://www.copilotkit.ai/product/framework",
+        "checked": "2026-12-31"
     },
     "AICSS": {
-        "status": "vetted 2026-12-11: paid, Personal $89 one-time; not checked",
-        "layers": "5-8"
+        "status": "vetted 2026-12-11: paid, Personal $89 one-time; not checked; paid Pro (checked 2026-12-31)",
+        "layers": "5-8",
+        "niche": "Chat states, framework-agnostic",
+        "also": [
+            {
+                "topic": "Agent interfaces",
+                "niche": "Thinking indicators",
+                "evidence": "https://aicss.dev",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Agent interfaces",
+                "niche": "Traces and approvals",
+                "evidence": "https://aicss.dev",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://aicss.dev",
+        "checked": "2026-12-31"
     },
     "Thinking orbs": {
-        "status": "moved to libraries.dev/orbs (checked 2026-12-12); npm package thinking-orbs unchanged; licence unknown",
-        "layers": "micro, effect"
+        "url": "https://libraries.dev/orbs",
+        "status": "moved to libraries.dev/orbs (checked 2026-12-12); npm package thinking-orbs unchanged; licence unknown; one library in the paid libraries.dev suite (checked 2026-12-31)",
+        "layers": "micro, effect",
+        "niche": "Thinking indicators",
+        "also": [
+            {
+                "topic": "Effects & backgrounds",
+                "evidence": "https://libraries.dev/beam.html",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://libraries.dev/orbs",
+        "checked": "2026-12-31"
     },
     "Rive": {
-        "status": "new",
-        "layers": "micro, effect"
+        "status": "new; plus open-source runtimes (checked 2026-12-31)",
+        "layers": "micro, effect",
+        "also": [
+            {
+                "topic": "Animation engines",
+                "evidence": "https://rive.app/editor",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Game & HUD UI",
+                "evidence": "https://rive.app/games",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://rive.app/editor",
+        "checked": "2026-12-31"
     },
     "Jitter": {
         "status": "new",
-        "layers": "micro, effect"
+        "layers": "micro, effect",
+        "evidence": "https://jitter.video/product/",
+        "checked": "2026-12-31"
     },
     "Cavalry": {
-        "status": "new",
-        "layers": "micro, effect"
+        "status": "new; free, owned by Canva (checked 2026-12-31)",
+        "layers": "micro, effect",
+        "url": "https://cavalry.studio",
+        "evidence": "https://cavalry.studio/",
+        "checked": "2026-12-31"
     },
     "Lottie Creator": {
-        "status": "new",
-        "layers": "micro, effect"
+        "status": "new; LottieFiles also runs an asset library and plugins (checked 2026-12-31)",
+        "layers": "micro, effect",
+        "also": [
+            {
+                "topic": "Icons & emoji",
+                "evidence": "https://lottiefiles.com/featured-free-animations",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Illustration",
+                "evidence": "https://lottiefiles.com/featured-free-animations",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://docs.lottiefiles.com/en/creator/13_ai-tools/lottie-creator-mcp",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Courses & books",
+                "evidence": "https://lottiefiles.com/tutorials/lottie-creator",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://lottiefiles.com/lottie-creator",
+        "checked": "2026-12-31"
     },
     "Lottielab": {
-        "status": "new",
-        "layers": "micro, effect"
+        "status": "new; plus free web tools (checked 2026-12-31)",
+        "layers": "micro, effect",
+        "also": [
+            {
+                "topic": "Motion & easing",
+                "evidence": "https://www.lottielab.com/lottie/optimize-lottie",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Icons & emoji",
+                "evidence": "https://www.lottielab.com/templates",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://www.lottielab.com",
+        "checked": "2026-12-31"
     },
     "Theatre.js": {
         "status": "new",
-        "layers": "micro, effect"
+        "layers": "micro, effect",
+        "topic": "Animation engines",
+        "niche": "Timelines and scroll",
+        "also": [
+            {
+                "topic": "Motion design",
+                "evidence": "https://www.theatrejs.com",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "WebGL & shaders",
+                "evidence": "https://www.theatrejs.com/docs/0.5/getting-started/with-react-three-fiber",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://www.theatrejs.com",
+        "checked": "2026-12-31"
     },
     "Spline": {
         "status": "new",
-        "layers": "effect"
+        "layers": "effect",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://spline.design/mcp",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Interface canvases",
+                "evidence": "https://spline.design/3d-design",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Courses & books",
+                "evidence": "https://spline.design/academy",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://spline.design/3d-design",
+        "checked": "2026-12-31"
     },
     "Houdini": {
         "status": "new",
-        "layers": "effect"
+        "layers": "effect",
+        "also": [
+            {
+                "topic": "Scanning & splats",
+                "evidence": "https://www.sidefx.com/products/whats-new-in-h22/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Courses & books",
+                "evidence": "https://www.sidefx.com/learn/learning-library/tutorials/",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://www.sidefx.com/products/houdini/",
+        "checked": "2026-12-31"
     },
     "Womp": {
-        "status": "new",
-        "layers": "effect"
+        "status": "new; plus print on demand (checked 2026-12-31)",
+        "layers": "effect",
+        "also": [
+            {
+                "topic": "Textures, models & photo",
+                "evidence": "https://womp.com/assets/",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://womp.com",
+        "checked": "2026-12-31"
     },
     "Bezi": {
-        "status": "new",
-        "layers": "effect"
+        "status": "new; no longer 3D/XR authoring; an AI agent for Unity and Unreal (checked 2026-12-31)",
+        "layers": "effect",
+        "topic": "Coding agents",
+        "evidence": "https://www.bezi.com",
+        "checked": "2026-12-31"
     },
     "Luma AI": {
-        "status": "new",
-        "layers": "effect"
+        "status": "new; the page no longer shows scans or splats; it now promotes generative video (Luma Agents) (checked 2026-12-31)",
+        "layers": "effect",
+        "evidence": "https://lumalabs.ai/app",
+        "checked": "2026-12-31"
     },
     "Polycam": {
-        "status": "new",
-        "layers": "effect"
+        "status": "new; plus web tools and APIs (checked 2026-12-31)",
+        "layers": "effect",
+        "also": [
+            {
+                "topic": "Textures, models & photo",
+                "evidence": "https://poly.cam/tools/gaussian-splatting",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://poly.cam/object-capture",
+        "checked": "2026-12-31"
     },
     "KIRI Engine": {
-        "status": "new",
-        "layers": "effect"
+        "status": "new; mobile and web app plus an API (checked 2026-12-31)",
+        "layers": "effect",
+        "evidence": "https://www.kiriengine.app/download",
+        "checked": "2026-12-31"
     },
     "RealityScan": {
         "status": "new",
-        "layers": "effect"
+        "layers": "effect",
+        "url": "https://www.realityscan.com",
+        "evidence": "https://www.realityscan.com/en-US/mobile",
+        "checked": "2026-12-31"
     },
     "SuperSplat": {
-        "status": "new",
-        "layers": "effect"
+        "status": "new; open source (PlayCanvas) (checked 2026-12-31)",
+        "layers": "effect",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://github.com/playcanvas/supersplat/blob/main/docs/webmcp.md",
+                "checked": "2026-12-31"
+            }
+        ],
+        "kind": "web tool",
+        "evidence": "https://github.com/playcanvas/supersplat",
+        "checked": "2026-12-31"
     },
     "Depthkit": {
-        "status": "new",
-        "layers": "effect"
+        "status": "new; capture software plus hardware (checked 2026-12-31)",
+        "layers": "effect",
+        "evidence": "https://www.depthkit.tv/depthkit-studio",
+        "checked": "2026-12-31"
     },
     "TouchDesigner": {
         "status": "new",
-        "layers": "effect"
+        "layers": "effect",
+        "also": [
+            {
+                "topic": "Courses & books",
+                "evidence": "https://derivative.ca/learn",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://derivative.ca/product",
+        "checked": "2026-12-31"
     },
     "cables.gl": {
-        "status": "new",
-        "layers": "effect"
+        "status": "new; open source (checked 2026-12-31)",
+        "layers": "effect",
+        "also": [
+            {
+                "topic": "WebGL & shaders",
+                "evidence": "https://cables.gl",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://cables.gl",
+        "checked": "2026-12-31"
     },
     "Nodes": {
         "status": "new",
-        "layers": "effect"
+        "layers": "effect",
+        "evidence": "https://nodes.io",
+        "checked": "2026-12-31"
     },
     "Bitspace": {
-        "status": "new",
-        "layers": "effect"
+        "status": "new; prototype, login required (checked 2026-12-31)",
+        "layers": "effect",
+        "evidence": "https://bitspace.sh",
+        "checked": "2026-12-31"
     },
     "OKLCH Picker": {
         "status": "new",
@@ -407,8 +1106,12 @@
         "layers": "1-2"
     },
     "cmdk": {
-        "status": "new",
-        "layers": "3, 12"
+        "url": "https://github.com/dip/cmdk",
+        "status": "new; built on Radix (lint-banned), so it would be ported to Base UI when used (checked 2026-12-31)",
+        "layers": "3, 12",
+        "niche": "Command palette",
+        "evidence": "https://github.com/dip/cmdk",
+        "checked": "2026-12-31"
     },
     "Vaul": {
         "status": "new",
@@ -432,11 +1135,17 @@
     },
     "Liveline": {
         "status": "new",
-        "layers": "5, 10"
+        "layers": "5, 10",
+        "niche": "Live charts",
+        "evidence": "https://github.com/benjitaylor/liveline",
+        "checked": "2026-12-31"
     },
     "React Flow": {
-        "status": "new: a node editor on a console (10), or a read-only diagram in a section (9), weighed against plain SVG",
-        "layers": "9, 10"
+        "status": "new: a node editor on a console (10), or a read-only diagram in a section (9), weighed against plain SVG; paid Pro subscription (checked 2026-12-31)",
+        "layers": "9, 10",
+        "niche": "Node editors",
+        "evidence": "https://reactflow.dev",
+        "checked": "2026-12-31"
     },
     "Embla Carousel": {
         "status": "new",
@@ -444,7 +1153,10 @@
     },
     "Sandpack": {
         "status": "new",
-        "layers": "9"
+        "layers": "9",
+        "niche": "Code playgrounds",
+        "evidence": "https://sandpack.codesandbox.io/docs/advanced-usage/components",
+        "checked": "2026-12-31"
     },
     "Easing Wizard": {
         "status": "new",
@@ -452,7 +1164,23 @@
     },
     "Anime.js Easing Editor": {
         "status": "new",
-        "layers": "check"
+        "layers": "check",
+        "niche": "Easing editors",
+        "also": [
+            {
+                "topic": "Animation engines",
+                "niche": "Timelines and scroll",
+                "evidence": "https://animejs.com/documentation",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Motion design",
+                "evidence": "https://animejs.com/documentation/editor/coding-agents",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://animejs.com/easing-editor",
+        "checked": "2026-12-31"
     },
     "Easing Gradients": {
         "status": "new",
@@ -476,7 +1204,11 @@
     },
     "shadowLab": {
         "status": "new",
-        "layers": "check"
+        "layers": "check",
+        "topic": "CSS & type",
+        "niche": "Shadows",
+        "evidence": "https://shadowlab.mocarski.design",
+        "checked": "2026-12-31"
     },
     "SVGOMG": {
         "status": "new",
@@ -500,7 +1232,10 @@
     },
     "OG Playground": {
         "status": "new",
-        "layers": "check"
+        "layers": "check",
+        "niche": "Share images",
+        "evidence": "https://og-playground.vercel.app",
+        "checked": "2026-12-31"
     },
     "unDraw": {
         "status": "new",
@@ -512,15 +1247,21 @@
     },
     "Open Peeps": {
         "status": "new",
-        "layers": "5-8, 9"
+        "layers": "5-8, 9",
+        "niche": "Characters",
+        "evidence": "https://www.openpeeps.com",
+        "checked": "2026-12-31"
     },
     "Humaaans": {
         "status": "new",
         "layers": "5-8, 9"
     },
     "Hashvatar": {
-        "status": "new",
-        "layers": "5-8, 9"
+        "status": "new; plus an npm package (checked 2026-12-31)",
+        "layers": "5-8, 9",
+        "niche": "Generated avatars",
+        "evidence": "https://www.hashvatar.com",
+        "checked": "2026-12-31"
     },
     "Recent": {
         "status": "new",
@@ -544,11 +1285,34 @@
     },
     "Inspora": {
         "status": "new",
-        "layers": "inspo"
+        "layers": "inspo",
+        "also": [
+            {
+                "topic": "Interaction references",
+                "evidence": "https://inspora.design",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Brand & visual systems",
+                "evidence": "https://inspora.design",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://inspora.design",
+        "checked": "2026-12-31"
     },
     "Curated Design": {
         "status": "new",
-        "layers": "inspo"
+        "layers": "inspo",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://www.curated.design/mcp/",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://www.curated.design",
+        "checked": "2026-12-31"
     },
     "Land-book": {
         "status": "new",
@@ -583,44 +1347,119 @@
         "layers": "inspo"
     },
     "Layers": {
-        "status": "new",
-        "layers": "inspo"
+        "status": "new; mostly app and product UI shots (checked 2026-12-31)",
+        "layers": "inspo",
+        "evidence": "https://layers.to/explore",
+        "checked": "2026-12-31"
     },
     "Awwwards": {
-        "status": "new",
-        "layers": "inspo"
+        "status": "new; also courses, a marketplace and a directory (checked 2026-12-31)",
+        "layers": "inspo",
+        "also": [
+            {
+                "topic": "Courses & books",
+                "evidence": "https://www.awwwards.com/academy/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Typefaces",
+                "niche": "Curated free list",
+                "evidence": "https://www.awwwards.com/awwwards/collections/free-fonts/",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://www.awwwards.com/websites/",
+        "checked": "2026-12-31"
     },
     "Refero": {
-        "status": "new",
-        "layers": "inspo"
+        "status": "new; plus an MCP (checked 2026-12-31)",
+        "layers": "inspo",
+        "also": [
+            {
+                "topic": "Web galleries",
+                "evidence": "https://refero.design/search",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Brand & visual systems",
+                "evidence": "https://refero.design/styles",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://refero.design/mcp",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://refero.design/search",
+        "checked": "2026-12-31"
     },
     "Page Flows": {
         "status": "new",
         "layers": "inspo"
     },
     "Screenlane": {
-        "status": "new",
-        "layers": "inspo"
+        "status": "new; now Page Flows (checked 2026-12-31)",
+        "layers": "inspo",
+        "url": "https://pageflows.com",
+        "evidence": "https://pageflows.com/",
+        "checked": "2026-12-31"
     },
     "60fps": {
         "status": "new",
-        "layers": "inspo"
+        "layers": "inspo",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://60fps.design/mcp",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Code & product shots",
+                "niche": "Interface shots",
+                "evidence": "https://mockup.60fps.design/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "App & flow libraries",
+                "evidence": "https://60fps.design/apps",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://60fps.design",
+        "checked": "2026-12-31"
     },
     "Design Spells": {
         "status": "new",
-        "layers": "inspo"
+        "layers": "inspo",
+        "evidence": "https://www.designspells.com",
+        "checked": "2026-12-31"
     },
     "Cosmos": {
         "status": "new",
-        "layers": "inspo"
+        "layers": "inspo",
+        "evidence": "https://www.cosmos.so/explore",
+        "checked": "2026-12-31"
     },
     "Same Energy": {
-        "status": "new",
-        "layers": "inspo"
+        "status": "new; searches CC-BY images, so results can be reused (checked 2026-12-31)",
+        "layers": "inspo",
+        "also": [
+            {
+                "topic": "Textures, models & photo",
+                "niche": "Stock photography",
+                "evidence": "https://same.energy",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://same.energy",
+        "checked": "2026-12-31"
     },
     "SOOT Spiral": {
-        "status": "new",
-        "layers": "inspo"
+        "status": "new; checked by the owner in a browser (2027-01-01)",
+        "layers": "inspo",
+        "evidence": "https://spiral.soot.com/spiral",
+        "checked": "2027-01-01"
     },
     "Savee": {
         "status": "ledger: permanently banned (2026-12-30)",
@@ -628,89 +1467,358 @@
     },
     "Pinterest": {
         "status": "new",
-        "layers": "inspo"
+        "layers": "inspo",
+        "evidence": "https://about.pinterest.com",
+        "checked": "2026-12-31"
     },
     "Dribbble": {
-        "status": "new",
-        "layers": "inspo"
+        "status": "new; also a hiring marketplace (checked 2026-12-31)",
+        "layers": "inspo",
+        "evidence": "https://dribbble.com/pro",
+        "checked": "2026-12-31"
     },
     "Framer": {
-        "status": "new: Marketplace templates read headless (checked 2026-12-12); code not fetchable, recreate pixel for pixel on land",
-        "layers": "inspo"
+        "status": "new: Marketplace templates read headless (checked 2026-12-12); code not fetchable, recreate pixel for pixel on land; plus hosting and a template marketplace (checked 2026-12-31)",
+        "layers": "inspo",
+        "also": [
+            {
+                "topic": "Deploy",
+                "evidence": "https://www.framer.com/hosting/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://www.framer.com/mcp/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Blocks & sections",
+                "evidence": "https://www.framer.com/marketplace/templates/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Web galleries",
+                "evidence": "https://www.framer.com/community/gallery/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Courses & books",
+                "evidence": "https://www.framer.com/academy/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Page templates",
+                "evidence": "https://www.framer.com/marketplace/templates/",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://www.framer.com/design/",
+        "checked": "2026-12-31"
     },
     "Webflow": {
-        "status": "new: Made in Webflow gallery read by URL (checked 2026-12-12); code not fetchable, recreate pixel for pixel on land",
-        "layers": "inspo"
+        "status": "new: Made in Webflow gallery read by URL (checked 2026-12-12); code not fetchable, recreate pixel for pixel on land; plus hosting (checked 2026-12-31)",
+        "layers": "inspo",
+        "also": [
+            {
+                "topic": "Deploy",
+                "evidence": "https://webflow.com/feature/cloud",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://webflow.com/feature/mcp",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://webflow.com/feature/design",
+        "checked": "2026-12-31"
     },
     "Penpot": {
-        "status": "new: libraries and templates gallery read by URL (checked 2026-12-12)",
-        "layers": "inspo"
+        "status": "new: libraries and templates gallery read by URL (checked 2026-12-12); open source, self-hostable (checked 2026-12-31)",
+        "layers": "inspo",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://penpot.app/ai/mcp-server",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Blocks & sections",
+                "evidence": "https://penpot.app/penpothub/libraries-templates",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Courses & books",
+                "evidence": "https://penpot.app/courses/",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://penpot.app/design",
+        "checked": "2026-12-31"
     },
     "Figma": {
-        "status": "new: Community blocked to agents, 403 by curl and headless (checked 2026-12-12); listed as a link for the owner to open",
-        "layers": "inspo"
+        "status": "new: Community blocked to agents, 403 by curl and headless (checked 2026-12-12); listed as a link for the owner to open; plus a community marketplace and free web tools (checked 2026-12-31)",
+        "layers": "inspo",
+        "also": [
+            {
+                "topic": "Whiteboards",
+                "evidence": "https://www.figma.com/design/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Motion design",
+                "evidence": "https://www.figma.com/design/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://www.figma.com/mcp/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Blocks & sections",
+                "evidence": "https://www.figma.com/community",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Icons & emoji",
+                "evidence": "https://www.figma.com/community",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Color & contrast",
+                "evidence": "https://www.figma.com/type-scale-generator/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "CSS & type",
+                "evidence": "https://www.figma.com/type-scale-generator/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Typefaces",
+                "evidence": "https://www.figma.com/type-scale-generator/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "AI app builders",
+                "evidence": "https://www.figma.com/make/",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://www.figma.com/design/",
+        "checked": "2026-12-31"
     },
     "Paper": {
         "status": "tool: design canvas; its community page is only social links (checked 2026-12-12); not a source, used when a need calls for it",
-        "layers": "tool"
+        "layers": "tool",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://paper.design/docs/mcp",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "WebGL & shaders",
+                "evidence": "https://shaders.paper.design",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://paper.design/downloads",
+        "checked": "2026-12-31"
     },
     "pen.dev": {
         "status": "tool: agent design canvas that lands in code (checked 2026-12-12); not a source, used when a need calls for it",
-        "layers": "tool"
+        "layers": "tool",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://docs.pen.dev/getting-started/ai-integration",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Editors & terminals",
+                "evidence": "https://pen.dev",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://pen.dev/downloads",
+        "checked": "2026-12-31"
     },
     "Stitch": {
-        "status": "tool: generates UI from a prompt (checked 2026-12-12); not a source, used when a need calls for it",
-        "layers": "tool"
+        "status": "tool: generates UI from a prompt (checked 2026-12-12); not a source, used when a need calls for it; checked by the owner in a browser (2027-01-01)",
+        "layers": "tool",
+        "url": "https://stitch.google.com",
+        "evidence": "https://stitch.google.com",
+        "checked": "2027-01-01"
     },
     "Origami Studio": {
-        "status": "tool: interaction prototyping (checked 2026-12-12); not a source, used when a need calls for it",
-        "layers": "tool"
+        "status": "tool: interaction prototyping (checked 2026-12-12); not a source, used when a need calls for it; now open source (checked 2026-12-31)",
+        "layers": "tool",
+        "also": [
+            {
+                "topic": "Node & generative",
+                "evidence": "https://origami.design",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Patterns & guidelines",
+                "evidence": "https://origami.design/patterns",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://origami.design",
+        "checked": "2026-12-31"
     },
     "FigJam": {
-        "status": "tool: whiteboard for planning (checked 2026-12-12); not a source, used when a need calls for it",
-        "layers": "tool"
+        "status": "tool: whiteboard for planning (checked 2026-12-12); not a source, used when a need calls for it; part of Figma, included with every seat (checked 2026-12-31)",
+        "layers": "tool",
+        "evidence": "https://www.figma.com/figjam/",
+        "checked": "2026-12-31"
     },
     "Muse": {
-        "status": "tool: whiteboard for planning (checked 2026-12-12); not a source, used when a need calls for it",
-        "layers": "tool"
+        "status": "tool: whiteboard for planning (checked 2026-12-12); not a source, used when a need calls for it; renamed Allume (checked 2026-12-31)",
+        "layers": "tool",
+        "also": [
+            {
+                "topic": "Notes & organization",
+                "evidence": "https://allume.com/",
+                "checked": "2026-12-31"
+            }
+        ],
+        "url": "https://allume.com",
+        "evidence": "https://allume.com/",
+        "checked": "2026-12-31"
     },
     "Whimsical": {
         "status": "tool: diagrams and flows (checked 2026-12-12); not a source, used when a need calls for it",
-        "layers": "tool"
+        "layers": "tool",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://whimsical.com/ai",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Notes & organization",
+                "evidence": "https://whimsical.com/docs",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://whimsical.com/wireframes",
+        "checked": "2026-12-31"
     },
     "Eraser": {
-        "status": "tool: diagrams and docs (checked 2026-12-12); not a source, used when a need calls for it",
-        "layers": "tool"
+        "status": "tool: diagrams and docs (checked 2026-12-12); not a source, used when a need calls for it; now AI technical diagramming and design docs, not a whiteboard (checked 2026-12-31)",
+        "layers": "tool",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://docs.eraser.io/docs/mcp",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://www.eraser.io/product/ai-diagrams",
+        "checked": "2026-12-31"
     },
     "Miro": {
         "status": "tool: whiteboard for planning (checked 2026-12-12); not a source, used when a need calls for it",
-        "layers": "tool"
+        "layers": "tool",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://miro.com/ai/mcp/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Color & contrast",
+                "evidence": "https://miro.com/tools/gradient-generator/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Project management",
+                "evidence": "https://miro.com/whiteboard/",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://miro.com/whiteboard/",
+        "checked": "2026-12-31"
     },
     "CLO": {
         "status": "tool: 3D garment design (checked 2026-12-12); not a source, used when a need calls for it",
-        "layers": "tool"
+        "layers": "tool",
+        "also": [
+            {
+                "topic": "Courses & books",
+                "evidence": "https://www.clo3d.com/en/learn",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://www.clo3d.com/en/product/clo",
+        "checked": "2026-12-31"
     },
     "Marvelous Designer": {
         "status": "tool: 3D garment design (checked 2026-12-12); not a source, used when a need calls for it",
-        "layers": "tool"
+        "layers": "tool",
+        "evidence": "https://www.marvelousdesigner.com/en-us",
+        "checked": "2026-12-31"
     },
     "Style3D": {
         "status": "tool: 3D garment design (checked 2026-12-12); not a source, used when a need calls for it",
-        "layers": "tool"
+        "layers": "tool",
+        "url": "https://www.style3d.com",
+        "evidence": "https://studio.style3d.com/en/home",
+        "checked": "2026-12-31"
     },
     "tldraw": {
         "kind": "package",
-        "status": "new: also the React package tldraw for an embedded whiteboard (checked 2026-12-12); goes through stackcraft",
-        "layers": "10"
+        "status": "new: also the React package tldraw for an embedded whiteboard (checked 2026-12-12); goes through stackcraft; SDK at tldraw.dev, app at tldraw.com (checked 2026-12-31)",
+        "layers": "10",
+        "topic": "Data & canvases",
+        "niche": "Whiteboard canvases",
+        "also": [
+            {
+                "topic": "Whiteboards",
+                "evidence": "https://www.tldraw.com",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Data & canvases",
+                "niche": "Node editors",
+                "evidence": "https://tldraw.dev/starter-kits/overview",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://www.tldraw.com",
+        "checked": "2026-12-31"
     },
     "Excalidraw": {
         "kind": "package",
-        "status": "new: also the React package @excalidraw/excalidraw for an embedded whiteboard (checked 2026-12-12); goes through stackcraft",
-        "layers": "10"
+        "status": "new: also the React package @excalidraw/excalidraw for an embedded whiteboard (checked 2026-12-12); goes through stackcraft; also an end-user whiteboard app (checked 2026-12-31)",
+        "layers": "10",
+        "topic": "Data & canvases",
+        "niche": "Whiteboard canvases",
+        "also": [
+            {
+                "topic": "Whiteboards",
+                "evidence": "https://excalidraw.com",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://excalidraw.com/ai",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://excalidraw.com",
+        "checked": "2026-12-31"
     },
     "Fontshare": {
         "status": "new",
-        "layers": "1-2, 4"
+        "layers": "1-2, 4",
+        "niche": "Free foundry",
+        "evidence": "https://api.fontshare.com/v2/fonts",
+        "checked": "2026-12-31"
     },
     "Free Faces": {
         "status": "new",
@@ -722,11 +1830,25 @@
     },
     "Best Free Fonts": {
         "status": "new",
-        "layers": "1-2, 4"
+        "layers": "1-2, 4",
+        "niche": "Curated free list",
+        "evidence": "https://bestfreefonts.com",
+        "checked": "2026-12-31"
     },
     "Google Fonts": {
         "status": "new",
-        "layers": "1-2, 4"
+        "layers": "1-2, 4",
+        "niche": "Open-source library",
+        "also": [
+            {
+                "topic": "Icons & emoji",
+                "niche": "Icon sets",
+                "evidence": "https://github.com/google/material-design-icons",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://developers.google.com/fonts",
+        "checked": "2026-12-31"
     },
     "Fontsource": {
         "status": "new",
@@ -758,11 +1880,24 @@
     },
     "SVGL": {
         "status": "new",
-        "layers": "4"
+        "layers": "4",
+        "niche": "Brand logos",
+        "also": [
+            {
+                "topic": "SVG & images",
+                "evidence": "https://svgt.pheralb.dev",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://svgl.app",
+        "checked": "2026-12-31"
     },
     "Iconify": {
         "status": "aggregator across every icon set, banned ones included: a set picked through it must not be on the ledger",
-        "layers": "4"
+        "layers": "4",
+        "niche": "Icon search",
+        "evidence": "https://icon-sets.iconify.design",
+        "checked": "2026-12-31"
     },
     "MakeEmoji": {
         "status": "tool: generates custom emoji from a prompt; not a source, used when a need calls for it",
@@ -774,11 +1909,22 @@
     },
     "SearchSystem": {
         "status": "new",
-        "layers": "inspo"
+        "layers": "inspo",
+        "niche": "Design archive"
     },
     "Unsplash": {
         "status": "new",
-        "layers": "9"
+        "layers": "9",
+        "niche": "Stock photography",
+        "also": [
+            {
+                "topic": "Illustration",
+                "evidence": "https://unsplash.com/illustrations",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://unsplash.com",
+        "checked": "2026-12-31"
     },
     "ray.so": {
         "status": "new",
@@ -786,49 +1932,130 @@
     },
     "ui.camera": {
         "status": "new",
-        "layers": "9"
+        "layers": "9",
+        "niche": "Interface shots",
+        "evidence": "https://ui.camera",
+        "checked": "2026-12-31"
     },
     "fffuel": {
-        "status": "new",
-        "layers": "effect"
+        "status": "new; free generators (checked 2026-12-31)",
+        "layers": "effect",
+        "also": [
+            {
+                "topic": "Color & contrast",
+                "evidence": "https://www.fffuel.co/pppalette/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "SVG & images",
+                "evidence": "https://www.fffuel.co/rrrasterize/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Icons & emoji",
+                "evidence": "https://www.fffuel.co/ccclaymoji/",
+                "checked": "2026-12-31"
+            }
+        ],
+        "kind": "web tool",
+        "evidence": "https://www.fffuel.co",
+        "checked": "2026-12-31"
     },
     "Haikei": {
-        "status": "new",
-        "layers": "effect"
+        "status": "new; a generator (checked 2026-12-31)",
+        "layers": "effect",
+        "also": [
+            {
+                "topic": "SVG & images",
+                "evidence": "https://haikei.app/generators/",
+                "checked": "2026-12-31"
+            }
+        ],
+        "kind": "web tool",
+        "evidence": "https://haikei.app/generators/",
+        "checked": "2026-12-31"
     },
     "Images in motion": {
         "status": "new",
-        "layers": "effect"
+        "layers": "effect",
+        "topic": "Effects & backgrounds",
+        "niche": "Hero effects",
+        "also": [
+            {
+                "topic": "Motion components",
+                "evidence": "https://iim.smartsquad.io",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://iim.smartsquad.io",
+        "checked": "2026-12-31"
     },
     "soundcn": {
-        "status": "new: optional UI sound, only when a need asks for one",
-        "layers": "micro"
+        "status": "new: optional UI sound, only when a need asks for one; ships through a shadcn registry (code plus sounds) (checked 2026-12-31)",
+        "layers": "micro",
+        "also": [
+            {
+                "topic": "Component libraries",
+                "niche": "Community registry",
+                "evidence": "https://github.com/kapishdima/soundcn",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://github.com/kapishdima/soundcn",
+        "checked": "2026-12-31"
     },
     "Cuelume": {
         "status": "new: optional UI sound, only when a need asks for one",
-        "layers": "micro"
+        "layers": "micro",
+        "kind": "library",
+        "topic": "UI sound libraries",
+        "evidence": "https://cuelume.dev",
+        "checked": "2026-12-31"
     },
     "@web-kits/audio": {
-        "status": "new: optional UI sound, only when a need asks for one",
-        "layers": "micro"
+        "status": "new: optional UI sound, only when a need asks for one; sounds are synthesised in code (checked 2026-12-31)",
+        "layers": "micro",
+        "kind": "package",
+        "topic": "UI sound libraries",
+        "evidence": "https://audio.raphaelsalaja.com",
+        "checked": "2026-12-31"
     },
     "Sketchfab": {
-        "status": "new: models for a 3D effect; check each licence",
-        "layers": "effect"
+        "status": "new: models for a 3D effect; check each licence; plus hosting and a viewer (checked 2026-12-31)",
+        "layers": "effect",
+        "also": [
+            {
+                "topic": "3D & spatial",
+                "evidence": "https://sketchfab.com/plans",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://sketchfab.com/plans",
+        "checked": "2026-12-31"
     },
     "ElevenLabs": {
-        "status": "new: generated UI sound effects, only when a need asks for one",
-        "layers": "micro"
+        "status": "new: generated UI sound effects, only when a need asks for one; AI voice platform with an API (checked 2026-12-31)",
+        "layers": "micro",
+        "kind": "service",
+        "evidence": "https://elevenlabs.io/text-to-speech",
+        "checked": "2026-12-31"
     },
     "Splice": {
         "status": "new: licensed UI sound samples, only when a need asks for one",
-        "layers": "micro"
+        "layers": "micro",
+        "evidence": "https://splice.com/sounds",
+        "checked": "2026-12-31"
     },
     "FMOD": {
-        "status": "out: game audio middleware, too heavy for web UI sound"
+        "status": "out: game audio middleware, too heavy for web UI sound; adaptive audio middleware and authoring tool for games, not an asset source (checked 2027-01-01)",
+        "evidence": "https://www.fmod.com",
+        "checked": "2027-01-01",
+        "kind": "authoring app"
     },
     "RegExr": {
-        "status": "not a design source: a regex tester"
+        "status": "not a design source: a regex tester; temporarily offline for maintenance (checked 2027-01-01)",
+        "evidence": "https://regexr.com",
+        "checked": "2027-01-01"
     },
     "AutoAnimate": {
         "status": "new",
@@ -836,31 +2063,93 @@
     },
     "React Spring": {
         "status": "new",
-        "layers": "micro"
+        "layers": "micro",
+        "topic": "Animation engines",
+        "niche": "React springs and layout",
+        "evidence": "https://www.react-spring.dev/docs/concepts/targets",
+        "checked": "2026-12-31"
     },
     "Anime.js": {
-        "status": "new",
-        "layers": "micro"
+        "status": "new; plus a visual editor (checked 2026-12-31)",
+        "layers": "micro",
+        "topic": "Animation engines",
+        "niche": "Timelines and scroll",
+        "also": [
+            {
+                "topic": "Motion & easing",
+                "niche": "Easing editors",
+                "evidence": "https://animejs.com/documentation",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Motion design",
+                "evidence": "https://animejs.com/editor",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://animejs.com/documentation",
+        "checked": "2026-12-31"
     },
     "Lottie": {
         "status": "new",
-        "layers": "effect"
+        "layers": "effect",
+        "evidence": "https://lottie.airbnb.tech/",
+        "checked": "2026-12-31",
+        "url": "https://lottie.airbnb.tech"
     },
     "Paper Shaders": {
         "status": "new: a decorative background; needs its SEC-B14 fallback",
-        "layers": "effect"
+        "layers": "effect",
+        "also": [
+            {
+                "topic": "Effects & backgrounds",
+                "niche": "Text and background effects",
+                "evidence": "https://github.com/paper-design/shaders",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://github.com/paper-design/shaders",
+        "checked": "2026-12-31"
     },
     "ShaderGradient": {
-        "status": "new: a decorative background; needs its SEC-B14 fallback",
-        "layers": "effect"
+        "status": "new: a decorative background; needs its SEC-B14 fallback; plus a web tool and design plugins (checked 2026-12-31)",
+        "layers": "effect",
+        "also": [
+            {
+                "topic": "Effects & backgrounds",
+                "niche": "Text and background effects",
+                "evidence": "https://www.shadergradient.co/customize",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://www.shadergradient.co/customize",
+        "checked": "2026-12-31"
     },
     "Unicorn Studio": {
-        "status": "new: a decorative background; needs its SEC-B14 fallback",
-        "layers": "effect"
+        "status": "new: a decorative background; needs its SEC-B14 fallback; plus an embed package (checked 2026-12-31)",
+        "layers": "effect",
+        "also": [
+            {
+                "topic": "Motion design",
+                "evidence": "https://www.unicorn.studio/docs/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Effects & backgrounds",
+                "niche": "Hero effects",
+                "evidence": "https://www.unicorn.studio/docs/webgl-backgrounds/",
+                "checked": "2026-12-31"
+            }
+        ],
+        "kind": "authoring app",
+        "evidence": "https://www.unicorn.studio/docs/",
+        "checked": "2026-12-31"
     },
     "OGL": {
         "status": "new: a decorative background; needs its SEC-B14 fallback",
-        "layers": "effect"
+        "layers": "effect",
+        "evidence": "https://github.com/oframe/ogl",
+        "checked": "2026-12-31"
     },
     "Shadertoy": {
         "kind": "reference",
@@ -868,30 +2157,1553 @@
     },
     "The Book of Shaders": {
         "kind": "reading",
-        "status": "reading for the owner: a shader guide"
+        "status": "reading for the owner: a shader guide",
+        "also": [
+            {
+                "topic": "Courses & books",
+                "evidence": "https://thebookofshaders.com",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://thebookofshaders.com",
+        "checked": "2026-12-31"
     },
     "gltfjsx": {
         "status": "tool: turns a model into a React Three Fiber component",
-        "layers": "tool"
+        "layers": "tool",
+        "topic": "3D asset pipeline",
+        "evidence": "https://github.com/pmndrs/gltfjsx",
+        "checked": "2026-12-31"
     },
     "gltfpack": {
         "status": "new: compresses a model before it ships",
-        "layers": "check"
+        "layers": "check",
+        "topic": "3D asset pipeline",
+        "evidence": "https://github.com/zeux/meshoptimizer/blob/master/gltf/README.md",
+        "checked": "2026-12-31"
     },
     "Needle Viewer": {
         "status": "new: shows what a model will cost before it ships",
-        "layers": "check"
+        "layers": "check",
+        "kind": "web tool",
+        "topic": "3D asset pipeline",
+        "evidence": "https://viewer.needle.tools",
+        "checked": "2026-12-31"
     },
     "Game UI Database": {
-        "status": "new: HUD and dense-screen references for consoles",
-        "layers": "inspo"
+        "status": "new: HUD and dense-screen references for consoles; checked by the owner in a browser (2027-01-01)",
+        "layers": "inspo",
+        "evidence": "https://www.gameuidatabase.com",
+        "checked": "2027-01-01"
     },
     "HUDS+GUIS": {
-        "status": "new: HUD and dense-screen references for consoles",
-        "layers": "inspo"
+        "status": "new: HUD and dense-screen references for consoles; film and TV interfaces more than games (checked 2026-12-31)",
+        "layers": "inspo",
+        "also": [
+            {
+                "topic": "Courses & books",
+                "evidence": "https://www.hudsandguis.com/fui",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Essays & craft",
+                "evidence": "https://www.hudsandguis.com/home/2026/ep1-daniel-lazo",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://www.hudsandguis.com",
+        "checked": "2026-12-31"
     },
     "Interface In Game": {
         "status": "new: HUD and dense-screen references for consoles",
-        "layers": "inspo"
+        "layers": "inspo",
+        "also": [
+            {
+                "topic": "Essays & craft",
+                "evidence": "https://interfaceingame.com/articles/",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://interfaceingame.com/screenshots/",
+        "checked": "2026-12-31"
+    },
+    "Corner Radii": {
+        "status": "new",
+        "niche": "Radii",
+        "evidence": "https://corner-radii.xyz",
+        "checked": "2027-01-01"
+    },
+    "Agentation": {
+        "status": "new; npm dev package plus MCP (checked 2026-12-31)",
+        "topic": "MCP & agent context",
+        "evidence": "https://www.agentation.com/features",
+        "checked": "2026-12-31"
+    },
+    "axe DevTools": {
+        "status": "new; browser extension, open-source library and SaaS (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://www.deque.com/axe/mcp-server/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Courses & books",
+                "evidence": "https://dequeuniversity.com",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://www.deque.com/axe/devtools/extension/",
+        "checked": "2026-12-31"
+    },
+    "Polypane": {
+        "status": "new; paid (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Browsers",
+                "evidence": "https://polypane.app/portal/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Color & contrast",
+                "evidence": "https://polypane.app/resources/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "SVG & images",
+                "niche": "Share images",
+                "evidence": "https://polypane.app/social-media-previews/",
+                "checked": "2026-12-31"
+            }
+        ],
+        "kind": "desktop app",
+        "evidence": "https://polypane.app/product-tour/",
+        "checked": "2026-12-31"
+    },
+    "rams": {
+        "status": "new; GitHub App plus MCP and skill (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://www.rams.ai/skill",
+                "checked": "2026-12-31"
+            }
+        ],
+        "kind": "service",
+        "evidence": "https://www.rams.ai/faq",
+        "checked": "2026-12-31"
+    },
+    "Responsively": {
+        "status": "new; open source (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Browsers",
+                "evidence": "https://responsively.app/#features",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://responsively.app/download#whats-new",
+                "checked": "2026-12-31"
+            }
+        ],
+        "kind": "desktop app",
+        "evidence": "https://responsively.app/#features",
+        "checked": "2026-12-31"
+    },
+    "Astro": {
+        "status": "new",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://docs.astro.build/en/guides/build-with-ai/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Web galleries",
+                "evidence": "https://astro.build",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Blocks & sections",
+                "niche": "App and marketing block libraries",
+                "evidence": "https://astro.build/themes/",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://astro.build",
+        "checked": "2026-12-31"
+    },
+    "Storybook": {
+        "status": "new",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://storybook.js.org/docs/ai/connect",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Performance & accessibility",
+                "evidence": "https://storybook.js.org/docs/writing-tests",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Courses & books",
+                "evidence": "https://storybook.js.org/tutorials",
+                "checked": "2026-12-31"
+            }
+        ],
+        "topic": "JS toolchain",
+        "evidence": "https://storybook.js.org",
+        "checked": "2026-12-31"
+    },
+    "Svelte": {
+        "status": "new",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://svelte.dev/docs/ai/mcp",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Courses & books",
+                "evidence": "https://svelte.dev/tutorial",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Data & canvases",
+                "niche": "Code playgrounds",
+                "evidence": "https://svelte.dev/docs/ai/mcp",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://svelte.dev/docs/svelte",
+        "checked": "2026-12-31"
+    },
+    "Warp": {
+        "status": "new; leads with Factories (agent platform); the terminal is one product (checked 2026-12-31)",
+        "topic": "Coding agents",
+        "also": [
+            {
+                "topic": "Editors & terminals",
+                "evidence": "https://www.warp.dev/terminal",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://www.warp.dev/terminal",
+        "checked": "2026-12-31"
+    },
+    "Zed": {
+        "status": "new",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://zed.dev/acp",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://zed.dev",
+        "checked": "2026-12-31"
+    },
+    "Bolt": {
+        "status": "new; plus a hosted service (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Deploy",
+                "evidence": "https://bolt.new/use-cases/ai-app-builder",
+                "checked": "2026-12-31"
+            }
+        ],
+        "topic": "AI app builders",
+        "evidence": "https://bolt.new/use-cases/ai-app-builder",
+        "checked": "2026-12-31"
+    },
+    "GitHub Copilot": {
+        "status": "new",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://github.com/mcp",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://github.com/features/copilot",
+        "checked": "2026-12-31"
+    },
+    "Lovable": {
+        "status": "new; plus a hosted service (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Deploy",
+                "evidence": "https://docs.lovable.dev/features/publish.md",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://docs.lovable.dev/integrations/lovable-mcp-server.md",
+                "checked": "2026-12-31"
+            }
+        ],
+        "topic": "AI app builders",
+        "evidence": "https://docs.lovable.dev/introduction/getting-started.md",
+        "checked": "2026-12-31"
+    },
+    "Replit": {
+        "status": "new; plus a hosted service (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Deploy",
+                "evidence": "https://replit.com",
+                "checked": "2026-12-31"
+            }
+        ],
+        "topic": "AI app builders",
+        "evidence": "https://replit.com/products/agent",
+        "checked": "2026-12-31"
+    },
+    "v0": {
+        "status": "new",
+        "also": [
+            {
+                "topic": "Blocks & sections",
+                "evidence": "https://v0.app/templates",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Deploy",
+                "evidence": "https://v0.app/docs/text-prompting",
+                "checked": "2026-12-31"
+            }
+        ],
+        "topic": "AI app builders",
+        "evidence": "https://v0.app/docs/text-prompting",
+        "checked": "2026-12-31"
+    },
+    "Windsurf": {
+        "status": "new; renamed Devin Desktop (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Editors & terminals",
+                "evidence": "https://devin.ai/blog/windsurf-is-now-devin-desktop",
+                "checked": "2026-12-31"
+            }
+        ],
+        "url": "https://devin.ai/desktop",
+        "evidence": "https://devin.ai/blog/windsurf-is-now-devin-desktop",
+        "checked": "2026-12-31"
+    },
+    "Impeccable": {
+        "status": "new; plus a browser extension and CLI (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Patterns & guidelines",
+                "evidence": "https://impeccable.style/slop",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://impeccable.style/docs",
+        "checked": "2026-12-31"
+    },
+    "UI Skills": {
+        "status": "new; a directory plus a CLI and MCP (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Patterns & guidelines",
+                "evidence": "https://uiskills.com/playbook",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Brand & visual systems",
+                "evidence": "https://uiskills.com/design-md",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://uiskills.com/skills",
+        "checked": "2026-12-31"
+    },
+    "Netlify": {
+        "status": "new",
+        "also": [
+            {
+                "topic": "Coding agents",
+                "evidence": "https://www.netlify.com/platform/agent-runners/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Backend & data services",
+                "evidence": "https://www.netlify.com/platform/deploy-previews/",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://www.netlify.com/platform/deploy-previews/",
+        "checked": "2026-12-31"
+    },
+    "Railway": {
+        "status": "new",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://railway.com/mcp",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Backend & data services",
+                "evidence": "https://railway.com",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://railway.com",
+        "checked": "2026-12-31"
+    },
+    "Render": {
+        "status": "new",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://render.com/docs/mcp-server.md",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Backend & data services",
+                "evidence": "https://render.com",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://render.com",
+        "checked": "2026-12-31"
+    },
+    "Supabase": {
+        "status": "new",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://supabase.com/docs/guides/ai-tools",
+                "checked": "2026-12-31"
+            }
+        ],
+        "topic": "Backend & data services",
+        "evidence": "https://supabase.com/docs/guides/database/overview",
+        "checked": "2026-12-31"
+    },
+    "Vercel": {
+        "status": "new",
+        "also": [
+            {
+                "topic": "Coding agents",
+                "evidence": "https://vercel.com/docs/deployments",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://vercel.com/docs/agent-resources/vercel-mcp",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://vercel.com/docs/deployments",
+        "checked": "2026-12-31"
+    },
+    "Ahmad Shadeed": {
+        "status": "new; plus a paid course and book (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Essays & craft",
+                "evidence": "https://ishadeed.com",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Courses & books",
+                "evidence": "https://thelayoutmaestro.com/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Patterns & guidelines",
+                "evidence": "https://defensivecss.dev/",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://ishadeed.com/articles",
+        "checked": "2026-12-31",
+        "topic": "CSS & layout"
+    },
+    "Codrops": {
+        "status": "new; plus a showcase (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Web galleries",
+                "evidence": "https://tympanus.net/codrops/discover/",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://tympanus.net/codrops/category/tutorials/",
+        "checked": "2026-12-31"
+    },
+    "CSS-Tricks": {
+        "status": "new",
+        "also": [
+            {
+                "topic": "Courses & books",
+                "evidence": "https://css-tricks.com/shop/",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://css-tricks.com/category/articles/",
+        "checked": "2026-12-31"
+    },
+    "Details That Make Interfaces Feel Better": {
+        "status": "new",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://github.com/jakubkrehel/make-interfaces-feel-better",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://jakub.kr/writing/details-that-make-interfaces-feel-better",
+        "checked": "2026-12-31"
+    },
+    "Emil Kowalski": {
+        "status": "new; writing, a course and open source (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Essays & craft",
+                "evidence": "https://emilkowal.ski",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Courses & books",
+                "evidence": "https://animations.dev/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Component libraries",
+                "evidence": "https://sonner.emilkowal.ski/",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://emilkowal.ski/ui",
+        "checked": "2026-12-31",
+        "topic": "Interaction & motion"
+    },
+    "Josh W. Comeau": {
+        "status": "new; plus courses (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Essays & craft",
+                "evidence": "https://www.joshwcomeau.com",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Courses & books",
+                "evidence": "https://whimsy.joshwcomeau.com",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://www.joshwcomeau.com",
+        "checked": "2026-12-31",
+        "topic": "Teaching & writing"
+    },
+    "Nielsen Norman Group": {
+        "status": "new; plus paid training and consulting (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Courses & books",
+                "evidence": "https://www.nngroup.com/ux-certification/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Patterns & guidelines",
+                "evidence": "https://www.nngroup.com/articles/",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://www.nngroup.com/articles/",
+        "checked": "2026-12-31"
+    },
+    "Smashing Magazine": {
+        "status": "new",
+        "also": [
+            {
+                "topic": "Courses & books",
+                "evidence": "https://www.smashingmagazine.com/printed-books/",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://www.smashingmagazine.com/articles/",
+        "checked": "2026-12-31"
+    },
+    "web.dev": {
+        "status": "new",
+        "also": [
+            {
+                "topic": "Courses & books",
+                "evidence": "https://web.dev/learn",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Performance & accessibility",
+                "evidence": "https://web.dev/performance",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://web.dev",
+        "checked": "2026-12-31"
+    },
+    "Practical Typography": {
+        "status": "new",
+        "also": [
+            {
+                "topic": "Typefaces",
+                "evidence": "https://mbtype.com/mb-fonts.html",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://practicaltypography.com",
+        "checked": "2026-12-31"
+    },
+    "Refactoring UI": {
+        "status": "new; a book plus bundled icons, palettes and components (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Icons & emoji",
+                "niche": "Icon sets",
+                "evidence": "https://www.refactoringui.com",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://www.refactoringui.com",
+        "checked": "2026-12-31"
+    },
+    "Apple Human Interface Guidelines": {
+        "status": "new; plus kits, fonts, icons and bezels to download (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Icons & emoji",
+                "niche": "Icon sets",
+                "evidence": "https://developer.apple.com/sf-symbols/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Typefaces",
+                "evidence": "https://developer.apple.com/design/resources/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Code & product shots",
+                "evidence": "https://developer.apple.com/design/resources/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Component libraries",
+                "niche": "Design system",
+                "evidence": "https://developer.apple.com/design/resources/",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://developer.apple.com/design/human-interface-guidelines/",
+        "checked": "2026-12-31"
+    },
+    "Design Principles": {
+        "status": "new",
+        "also": [
+            {
+                "topic": "Courses & books",
+                "evidence": "https://principles.design/learn/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Essays & craft",
+                "evidence": "https://principles.design/articles/",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://principles.design/examples/",
+        "checked": "2026-12-31"
+    },
+    "Design Systems Surf": {
+        "status": "new; plus a gallery and paid tools (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Essays & craft",
+                "evidence": "https://designsystems.surf/articles",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://designsystems.surf/design-systems",
+        "checked": "2026-12-31"
+    },
+    "Devouring Details": {
+        "status": "new; paid manual (checked 2026-12-31)",
+        "topic": "Courses & books",
+        "also": [
+            {
+                "topic": "Patterns & guidelines",
+                "evidence": "https://devouringdetails.com",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Motion components",
+                "evidence": "https://devouringdetails.com/prototypes/nextjs-dev-tools",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://devouringdetails.com",
+        "checked": "2026-12-31"
+    },
+    "Every Layout": {
+        "status": "new; paid book with free chapters (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Courses & books",
+                "evidence": "https://every-layout.dev",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://every-layout.dev",
+        "checked": "2026-12-31"
+    },
+    "Inclusive Components": {
+        "status": "new",
+        "also": [
+            {
+                "topic": "Courses & books",
+                "evidence": "http://book.inclusive-components.design",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://inclusive-components.design",
+        "checked": "2026-12-31"
+    },
+    "Interface Cheat Sheet": {
+        "status": "new; one page of a paid magazine (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Essays & craft",
+                "evidence": "https://interfaces.dev/magazine",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://interfaces.dev/skills",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://interfaces.dev/cheat-sheet",
+        "checked": "2026-12-31"
+    },
+    "Linear Method": {
+        "status": "new",
+        "also": [
+            {
+                "topic": "Essays & craft",
+                "evidence": "https://linear.app/method",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://linear.app/method",
+        "checked": "2026-12-31"
+    },
+    "Material Design 3": {
+        "status": "new",
+        "also": [
+            {
+                "topic": "Component libraries",
+                "niche": "Design system",
+                "evidence": "https://m3.material.io",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://m3.material.io",
+        "checked": "2026-12-31"
+    },
+    "UI Patterns": {
+        "status": "new",
+        "also": [
+            {
+                "topic": "App & flow libraries",
+                "evidence": "https://ui-patterns.com/explore",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Essays & craft",
+                "evidence": "https://ui-patterns.com/resources",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Courses & books",
+                "evidence": "https://ui-patterns.com/resources",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://ui-patterns.com/patterns",
+        "checked": "2026-12-31"
+    },
+    "userinterface.wiki": {
+        "status": "new",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://userinterface.wiki/skill",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://github.com/raphaelsalaja/userinterface-wiki",
+        "checked": "2026-12-31"
+    },
+    "Vercel Web Interface Guidelines": {
+        "status": "new",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://raw.githubusercontent.com/vercel-labs/web-interface-guidelines/main/AGENTS.md",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://vercel.com/design/guidelines",
+        "checked": "2026-12-31"
+    },
+    "Claude Cowork": {
+        "status": "new; an agent mode inside Claude, on desktop, web and mobile (checked 2026-12-31)",
+        "topic": "AI assistants",
+        "also": [
+            {
+                "topic": "Launchers & productivity",
+                "evidence": "https://claude.com/product/cowork",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://claude.com/product/cowork",
+        "checked": "2026-12-31"
+    },
+    "Granola": {
+        "status": "new; plus mobile and Watch apps, freemium (checked 2026-12-31)",
+        "topic": "Notes & organization",
+        "also": [
+            {
+                "topic": "AI assistants",
+                "evidence": "https://www.granola.ai",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://www.granola.ai",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://www.granola.ai",
+        "checked": "2026-12-31"
+    },
+    "Raycast": {
+        "status": "new; macOS, Windows and iOS; ray.so is its separate web tool (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "AI assistants",
+                "evidence": "https://www.raycast.com",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Notes & organization",
+                "evidence": "https://www.raycast.com",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://www.raycast.com",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Code & product shots",
+                "evidence": "https://www.raycast.com",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://www.raycast.com",
+        "checked": "2026-12-31"
+    },
+    "Sip": {
+        "status": "new; macOS, $29.99, also on Setapp (checked 2026-12-31)",
+        "topic": "Color & contrast",
+        "also": [
+            {
+                "topic": "Launchers & productivity",
+                "evidence": "https://sipapp.io",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Performance & accessibility",
+                "evidence": "https://sipapp.io",
+                "checked": "2026-12-31"
+            }
+        ],
+        "kind": "desktop app",
+        "evidence": "https://sipapp.io",
+        "checked": "2026-12-31"
+    },
+    "Wispr Flow": {
+        "status": "new; plus mobile apps, freemium (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Notes & organization",
+                "evidence": "https://wisprflow.ai",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://wisprflow.ai",
+        "checked": "2026-12-31"
+    },
+    "xScope": {
+        "status": "new; macOS, paid with a trial (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Color & contrast",
+                "evidence": "https://xscopeapp.com",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Performance & accessibility",
+                "evidence": "https://xscopeapp.com",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://xscopeapp.com",
+        "checked": "2026-12-31"
+    },
+    "Cap": {
+        "status": "new; plus hosting and an API; open source, self-hostable (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Notes & organization",
+                "evidence": "https://cap.so",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://cap.so",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://cap.so",
+        "checked": "2026-12-31"
+    },
+    "CleanShot X": {
+        "status": "new; macOS, plus cloud hosting (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Code & product shots",
+                "evidence": "https://cleanshot.com",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Screenshots",
+                "evidence": "https://cleanshot.com",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://cleanshot.com",
+        "checked": "2026-12-31"
+    },
+    "DaVinci Resolve": {
+        "status": "new; free, plus a paid Studio edition (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Motion design",
+                "evidence": "https://www.blackmagicdesign.com/products/davinciresolve",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Audio",
+                "evidence": "https://www.blackmagicdesign.com/products/davinciresolve",
+                "checked": "2026-12-31"
+            }
+        ],
+        "topic": "Video editing",
+        "evidence": "https://www.blackmagicdesign.com/products/davinciresolve",
+        "checked": "2026-12-31"
+    },
+    "Loom": {
+        "status": "new; plus desktop, extension and mobile apps (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://www.loom.com",
+                "checked": "2026-12-31"
+            }
+        ],
+        "kind": "service",
+        "evidence": "https://www.loom.com",
+        "checked": "2026-12-31"
+    },
+    "Parsec": {
+        "status": "new; remote access, not recording; plus a team service (checked 2026-12-31)",
+        "topic": "Launchers & productivity",
+        "evidence": "https://parsec.app",
+        "checked": "2026-12-31"
+    },
+    "Rotato": {
+        "status": "new; macOS, plus a web app (checked 2026-12-31)",
+        "topic": "Code & product shots",
+        "also": [
+            {
+                "topic": "Recording & video",
+                "evidence": "https://rotato.app",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Motion design",
+                "evidence": "https://rotato.app",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "3D & spatial",
+                "evidence": "https://rotato.app",
+                "checked": "2026-12-31"
+            }
+        ],
+        "kind": "desktop app",
+        "evidence": "https://rotato.app",
+        "checked": "2026-12-31"
+    },
+    "Screen Studio": {
+        "status": "new; macOS, subscription (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Code & product shots",
+                "evidence": "https://screen.studio",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://screen.studio",
+        "checked": "2026-12-31"
+    },
+    "ShareX": {
+        "status": "new; Windows, open source (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Launchers & productivity",
+                "evidence": "https://getsharex.com",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "SVG & images",
+                "evidence": "https://getsharex.com",
+                "checked": "2026-12-31"
+            }
+        ],
+        "topic": "Screenshots",
+        "evidence": "https://getsharex.com",
+        "checked": "2026-12-31"
+    },
+    "Shottr": {
+        "status": "new; macOS, free or pay what you want; screenshots only (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Color & contrast",
+                "evidence": "https://shottr.cc",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Code & product shots",
+                "evidence": "https://shottr.cc",
+                "checked": "2026-12-31"
+            }
+        ],
+        "topic": "Screenshots",
+        "evidence": "https://shottr.cc",
+        "checked": "2026-12-31"
+    },
+    "AFFiNE": {
+        "status": "new; plus web and mobile; open source, self-hostable (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Whiteboards",
+                "evidence": "https://affine.pro",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://affine.pro",
+        "checked": "2026-12-31"
+    },
+    "Are.na": {
+        "status": "new; web plus mobile apps and extensions, no desktop app (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Moodboards & visual search",
+                "evidence": "https://www.are.na",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://www.are.na",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Essays & craft",
+                "evidence": "https://www.are.na",
+                "checked": "2026-12-31"
+            }
+        ],
+        "kind": "service",
+        "evidence": "https://www.are.na",
+        "checked": "2026-12-31"
+    },
+    "Eagle": {
+        "status": "new; macOS and Windows plus an extension; paid once (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Moodboards & visual search",
+                "evidence": "https://en.eagle.cool",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://en.eagle.cool",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://en.eagle.cool",
+        "checked": "2026-12-31"
+    },
+    "Linear": {
+        "status": "new; plus desktop and mobile apps (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Coding agents",
+                "evidence": "https://linear.app",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://linear.app",
+                "checked": "2026-12-31"
+            }
+        ],
+        "kind": "service",
+        "topic": "Project management",
+        "evidence": "https://linear.app",
+        "checked": "2026-12-31"
+    },
+    "Obsidian": {
+        "status": "new; plus mobile; free with paid Sync and Publish (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Whiteboards",
+                "evidence": "https://obsidian.md",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://obsidian.md",
+        "checked": "2026-12-31"
+    },
+    "Trello": {
+        "status": "new; plus desktop and mobile apps (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://trello.com",
+                "checked": "2026-12-31"
+            }
+        ],
+        "kind": "service",
+        "topic": "Project management",
+        "evidence": "https://trello.com",
+        "checked": "2026-12-31"
+    },
+    "ChatGPT": {
+        "status": "new; web, mobile and desktop apps (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "Coding agents",
+                "evidence": "https://chatgpt.com/overview",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://chatgpt.com",
+        "checked": "2026-12-31"
+    },
+    "NotebookLM": {
+        "status": "new",
+        "also": [
+            {
+                "topic": "Notes & organization",
+                "evidence": "https://notebook.google/",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "Courses & books",
+                "evidence": "https://notebook.google/",
+                "checked": "2026-12-31"
+            }
+        ],
+        "url": "https://notebook.google",
+        "evidence": "https://notebook.google/",
+        "checked": "2026-12-31"
+    },
+    "Brave": {
+        "status": "new; plus mobile, search, an API and a VPN (checked 2026-12-31)",
+        "also": [
+            {
+                "topic": "AI assistants",
+                "evidence": "https://brave.com",
+                "checked": "2026-12-31"
+            },
+            {
+                "topic": "MCP & agent context",
+                "evidence": "https://brave.com",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://brave.com",
+        "checked": "2026-12-31"
+    },
+    "Smithery": {
+        "status": "new; directory only; hosting shut down 2026-10-31, now part of Arcade (checked 2026-12-31)",
+        "evidence": "https://smithery.ai/future",
+        "checked": "2026-12-31"
+    },
+    "Front-of-the-front-end": {
+        "status": "new; one article; bradfrost.com also sells courses and books (checked 2026-12-31)",
+        "evidence": "https://bradfrost.com/blog/post/front-of-the-front-end-and-back-of-the-front-end-web-development",
+        "checked": "2026-12-31"
+    },
+    "Design Books": {
+        "status": "new",
+        "url": "https://design-books.com",
+        "evidence": "https://design-books.com/",
+        "checked": "2026-12-31"
+    },
+    "LosslessCut": {
+        "status": "new",
+        "url": "https://losslesscut.app",
+        "topic": "Video editing",
+        "evidence": "https://losslesscut.app/",
+        "checked": "2026-12-31"
+    },
+    "Arc": {
+        "status": "new; discontinued 2026-12-22, successor Dia (diabrowser.com) (checked 2026-12-31)",
+        "evidence": "https://arc.net",
+        "checked": "2026-12-31"
+    },
+    "Firefox": {
+        "status": "new",
+        "url": "https://www.firefox.com",
+        "evidence": "https://www.firefox.com/en-US/",
+        "checked": "2026-12-31"
+    },
+    "Remediate": {
+        "status": "new; a feedback-capture widget, nothing on accessibility (checked 2026-12-31)",
+        "kind": "package",
+        "evidence": "https://www.remediate.ski/docs/install",
+        "checked": "2026-12-31"
+    },
+    "WAVE": {
+        "status": "new; plus a browser extension and API (checked 2026-12-31)",
+        "evidence": "https://wave.webaim.org",
+        "checked": "2026-12-31"
+    },
+    "Cline": {
+        "status": "new; joining Replit; sign-ups closed 2026-12-16, credits end 2027-01-15 (checked 2026-12-31)",
+        "evidence": "https://docs.cline.bot",
+        "checked": "2026-12-31"
+    },
+    "Cursor": {
+        "status": "new; plus the desktop editor (checked 2026-12-31)",
+        "evidence": "https://cursor.com/product",
+        "checked": "2026-12-31"
+    },
+    "AGENTS.md": {
+        "status": "new; a spec (checked 2026-12-31)",
+        "kind": "reading",
+        "evidence": "https://agents.md",
+        "checked": "2026-12-31"
+    },
+    "Model Context Protocol": {
+        "status": "new; a spec plus SDKs (checked 2026-12-31)",
+        "evidence": "https://modelcontextprotocol.io",
+        "checked": "2026-12-31"
+    },
+    "skills.sh": {
+        "status": "new; a directory plus a CLI (checked 2026-12-31)",
+        "evidence": "https://skills.sh/",
+        "checked": "2026-12-31"
+    },
+    "Cloudflare Pages": {
+        "status": "new; Cloudflare now tells new projects to start on Workers (checked 2026-12-31)",
+        "evidence": "https://developers.cloudflare.com/pages/",
+        "checked": "2026-12-31",
+        "url": "https://www.cloudflare.com/products/pages/"
+    },
+    "Stripe Press": {
+        "status": "new; most books aren't design or dev craft (checked 2026-12-31)",
+        "url": "https://stripe.press",
+        "evidence": "https://stripe.press/",
+        "checked": "2026-12-31"
+    },
+    "Adele": {
+        "status": "new; a directory of design systems (checked 2026-12-31)",
+        "kind": "reference",
+        "topic": "Design-system indexes",
+        "evidence": "https://adele.uxpin.com",
+        "checked": "2026-12-31"
+    },
+    "Deskflow": {
+        "status": "new; open source (GPL-2.0), cross-platform (checked 2026-12-31)",
+        "evidence": "https://github.com/deskflow/deskflow",
+        "checked": "2026-12-31",
+        "url": "https://github.com/deskflow/deskflow"
+    },
+    "LocalSend": {
+        "status": "new; plus mobile and web, open source (checked 2026-12-31)",
+        "evidence": "https://localsend.org",
+        "checked": "2026-12-31"
+    },
+    "Maccy": {
+        "status": "new; macOS only, open source (checked 2026-12-31)",
+        "evidence": "https://maccy.app",
+        "checked": "2026-12-31"
+    },
+    "Rectangle": {
+        "status": "new; macOS, open source with a paid Pro (checked 2026-12-31)",
+        "evidence": "https://rectangleapp.com",
+        "checked": "2026-12-31"
+    },
+    "Kap": {
+        "status": "new; macOS, open source (checked 2026-12-31)",
+        "evidence": "https://getkap.co",
+        "checked": "2026-12-31"
+    },
+    "NVIDIA ShadowPlay": {
+        "status": "new; a feature of the NVIDIA app, Windows with NVIDIA GPUs only (checked 2026-12-31)",
+        "evidence": "https://www.nvidia.com/en-us/software/nvidia-app/",
+        "checked": "2026-12-31"
+    },
+    "OBS Studio": {
+        "status": "new; open source (checked 2026-12-31)",
+        "evidence": "https://obsproject.com",
+        "checked": "2026-12-31"
+    },
+    "OpenCut": {
+        "status": "new; a browser video editor today; desktop and mobile planned (checked 2026-12-31)",
+        "kind": "web tool",
+        "topic": "Video editing",
+        "evidence": "https://opencut.app",
+        "checked": "2026-12-31"
+    },
+    "Recordly": {
+        "status": "new; open source, with optional hosted share links (checked 2026-12-31)",
+        "evidence": "https://recordly.dev",
+        "checked": "2026-12-31"
+    },
+    "Buzz": {
+        "status": "new; the site shows only a tagline; offering unclear (checked 2026-12-31)",
+        "evidence": "https://buzz.xyz",
+        "checked": "2026-12-31"
+    },
+    "Claude": {
+        "status": "new; web, desktop and mobile apps (checked 2026-12-31); checked by the owner in a browser (2027-01-01)",
+        "evidence": "https://claude.ai",
+        "checked": "2027-01-01"
+    },
+    "Gemini": {
+        "status": "new; web, mobile and desktop apps (checked 2026-12-31)",
+        "evidence": "https://gemini.google/overview/",
+        "checked": "2026-12-31"
+    },
+    "Zen": {
+        "status": "new; open source (checked 2026-12-31)",
+        "evidence": "https://zen-browser.app",
+        "checked": "2026-12-31"
+    },
+    "Biome": {
+        "status": "new",
+        "topic": "JS toolchain",
+        "evidence": "https://biomejs.dev/guides/getting-started",
+        "checked": "2026-12-31"
+    },
+    "Bun": {
+        "status": "new",
+        "topic": "JS toolchain",
+        "evidence": "https://bun.com/docs/cli/run",
+        "checked": "2026-12-31"
+    },
+    "Vite": {
+        "status": "new",
+        "topic": "JS toolchain",
+        "evidence": "https://vite.dev/guide/",
+        "checked": "2026-12-31"
+    },
+    "Turborepo": {
+        "status": "new",
+        "topic": "JS toolchain",
+        "evidence": "https://turborepo.dev/docs",
+        "checked": "2026-12-31",
+        "url": "https://turborepo.dev"
+    },
+    "The Component Gallery": {
+        "status": "new",
+        "topic": "Design-system indexes",
+        "evidence": "https://component.gallery/components",
+        "checked": "2026-12-31"
+    },
+    "Fly.io": {
+        "status": "new",
+        "also": [
+            {
+                "topic": "Backend & data services",
+                "evidence": "https://fly.io/machines",
+                "checked": "2026-12-31"
+            }
+        ],
+        "evidence": "https://fly.io/machines",
+        "checked": "2026-12-31"
+    },
+    "Bundlephobia": {
+        "status": "new",
+        "evidence": "https://github.com/pastelsky/bundlephobia",
+        "checked": "2026-12-31"
+    },
+    "PageSpeed Insights": {
+        "status": "new",
+        "evidence": "https://pagespeed.web.dev",
+        "checked": "2026-12-31"
+    },
+    "Ghostty": {
+        "status": "new",
+        "evidence": "https://ghostty.org/docs",
+        "checked": "2026-12-31"
+    },
+    "Aider": {
+        "status": "new",
+        "evidence": "https://aider.chat/",
+        "checked": "2026-12-31"
+    },
+    "Amp": {
+        "status": "new",
+        "evidence": "https://ampcode.com/docs/apps",
+        "checked": "2026-12-31"
+    },
+    "Devin": {
+        "status": "new",
+        "evidence": "https://devin.ai",
+        "checked": "2026-12-31"
+    },
+    "Factory": {
+        "status": "new",
+        "evidence": "https://factory.com/",
+        "checked": "2026-12-31",
+        "url": "https://factory.com"
+    },
+    "Gemini CLI": {
+        "status": "new",
+        "evidence": "https://github.com/google-gemini/gemini-cli",
+        "checked": "2026-12-31"
+    },
+    "Jules": {
+        "status": "new",
+        "evidence": "https://jules.google",
+        "checked": "2026-12-31"
+    },
+    "OpenAI Codex": {
+        "status": "new",
+        "evidence": "https://developers.openai.com/codex/cli",
+        "checked": "2026-12-31"
+    },
+    "OpenCode": {
+        "status": "new",
+        "evidence": "https://opencode.ai/terminal",
+        "checked": "2026-12-31"
+    },
+    "emilkowalski/skills": {
+        "status": "new",
+        "evidence": "https://github.com/emilkowalski/skills",
+        "checked": "2026-12-31"
+    },
+    "jakubkrehel/skills": {
+        "status": "new",
+        "evidence": "https://github.com/jakubkrehel/skills",
+        "checked": "2026-12-31"
+    },
+    "Taste Skill": {
+        "status": "new",
+        "evidence": "https://github.com/Leonxlnx/taste-skill",
+        "checked": "2026-12-31"
+    },
+    "Anatomy of AI Input": {
+        "status": "new",
+        "evidence": "https://ibelick.com/anatomy-ai-input",
+        "checked": "2026-12-31"
+    },
+    "Developing Taste": {
+        "status": "new",
+        "evidence": "https://emilkowal.ski",
+        "checked": "2026-12-31"
+    },
+    "Family Values": {
+        "status": "new",
+        "evidence": "https://benji.org/family-values",
+        "checked": "2026-12-31"
+    },
+    "Invisible Details of Interaction Design": {
+        "status": "new",
+        "evidence": "https://rauno.me/craft/interaction-design",
+        "checked": "2026-12-31"
+    },
+    "Limit the number of details": {
+        "status": "new",
+        "evidence": "https://design.lightspark.com/limit-the-number-of-details",
+        "checked": "2026-12-31"
+    },
+    "You Don't Need Animations": {
+        "status": "new",
+        "evidence": "https://emilkowal.ski/ui/you-dont-need-animations",
+        "checked": "2026-12-31"
+    },
+    "animations.dev": {
+        "status": "new",
+        "evidence": "https://animations.dev",
+        "checked": "2026-12-31"
+    },
+    "InnerPing": {
+        "status": "new",
+        "evidence": "https://www.innerping.com",
+        "checked": "2026-12-31"
+    },
+    "Interactive SVG Animations": {
+        "status": "new",
+        "evidence": "https://www.svg.guide",
+        "checked": "2026-12-31"
+    },
+    "The Shape of Design": {
+        "status": "new",
+        "evidence": "https://shapeofdesignbook.com",
+        "checked": "2026-12-31"
+    },
+    "Design System Checklist": {
+        "status": "new",
+        "evidence": "https://github.com/ardakaracizmeli/design-system-checklist",
+        "checked": "2026-12-31"
+    },
+    "Laws of UX": {
+        "status": "new",
+        "evidence": "https://lawsofux.com",
+        "checked": "2026-12-31"
+    },
+    "UI Playbook": {
+        "status": "new",
+        "evidence": "https://uiplaybook.dev",
+        "checked": "2026-12-31"
+    },
+    "Checklist Design": {
+        "status": "new",
+        "evidence": "https://www.checklist.design",
+        "checked": "2027-01-01"
+    },
+    "Grok": {
+        "status": "new",
+        "evidence": "https://grok.com",
+        "checked": "2027-01-01"
+    },
+    "HTML Can Do That": {
+        "status": "new",
+        "evidence": "https://chrisburnell.com/html-can-do-that",
+        "checked": "2027-01-01"
     }
 }
