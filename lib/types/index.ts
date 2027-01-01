@@ -7,3 +7,4 @@ export * from "./feed";
 export * from "./metrics";
 export * from "./pages";
 export * from "./resume";
+export * from "./topo";

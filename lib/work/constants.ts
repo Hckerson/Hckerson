@@ -50,3 +50,5 @@ export const DOMAIN_LABELS = {
     marketplaces: "Marketplaces",
     education: "Education",
 } as const satisfies Record<CaseStudyDomain, string>;
+
+export const WORK_RINGS_SCALE = 0.5;
