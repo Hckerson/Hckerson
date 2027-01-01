@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { RequestedPath } from "@/components/site/requested-path";
 import {
     STATUS_PILL,
     STATUS_PILL_SOLID,
@@ -10,7 +11,16 @@ export function NotFoundPanel() {
     const copy = STATUS_COPY.notFound;
 
     return (
-        <StatusPanel title={copy.title} code={copy.code} lead={copy.lead}>
+        <StatusPanel
+            title={copy.title}
+            code={copy.code}
+            lead={
+                <>
+                    {copy.lead}
+                    <RequestedPath />
+                </>
+            }
+        >
             {NOT_FOUND_LINKS.map((link, index) => (
                 <Link
                     key={link.href}

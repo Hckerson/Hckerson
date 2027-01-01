@@ -1,12 +1,22 @@
 "use client";
 
+import { useEffect, useTransition } from "react";
 import { CopyEmailButton } from "@/components/common/copy-email-button";
 import { STATUS_PILL_SOLID, StatusPanel } from "@/components/site/status-panel";
 import { SITE_LABELS } from "@/lib/site/constants";
-import { CONTACT_EMAIL, STATUS_COPY } from "@/lib/site/status-constants";
+import {
+    CONTACT_EMAIL,
+    STATUS_COPY,
+    STATUS_TITLE_ID,
+} from "@/lib/site/status-constants";
 
 export function ServerErrorPanel({ retry }: { retry: () => void }) {
     const copy = STATUS_COPY.serverError;
+    const [retrying, startRetry] = useTransition();
+
+    useEffect(() => {
+        document.getElementById(STATUS_TITLE_ID)?.focus();
+    }, []);
 
     return (
         <StatusPanel
@@ -25,8 +35,16 @@ export function ServerErrorPanel({ retry }: { retry: () => void }) {
                 </>
             }
         >
-            <button type="button" onClick={retry} className={STATUS_PILL_SOLID}>
-                {SITE_LABELS.tryAgain}
+            <button
+                type="button"
+                onClick={() => startRetry(retry)}
+                disabled={retrying}
+                aria-busy={retrying}
+                className={`${STATUS_PILL_SOLID} disabled:cursor-progress disabled:opacity-70`}
+            >
+                <span aria-live="polite">
+                    {retrying ? copy.retrying : SITE_LABELS.tryAgain}
+                </span>
             </button>
             <CopyEmailButton email={CONTACT_EMAIL} />
         </StatusPanel>
