@@ -14,6 +14,14 @@ export const cronEnvSchema = z.object({
     CRON_SECRET: z.string().min(16),
 });
 
+export const vitalsDigestEnvSchema = enquiryEnvSchema.pick({
+    POSTMARK_SERVER_TOKEN: true,
+    ENQUIRY_TO_EMAIL: true,
+    ENQUIRY_FROM_EMAIL: true,
+    UPSTASH_REDIS_REST_URL: true,
+    UPSTASH_REDIS_REST_TOKEN: true,
+});
+
 export const metricsEnvSchema = enquiryEnvSchema.pick({
     UPSTASH_REDIS_REST_URL: true,
     UPSTASH_REDIS_REST_TOKEN: true,

@@ -3,12 +3,19 @@
     "functions": {
         "app/api/schedules/enquiry-digest/route.ts": {
             "experimentalTriggers": [{ "type": "schedule/v1beta" }]
+        },
+        "app/api/schedules/vitals-digest/route.ts": {
+            "experimentalTriggers": [{ "type": "schedule/v1beta" }]
         }
     },
     "schedules": {
         "enquiry-digest": {
             "schedule": "0 7 * * *",
             "function": "api/schedules/enquiry-digest"
+        },
+        "vitals-digest": {
+            "schedule": "0 7 * * 1",
+            "function": "api/schedules/vitals-digest"
         }
     }
 }

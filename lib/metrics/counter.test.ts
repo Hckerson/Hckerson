@@ -15,11 +15,7 @@ const fakeRedis = () => {
             values.set(key, next);
             return next;
         },
-        decr: async (key: string) => {
-            const next = (values.get(key) ?? 0) - 1;
-            values.set(key, next);
-            return next;
-        },
+        get: async (key: string) => values.get(key) ?? null,
         pexpire: async (key: string, ms: number) => {
             expiries.set(key, ms);
             return 1 as const;
@@ -38,11 +34,18 @@ describe("countDaily", () => {
         expect(redis.expiries.get(key)).toBe(METRIC_LIMITS.retentionMs);
     });
 
-    it("stops at the daily cap without going over it", async () => {
+    it("checks the daily cap before spending, so a capped call writes nothing", async () => {
         const redis = fakeRedis();
+        const incr = redis.incr;
+        let writes = 0;
+        redis.incr = async (key: string) => {
+            writes += 1;
+            return incr(key);
+        };
         expect(await countDaily(redis, "visit", NOW, 1)).toBe(true);
         expect(await countDaily(redis, "visit", NOW, 1)).toBe(false);
         expect(redis.values.get(metricKey("visit", NOW))).toBe(1);
+        expect(writes).toBe(1);
     });
 
     it("fails open when the store errors", async () => {
@@ -50,7 +53,7 @@ describe("countDaily", () => {
             incr: async () => {
                 throw new Error("down");
             },
-            decr: async () => 0,
+            get: async () => null,
             pexpire: async () => 1 as const,
         };
         expect(await countDaily(failing, "visit", NOW)).toBe(false);

@@ -1,11 +1,12 @@
 import "server-only";
-import type { MetricCounter } from "@/lib/metrics/store";
+import { planBeaconWrite } from "@/lib/metrics/beacon-plan";
 import { METRIC_LIMITS } from "@/lib/site/constants";
+import type { BeaconPayload, BeaconRecorder } from "@/lib/types/metrics";
 import { isBotUserAgent } from "@/lib/utils/user-agent";
 import { beaconSchema } from "@/lib/validations/metrics";
 
 export type BeaconDeps = {
-    count: MetricCounter | undefined;
+    record: BeaconRecorder | undefined;
     siteUrl: string;
     now: Date;
 };
@@ -18,21 +19,21 @@ const isSameOrigin = (request: Request, siteUrl: string): boolean => {
     return request.headers.get("sec-fetch-site") === "same-origin";
 };
 
-const readKind = async (request: Request) => {
+const readPayload = async (request: Request): Promise<BeaconPayload | undefined> => {
     const body = await request.text().catch(() => "");
     if (body.length === 0 || body.length > METRIC_LIMITS.beaconBodyMax) return undefined;
     try {
         const parsed = beaconSchema.safeParse(JSON.parse(body));
-        return parsed.success ? parsed.data.kind : undefined;
+        return parsed.success ? parsed.data : undefined;
     } catch {
         return undefined;
     }
 };
 
-export const handleBeacon = async (request: Request, { count, siteUrl, now }: BeaconDeps): Promise<Response> => {
-    if (count && isSameOrigin(request, siteUrl) && !isBotUserAgent(request.headers.get("user-agent"))) {
-        const kind = await readKind(request);
-        if (kind) await count(kind, now, METRIC_LIMITS.beaconDailyCap);
+export const handleBeacon = async (request: Request, { record, siteUrl, now }: BeaconDeps): Promise<Response> => {
+    if (record && isSameOrigin(request, siteUrl) && !isBotUserAgent(request.headers.get("user-agent"))) {
+        const payload = await readPayload(request);
+        if (payload) await record(planBeaconWrite(payload), now);
     }
     return new Response(null, { status: NO_CONTENT });
 };

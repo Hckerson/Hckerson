@@ -21,6 +21,7 @@ export const SITE_NAV = [
 export const SITE_LABELS = {
     skipToContent: "Skip to content",
     siteNavName: "Site",
+    lightTheme: "Light theme",
     hireCallAction: "Start a conversation",
     availabilityHeading: "Availability",
     openToEnquiries: "Open to enquiries",
@@ -124,6 +125,7 @@ export const ENQUIRY_STORE_KEYS = {
     suspectCountPrefix: "enq:suspect:count",
     suspectQueue: "enq:suspect:held",
     digestRunPrefix: "enq:digest:run",
+    vitalsDigestRunPrefix: "m:vitals-digest:run",
     metricPrefix: "m",
 } as const;
 
@@ -155,9 +157,16 @@ export const SERVER_METRICS = [
 ] as const;
 
 export const METRIC_LIMITS = {
-    beaconDailyCap: 5000,
-    beaconBodyMax: 200,
+    beaconDailyCap: 2000,
+    beaconBodyMax: 400,
     retentionMs: 34_560_000_000,
+} as const;
+
+export const VITALS_DIGEST = {
+    windowDays: 7,
+    minSamples: 20,
+    runMarkMs: 172_800_000,
+    tag: "vitals-digest",
 } as const;
 
 export const BOT_USER_AGENT_MARKERS = [
